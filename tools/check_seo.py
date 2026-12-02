@@ -59,7 +59,7 @@ RELEASED = {"sauvequifleche/": "6823751966", "royaumedesenigmes/": "6825285817",
             "caligulavsgladiators/": "6822433598", "gnomedescavernes/": "6834289564",
             "royaumedesrunes/": "6833400206",
             "serpentdesrunes/": "6833437318"}
-ON_GOOGLE_PLAY = {"royaumedesenigmes/", "caligulavsgladiators/", "sauvequifleche/"}  # Google Play button instead of the badge (tools/google_play.py)
+ON_GOOGLE_PLAY = {"royaumedesenigmes/", "caligulavsgladiators/", "sauvequifleche/", "gnomedescavernes/"}  # Google Play button instead of the badge (tools/google_play.py)
 # Price not yet confirmed by the studio owner: no free offer is claimed for it.
 PRICE_UNCONFIRMED = ()  # every studio app is free (confirmed by Anthony on 23/10)
 ERRORS = []
@@ -237,15 +237,16 @@ for path, parser in PARSED.items():
     if game == "cocoboum/" and not cocoboum_schema_found:
         error(path, "COCOBOUM SoftwareApplication JSON-LD missing")
     if game in ("", "cocoboum/", "tableauxensorceles/", "mieuxchaquejour/", "caligulavsgladiators/", "royaumedesenigmes/",
-                "royaumedesmotscroises/"):
+                "royaumedesmotscroises/", "gnomedescavernes/"):
         # Public on Google Play (COCOBOUM! and Les Tableaux Ensorcelés 27/10/2026, Mieux Chaque Jour 02/11/2026):
         # real button, never the badge.
         # Caligula vs Gladiators on Google Play 04/11/2026 (App Store still coming soon).
         # Royaume des Énigmes on Google Play 11/11/2026 (App Store since 08/11/2026).
         # Royaume des Mots Croisés on Google Play 11/11/2026.
+        # Gnome des Cavernes Enchantées on Google Play 30/11/2026.
         for package in ("com.contegames.cocoboum", "com.contegames.tableauxensorceles", "com.contegames.mieuxchaquejour",
                         "com.contegames.caligulavsgladiators", "com.contegames.royaumedesenigmes",
-                        "com.contegames.royaumedesmotscroises"):
+                        "com.contegames.royaumedesmotscroises", "com.contegames.gnomedescavernes"):
             if game and not package.endswith(game.rstrip("/")):
                 continue
             if f"play.google.com/store/apps/details?id={package}" not in FILES[path]:

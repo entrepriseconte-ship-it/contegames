@@ -24,6 +24,8 @@ GAMES = [
     # On the App Store since 01/11/2026, public on Google Play on 14/11/2026 (screenshot from Anthony).
     # 5th field: the shorter name used in the page texts (the app card uses the full store name).
     ("sauvequifleche/", "id6823751966", "com.contegames.arrowescape", "Sauve qui Flèche ! Casse-tête", "Sauve qui Flèche !"),
+    # On the App Store since 19/11/2026, public on Google Play on 30/11/2026 (listing checked the same day).
+    ("gnomedescavernes/", "id6834289564", "com.contegames.gnomedescavernes", "Gnome des Cavernes Enchantées"),
 ]
 # Texts of a game out on Google Play but not yet on the App Store (French and English pages;
 # other languages keep their "coming soon to iPhone and Android" wording).
