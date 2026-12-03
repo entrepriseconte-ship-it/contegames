@@ -41,6 +41,7 @@ NAMES = {
     "gnomedescavernes": "Gnome des Cavernes Enchantées", "royaumedesrunes": "Royaume des Runes",
     "chateaudeslumieres": "Le Château des Lumières", "rouagesenchantes": "Les Rouages Enchantés",
     "tailleurdenuages": "Le Tailleur de Nuages", "petitdragon": "Le Petit Dragon",
+    "bastionboule": "Bastion Boule",
 }
 LINK = re.compile(r"\[(\w+)\]")
 
@@ -52,10 +53,10 @@ T["fr"] = dict(
     h2="Des jeux gratuits pour iPhone et Android",
     intro="Conte Games Studio est un studio de jeux indépendant installé à Saint-Chamond, en France. Il crée des jeux mobiles gratuits aux décors peints à la main, avec des dragons, des châteaux et beaucoup de magie : des casse-tête pour réfléchir, des jeux de mots, des énigmes, de l'arcade et une appli de bien-être. Chaque jeu a sa page avec une vidéo et ses liens de téléchargement.",
     cats=[
-        ("Casse-tête et jeux de réflexion", "[sauvequifleche] pour faire sortir chaque flèche du plateau, [gnomedescavernes] et ses rails à aiguiller, [royaumedesrunes] et ses blocs de runes qui tombent. Bientôt : [chateaudeslumieres], [rouagesenchantes] et [tailleurdenuages]."),
+        ("Casse-tête et jeux de réflexion", "[sauvequifleche] pour faire sortir chaque flèche du plateau, [gnomedescavernes] et ses rails à aiguiller, [royaumedesrunes] et ses blocs de runes qui tombent, [chateaudeslumieres] et ses miroirs qui guident la lumière, [bastionboule] et son canon qui fait tomber les fortins. Bientôt : [rouagesenchantes] et [tailleurdenuages]."),
         ("Puzzles", "[tableauxensorceles] : 50 tableaux à reconstituer, en puzzle classique ou en taquin, sans publicité."),
         ("Mots croisés et énigmes", "[royaumedesmotscroises] pour résoudre des grilles et bâtir un village médiéval, [royaumedesenigmes] pour associer des symboles et vaincre des boss."),
-        ("Arcade et action", "[cocoboum] pour éclater des bulles en duel, [caligulavsgladiators] pour combattre dans l'arène, [serpentdesrunes] pour guider un dragon à travers les runes. Bientôt : [petitdragon], un jeu de plateforme."),
+        ("Arcade et action", "[cocoboum] pour éclater des bulles en duel, [caligulavsgladiators] pour combattre dans l'arène, [serpentdesrunes] pour guider un dragon à travers les runes, [petitdragon], un jeu de plateforme peint à la main."),
         ("Bien-être", "[mieuxchaquejour], une application de yoga et de nutrition pour progresser chaque jour."),
     ],
     faq=[
@@ -72,10 +73,10 @@ T["en"] = dict(
     h2="Free games for iPhone and Android",
     intro="Conte Games Studio is an independent game studio based in Saint-Chamond, France. It makes free mobile games with hand-painted worlds full of dragons, castles and magic: brain teasers, puzzle games, word games, riddles, arcade games and a wellness app. Every game has its own page with a video and download links.",
     cats=[
-        ("Puzzle games and brain teasers", "[sauvequifleche] (Arrow Escape), where you clear every arrow from the board, [gnomedescavernes] and its railway switches, [royaumedesrunes] and its falling rune blocks. Coming soon: [chateaudeslumieres], [rouagesenchantes] and [tailleurdenuages]."),
+        ("Puzzle games and brain teasers", "[sauvequifleche] (Arrow Escape), where you clear every arrow from the board, [gnomedescavernes] and its railway switches, [royaumedesrunes] and its falling rune blocks, [chateaudeslumieres] and its light-bending mirrors, [bastionboule] and its cannon that topples forts. Coming soon: [rouagesenchantes] and [tailleurdenuages]."),
         ("Jigsaw and sliding puzzles", "[tableauxensorceles] (The Enchanted Paintings): 50 paintings to rebuild as jigsaw or sliding puzzles, with no ads."),
         ("Word games and riddles", "[royaumedesmotscroises] (The Crossword Kingdom) to solve crossword grids and build a medieval village, [royaumedesenigmes] (The Kingdom of Riddles) to match symbols and defeat bosses."),
-        ("Arcade and action games", "[cocoboum] to pop bubbles in duels, [caligulavsgladiators] to fight in the arena, [serpentdesrunes] to guide a dragon through the runes, like a snake game. Coming soon: [petitdragon], a platform game."),
+        ("Arcade and action games", "[cocoboum] to pop bubbles in duels, [caligulavsgladiators] to fight in the arena, [serpentdesrunes] to guide a dragon through the runes, like a snake game, and [petitdragon], a hand-painted platform game."),
         ("Wellness", "[mieuxchaquejour] (Better Every Day), a yoga and nutrition app to make a little progress every day."),
     ],
     faq=[
@@ -92,10 +93,10 @@ T["de"] = dict(
     h2="Kostenlose Spiele für iPhone und Android",
     intro="Conte Games Studio ist ein unabhängiges Spielestudio aus Saint-Chamond in Frankreich. Es entwickelt kostenlose Handyspiele mit handgemalten Welten voller Drachen, Burgen und Magie: Denkspiele, Puzzlespiele, Wortspiele, Rätsel, Arcade-Spiele und eine Wellness-App. Jedes Spiel hat eine eigene Seite mit Video und Download-Links.",
     cats=[
-        ("Denkspiele und Logikrätsel", "[sauvequifleche], bei dem jeder Pfeil das Spielfeld verlassen muss, [gnomedescavernes] mit seinen Weichen, [royaumedesrunes] mit fallenden Runenblöcken. Bald: [chateaudeslumieres], [rouagesenchantes] und [tailleurdenuages]."),
+        ("Denkspiele und Logikrätsel", "[sauvequifleche], bei dem jeder Pfeil das Spielfeld verlassen muss, [gnomedescavernes] mit seinen Weichen, [royaumedesrunes] mit fallenden Runenblöcken, [chateaudeslumieres] mit Spiegeln, die das Licht lenken, [bastionboule] mit seiner Kanone gegen Festungen. Bald: [rouagesenchantes] und [tailleurdenuages]."),
         ("Puzzlespiele", "[tableauxensorceles]: 50 Gemälde als klassisches Puzzle oder Schiebepuzzle, ohne Werbung."),
         ("Kreuzworträtsel und Rätselspiele", "[royaumedesmotscroises], um Kreuzworträtsel zu lösen und ein mittelalterliches Dorf zu bauen, [royaumedesenigmes], um Symbole zu kombinieren und Bosse zu besiegen."),
-        ("Arcade- und Actionspiele", "[cocoboum], um im Duell Blasen platzen zu lassen, [caligulavsgladiators] für Kämpfe in der Arena, [serpentdesrunes], ein Schlangenspiel mit einem Drachen. Bald: [petitdragon], ein Jump-'n'-Run."),
+        ("Arcade- und Actionspiele", "[cocoboum], um im Duell Blasen platzen zu lassen, [caligulavsgladiators] für Kämpfe in der Arena, [serpentdesrunes], ein Schlangenspiel mit einem Drachen, und [petitdragon], ein Jump-'n'-Run."),
         ("Wohlbefinden", "[mieuxchaquejour], eine App für Yoga und Ernährung, um jeden Tag ein bisschen besser zu werden."),
     ],
     faq=[
@@ -112,10 +113,10 @@ ES_BASE = dict(
     h2="Juegos gratis para iPhone y Android",
     intro="Conte Games Studio es un estudio de videojuegos independiente de Saint-Chamond, Francia. Crea juegos para móviles gratis con mundos pintados a mano, llenos de dragones, castillos y magia: rompecabezas, puzles, juegos de palabras, acertijos, juegos arcade y una app de bienestar. Cada juego tiene su página con un vídeo y sus enlaces de descarga.",
     cats=[
-        ("Rompecabezas y juegos de lógica", "[sauvequifleche], donde sacas cada flecha del tablero, [gnomedescavernes] y sus agujas de vía, [royaumedesrunes] y sus bloques de runas que caen. Muy pronto: [chateaudeslumieres], [rouagesenchantes] y [tailleurdenuages]."),
+        ("Rompecabezas y juegos de lógica", "[sauvequifleche], donde sacas cada flecha del tablero, [gnomedescavernes] y sus agujas de vía, [royaumedesrunes] y sus bloques de runas que caen, [chateaudeslumieres] y sus espejos que guían la luz, [bastionboule] y su cañón que derriba fortines. Muy pronto: [rouagesenchantes] y [tailleurdenuages]."),
         ("Puzles", "[tableauxensorceles]: 50 cuadros para reconstruir como puzle clásico o deslizante, sin publicidad."),
         ("Crucigramas y acertijos", "[royaumedesmotscroises] para resolver crucigramas y construir una aldea medieval, [royaumedesenigmes] para combinar símbolos y vencer a los jefes."),
-        ("Arcade y acción", "[cocoboum] para reventar burbujas en duelos, [caligulavsgladiators] para luchar en la arena, [serpentdesrunes], un juego de la serpiente con un dragón. Muy pronto: [petitdragon], un juego de plataformas."),
+        ("Arcade y acción", "[cocoboum] para reventar burbujas en duelos, [caligulavsgladiators] para luchar en la arena, [serpentdesrunes], un juego de la serpiente con un dragón, y [petitdragon], un juego de plataformas."),
         ("Bienestar", "[mieuxchaquejour], una app de yoga y nutrición para mejorar un poco cada día."),
     ],
     faq=[
@@ -146,10 +147,10 @@ T["pt-br"] = dict(
     h2="Jogos grátis para celular: iPhone e Android",
     intro="A Conte Games Studio é um estúdio de jogos independente de Saint-Chamond, na França. Ela cria jogos grátis para celular com mundos pintados à mão, cheios de dragões, castelos e magia: jogos de raciocínio, quebra-cabeças, jogos de palavras, enigmas, jogos de arcade e um app de bem-estar. Cada jogo tem sua página com vídeo e links para baixar.",
     cats=[
-        ("Jogos de raciocínio e lógica", "[sauvequifleche], em que você tira cada flecha do tabuleiro, [gnomedescavernes] e seus trilhos, [royaumedesrunes] e seus blocos de runas que caem. Em breve: [chateaudeslumieres], [rouagesenchantes] e [tailleurdenuages]."),
+        ("Jogos de raciocínio e lógica", "[sauvequifleche], em que você tira cada flecha do tabuleiro, [gnomedescavernes] e seus trilhos, [royaumedesrunes] e seus blocos de runas que caem, [chateaudeslumieres] e seus espelhos que guiam a luz, [bastionboule] e seu canhão que derruba fortes. Em breve: [rouagesenchantes] e [tailleurdenuages]."),
         ("Quebra-cabeças", "[tableauxensorceles]: 50 quadros para montar em quebra-cabeça clássico ou deslizante, sem anúncios."),
         ("Palavras cruzadas e enigmas", "[royaumedesmotscroises] para resolver palavras cruzadas e construir uma vila medieval, [royaumedesenigmes] para combinar símbolos e derrotar chefes."),
-        ("Arcade e ação", "[cocoboum] para estourar bolhas em duelos, [caligulavsgladiators] para lutar na arena, [serpentdesrunes], um jogo da cobrinha com um dragão. Em breve: [petitdragon], um jogo de plataforma."),
+        ("Arcade e ação", "[cocoboum] para estourar bolhas em duelos, [caligulavsgladiators] para lutar na arena, [serpentdesrunes], um jogo da cobrinha com um dragão, e [petitdragon], um jogo de plataforma."),
         ("Bem-estar", "[mieuxchaquejour], um app de ioga e nutrição para melhorar um pouco a cada dia."),
     ],
     faq=[
@@ -166,10 +167,10 @@ T["it"] = dict(
     h2="Giochi gratis per iPhone e Android",
     intro="Conte Games Studio è uno studio di videogiochi indipendente di Saint-Chamond, in Francia. Crea giochi per smartphone gratis con mondi dipinti a mano, pieni di draghi, castelli e magia: rompicapo, puzzle, giochi di parole, enigmi, giochi arcade e un'app di benessere. Ogni gioco ha la sua pagina con un video e i link per scaricarlo.",
     cats=[
-        ("Rompicapo e giochi di logica", "[sauvequifleche], dove fai uscire ogni freccia dal tabellone, [gnomedescavernes] con i suoi scambi ferroviari, [royaumedesrunes] con i suoi blocchi di rune che cadono. In arrivo: [chateaudeslumieres], [rouagesenchantes] e [tailleurdenuages]."),
+        ("Rompicapo e giochi di logica", "[sauvequifleche], dove fai uscire ogni freccia dal tabellone, [gnomedescavernes] con i suoi scambi ferroviari, [royaumedesrunes] con i suoi blocchi di rune che cadono, [chateaudeslumieres] con i suoi specchi che guidano la luce, [bastionboule] con il suo cannone che abbatte i fortini. In arrivo: [rouagesenchantes] e [tailleurdenuages]."),
         ("Puzzle", "[tableauxensorceles]: 50 quadri da ricomporre come puzzle classico o scorrevole, senza pubblicità."),
         ("Cruciverba ed enigmi", "[royaumedesmotscroises] per risolvere cruciverba e costruire un villaggio medievale, [royaumedesenigmes] per abbinare simboli e sconfiggere i boss."),
-        ("Arcade e azione", "[cocoboum] per far scoppiare bolle in sfide a due, [caligulavsgladiators] per combattere nell'arena, [serpentdesrunes], un gioco del serpente con un drago. In arrivo: [petitdragon], un platform."),
+        ("Arcade e azione", "[cocoboum] per far scoppiare bolle in sfide a due, [caligulavsgladiators] per combattere nell'arena, [serpentdesrunes], un gioco del serpente con un drago, e [petitdragon], un platform."),
         ("Benessere", "[mieuxchaquejour], un'app di yoga e nutrizione per migliorare un po' ogni giorno."),
     ],
     faq=[
@@ -186,10 +187,10 @@ T["tr"] = dict(
     h2="iPhone ve Android için ücretsiz oyunlar",
     intro="Conte Games Studio, Fransa'nın Saint-Chamond şehrinde bulunan bağımsız bir oyun stüdyosudur. Ejderhalar, şatolar ve büyüyle dolu, elle boyanmış dünyalara sahip ücretsiz mobil oyunlar yapar: zeka oyunları, yapbozlar, kelime oyunları, bilmeceler, arcade oyunları ve bir sağlık uygulaması. Her oyunun videolu ve indirme bağlantılı kendi sayfası vardır.",
     cats=[
-        ("Bulmaca ve zeka oyunları", "Her oku tahtadan çıkardığın [sauvequifleche], makasları ayarladığın [gnomedescavernes], düşen rün bloklarıyla [royaumedesrunes]. Yakında: [chateaudeslumieres], [rouagesenchantes] ve [tailleurdenuages]."),
+        ("Bulmaca ve zeka oyunları", "Her oku tahtadan çıkardığın [sauvequifleche], makasları ayarladığın [gnomedescavernes], düşen rün bloklarıyla [royaumedesrunes], aynalarla ışığı yönlendirdiğin [chateaudeslumieres], topla kaleleri yıktığın [bastionboule]. Yakında: [rouagesenchantes] ve [tailleurdenuages]."),
         ("Yapboz oyunları", "[tableauxensorceles]: klasik yapboz ya da kaydırmalı bulmaca olarak tamamlanacak 50 tablo, reklamsız."),
         ("Çengel bulmaca ve bilmeceler", "Bulmaca çözüp ortaçağ köyü kurduğun [royaumedesmotscroises], sembolleri eşleştirip boss'ları yendiğin [royaumedesenigmes]."),
-        ("Arcade ve aksiyon oyunları", "Düelloda balon patlattığın [cocoboum], arenada savaştığın [caligulavsgladiators], ejderhalı bir yılan oyunu olan [serpentdesrunes]. Yakında: platform oyunu [petitdragon]."),
+        ("Arcade ve aksiyon oyunları", "Düelloda balon patlattığın [cocoboum], arenada savaştığın [caligulavsgladiators], ejderhalı bir yılan oyunu olan [serpentdesrunes] ve platform oyunu [petitdragon]."),
         ("Sağlık", "[mieuxchaquejour]: her gün biraz daha iyi olmak için yoga ve beslenme uygulaması."),
     ],
     faq=[
@@ -206,10 +207,10 @@ T["ru"] = dict(
     h2="Бесплатные игры для iPhone и Android",
     intro="Conte Games Studio — независимая игровая студия из города Сен-Шамон во Франции. Она создаёт бесплатные мобильные игры с нарисованными вручную мирами, полными драконов, замков и магии: головоломки, пазлы, игры со словами, загадки, аркады и приложение для здоровья. У каждой игры есть своя страница с видео и ссылками для скачивания.",
     cats=[
-        ("Головоломки и логические игры", "[sauvequifleche], где нужно вывести каждую стрелку с поля, [gnomedescavernes] с железнодорожными стрелками, [royaumedesrunes] с падающими блоками рун. Скоро: [chateaudeslumieres], [rouagesenchantes] и [tailleurdenuages]."),
+        ("Головоломки и логические игры", "[sauvequifleche], где нужно вывести каждую стрелку с поля, [gnomedescavernes] с железнодорожными стрелками, [royaumedesrunes] с падающими блоками рун, [chateaudeslumieres] с зеркалами, направляющими свет, [bastionboule] с пушкой, рушащей крепости. Скоро: [rouagesenchantes] и [tailleurdenuages]."),
         ("Пазлы", "[tableauxensorceles]: 50 картин, которые нужно собрать как классический пазл или пятнашки, без рекламы."),
         ("Кроссворды и загадки", "[royaumedesmotscroises] — разгадывай кроссворды и строй средневековую деревню, [royaumedesenigmes] — сочетай символы и побеждай боссов."),
-        ("Аркады и экшен", "[cocoboum] — лопай пузыри в дуэлях, [caligulavsgladiators] — сражайся на арене, [serpentdesrunes] — игра «змейка» с драконом. Скоро: [petitdragon], платформер."),
+        ("Аркады и экшен", "[cocoboum] — лопай пузыри в дуэлях, [caligulavsgladiators] — сражайся на арене, [serpentdesrunes] — игра «змейка» с драконом, [petitdragon] — платформер."),
         ("Здоровье", "[mieuxchaquejour] — приложение с йогой и питанием, чтобы каждый день становиться немного лучше."),
     ],
     faq=[
@@ -226,10 +227,10 @@ T["ja"] = dict(
     h2="iPhone・Android向けの無料ゲーム",
     intro="Conte Games Studioは、フランスのサン＝シャモンにあるインディーゲームスタジオです。ドラゴンやお城、魔法があふれる手描きの世界で、無料のスマホゲームを作っています。脳トレパズル、ジグソーパズル、言葉のゲーム、なぞなぞ、アーケードゲーム、そして健康アプリ。各ゲームには動画とダウンロードリンクのある専用ページがあります。",
     cats=[
-        ("パズル・脳トレ", "盤面から矢印をすべて脱出させる[sauvequifleche]、線路のポイントを切り替える[gnomedescavernes]、落ちてくるルーンのブロックを並べる[royaumedesrunes]。近日公開：[chateaudeslumieres]、[rouagesenchantes]、[tailleurdenuages]。"),
+        ("パズル・脳トレ", "盤面から矢印をすべて脱出させる[sauvequifleche]、線路のポイントを切り替える[gnomedescavernes]、落ちてくるルーンのブロックを並べる[royaumedesrunes]、鏡で光を導く[chateaudeslumieres]、大砲で砦を崩す[bastionboule]。近日公開：[rouagesenchantes]、[tailleurdenuages]。"),
         ("ジグソーパズル", "[tableauxensorceles]：50枚の絵をジグソーパズルやスライドパズルで完成させます。広告なし。"),
         ("クロスワード・なぞなぞ", "クロスワードを解いて中世の村を作る[royaumedesmotscroises]、記号を組み合わせてボスを倒す[royaumedesenigmes]。"),
-        ("アーケード・アクション", "対戦でバブルを割る[cocoboum]、闘技場で戦う[caligulavsgladiators]、ドラゴンが主役のスネークゲーム[serpentdesrunes]。近日公開：アクションゲーム[petitdragon]。"),
+        ("アーケード・アクション", "対戦でバブルを割る[cocoboum]、闘技場で戦う[caligulavsgladiators]、ドラゴンが主役のスネークゲーム[serpentdesrunes]、アクションゲーム[petitdragon]。"),
         ("健康", "[mieuxchaquejour]：毎日少しずつ前進するための、ヨガと食事のアプリ。"),
     ],
     faq=[
@@ -246,10 +247,10 @@ T["ko"] = dict(
     h2="아이폰·안드로이드 무료 게임",
     intro="Conte Games Studio는 프랑스 생샤몽에 있는 인디 게임 스튜디오입니다. 드래곤과 성, 마법이 가득한 손그림 세계로 무료 모바일 게임을 만듭니다. 두뇌 퍼즐, 직소 퍼즐, 단어 게임, 수수께끼, 아케이드 게임, 그리고 건강 앱까지. 게임마다 영상과 다운로드 링크가 있는 전용 페이지가 있습니다.",
     cats=[
-        ("퍼즐·두뇌 게임", "판에서 모든 화살표를 빼내는 [sauvequifleche], 선로 전환기를 맞추는 [gnomedescavernes], 떨어지는 룬 블록을 맞추는 [royaumedesrunes]. 출시 예정: [chateaudeslumieres], [rouagesenchantes], [tailleurdenuages]."),
+        ("퍼즐·두뇌 게임", "판에서 모든 화살표를 빼내는 [sauvequifleche], 선로 전환기를 맞추는 [gnomedescavernes], 떨어지는 룬 블록을 맞추는 [royaumedesrunes], 거울로 빛을 이끄는 [chateaudeslumieres], 대포로 요새를 무너뜨리는 [bastionboule]. 출시 예정: [rouagesenchantes], [tailleurdenuages]."),
         ("직소 퍼즐", "[tableauxensorceles]: 50개의 그림을 직소 퍼즐이나 슬라이딩 퍼즐로 완성하세요. 광고 없음."),
         ("십자말풀이·수수께끼", "십자말풀이를 풀며 중세 마을을 짓는 [royaumedesmotscroises], 기호를 조합해 보스를 물리치는 [royaumedesenigmes]."),
-        ("아케이드·액션", "대결하며 거품을 터뜨리는 [cocoboum], 경기장에서 싸우는 [caligulavsgladiators], 드래곤이 주인공인 뱀 게임 [serpentdesrunes]. 출시 예정: 플랫폼 게임 [petitdragon]."),
+        ("아케이드·액션", "대결하며 거품을 터뜨리는 [cocoboum], 경기장에서 싸우는 [caligulavsgladiators], 드래곤이 주인공인 뱀 게임 [serpentdesrunes], 플랫폼 게임 [petitdragon]."),
         ("건강", "[mieuxchaquejour]: 매일 조금씩 나아지기 위한 요가와 영양 앱."),
     ],
     faq=[
@@ -266,10 +267,10 @@ T["ar"] = dict(
     h2="ألعاب مجانية للآيفون والأندرويد",
     intro="Conte Games Studio استوديو ألعاب مستقل في مدينة سان شامون بفرنسا. يصنع ألعاب جوال مجانية بعوالم مرسومة يدويًا مليئة بالتنانين والقلاع والسحر: ألعاب ذكاء، بازل، ألعاب كلمات، أحاجي، ألعاب أركيد وتطبيق للصحة. لكل لعبة صفحتها الخاصة مع فيديو وروابط التحميل.",
     cats=[
-        ("ألعاب الألغاز والذكاء", "[sauvequifleche] لإخراج كل سهم من اللوحة، و[gnomedescavernes] وتحويلات السكك فيها، و[royaumedesrunes] وكتل الرونات المتساقطة. قريبًا: [chateaudeslumieres] و[rouagesenchantes] و[tailleurdenuages]."),
+        ("ألعاب الألغاز والذكاء", "[sauvequifleche] لإخراج كل سهم من اللوحة، و[gnomedescavernes] وتحويلات السكك فيها، و[royaumedesrunes] وكتل الرونات المتساقطة، و[chateaudeslumieres] ومراياه التي توجّه الضوء، و[bastionboule] ومدفعه الذي يُسقط الحصون. قريبًا: [rouagesenchantes] و[tailleurdenuages]."),
         ("ألعاب البازل", "[tableauxensorceles]: ‏50 لوحة لإعادة تركيبها كبازل كلاسيكي أو منزلق، بدون إعلانات."),
         ("الكلمات المتقاطعة والأحاجي", "[royaumedesmotscroises] لحل شبكات الكلمات المتقاطعة وبناء قرية من القرون الوسطى، و[royaumedesenigmes] لمطابقة الرموز وهزيمة الزعماء."),
-        ("ألعاب الأركيد والأكشن", "[cocoboum] لتفجير الفقاعات في المبارزات، و[caligulavsgladiators] للقتال في الحلبة، و[serpentdesrunes] لعبة الثعبان مع تنين. قريبًا: [petitdragon]، لعبة منصات."),
+        ("ألعاب الأركيد والأكشن", "[cocoboum] لتفجير الفقاعات في المبارزات، و[caligulavsgladiators] للقتال في الحلبة، و[serpentdesrunes] لعبة الثعبان مع تنين، و[petitdragon]، لعبة منصات."),
         ("الصحة", "[mieuxchaquejour]: تطبيق لليوغا والتغذية للتحسن قليلًا كل يوم."),
     ],
     faq=[

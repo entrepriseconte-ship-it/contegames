@@ -1,7 +1,8 @@
 """Textes français et anglais des 7 jeux ajoutés le 13/11/2026 (tools/jeux_novembre.py).
 
 Clés : g = Gnome des Cavernes Enchantées, l = Le Château des Lumières, d = Le Petit Dragon,
-t = Le Tailleur de Nuages, w = Les Rouages Enchantés, u = Royaume des Runes, n = Serpent des Runes.
+t = Le Tailleur de Nuages, w = Les Rouages Enchantés, u = Royaume des Runes, n = Serpent des Runes,
+b = Bastion Boule (ajouté le 03/12/2026 par tools/bastion_boule.py).
 Champs : ey (sur-titre français), card, genre, tag, desc (finit par « Bientôt sur iPhone et Android. »),
 h2, p1, p2, f (3 points forts). Les autres langues : tools/langues_jeux/<code>.json, clé « <jeu>.<champ> »
 (f1, f2, f3 pour les points forts).
@@ -71,6 +72,15 @@ FR = dict(
            p1="Le dragon avance sans s’arrêter. Glisse le doigt pour le faire tourner, mange les runes pour grandir et évite les murs et ton propre corps.",
            p2="120 niveaux dans 6 régions, chacune gardée par un boss. Des runes magiques ralentissent le temps, te rendent fantôme ou te protègent.",
            f=["120 niveaux et 6 gardiens", "Des runes magiques aux pouvoirs variés", "Sans compte, jouable hors connexion"]),
+    b=dict(ey="Canon, boulets et fortins",
+           card="Bastion Boule : vise, tire au canon et fais tomber 75 fortins mécaniques dans 3 mondes.",
+           genre="Casse-tête de physique au canon",
+           tag="Vise, tire, fais tout tomber !",
+           desc="Bastion Boule : vise au canon et fais tomber 75 fortins mécaniques dans 3 mondes, avec une vraie physique et des réactions en chaîne. Bientôt sur iPhone et Android.",
+           h2="Un casse-tête de physique au canon",
+           p1="Vise du bout du doigt, suis la trajectoire et lâche le boulet. Colonnes, poutres, voûtes et engrenages : chaque fortin est un petit casse-tête de physique à faire tomber avant la fin du chrono.",
+           p2="75 niveaux dans 3 mondes : les Plateaux du Cuivre, la Mer des Corsaires et la Citadelle d’Airain. Des cibles qui bougent, 3 médailles par niveau, un indice et une seconde chance.",
+           f=["75 niveaux dans 3 mondes", "Une vraie physique et des réactions en chaîne", "Sans compte, jouable hors connexion"]),
 )
 
 EN = dict(
@@ -130,4 +140,12 @@ EN = dict(
            p1="The dragon never stops moving. Swipe to turn it, eat the runes to grow and avoid the walls and your own body.",
            p2="120 levels in 6 regions, each guarded by a boss. Magic runes slow down time, turn you into a ghost or protect you.",
            f=["120 levels and 6 guardians", "Magic runes with different powers", "No account needed, playable offline"]),
+    b=dict(card="Aim the cannon and topple 75 mechanical forts across 3 worlds.",
+           genre="Cannon physics puzzle game",
+           tag="Aim, fire, topple everything!",
+           desc="Bastion Boule: aim the cannon and topple 75 mechanical forts in 3 worlds, with real physics and chain reactions. Coming soon to iPhone and Android.",
+           h2="A cannon physics puzzle",
+           p1="Aim with your finger, follow the trajectory and fire the cannonball. Columns, beams, arches and gears: every fort is a small physics puzzle to topple before the timer runs out.",
+           p2="75 levels in 3 worlds: the Copper Plateaus, the Corsair Sea and the Bronze Citadel. Moving targets, 3 medals per level, a hint and a second chance.",
+           f=["75 levels in 3 worlds", "Real physics and chain reactions", "No account needed, playable offline"]),
 )

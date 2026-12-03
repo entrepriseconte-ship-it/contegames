@@ -47,6 +47,7 @@ NAMES = {
     "rouagesenchantes/": "Les Rouages Enchantés",
     "royaumedesrunes/": "Royaume des Runes",
     "serpentdesrunes/": "Serpent des Runes",
+    "bastionboule/": "Bastion Boule",
 }
 
 ICON = ('<svg class="apple-logo" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'

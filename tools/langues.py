@@ -24,7 +24,7 @@ DOMAIN = "https://contegames.com"
 GROUPS = ["", "cocoboum/", "royaumedesmotscroises/", "mieuxchaquejour/", "tableauxensorceles/",
           "caligulavsgladiators/", "sauvequifleche/", "royaumedesenigmes/",
           "gnomedescavernes/", "chateaudeslumieres/", "petitdragon/", "tailleurdenuages/",
-          "rouagesenchantes/", "royaumedesrunes/", "serpentdesrunes/"]
+          "rouagesenchantes/", "royaumedesrunes/", "serpentdesrunes/", "bastionboule/"]
 
 # folder, hreflang, name of the language in itself (menu order = this order)
 LANGS = [
