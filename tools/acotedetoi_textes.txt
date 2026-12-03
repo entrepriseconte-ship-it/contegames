@@ -1,0 +1,140 @@
+fr|Guide de voyage en France|À Côté de Toi : que voir, où manger, où dormir. 500 villes de France, 45 000 lieux et 1 482 châteaux, avec carte et horaires.
+en|Travel guide to France|À Côté de Toi: what to see, where to eat, where to sleep. 500 French cities, 45,000 places and 1,482 castles, with map and opening hours.
+es|Guía de viaje por Francia|À Côté de Toi: qué ver, dónde comer y dónde dormir. 500 ciudades de Francia, 45 000 lugares y 1 482 castillos, con mapa y horarios.
+de|Reiseführer für Frankreich|À Côté de Toi: Was sehen, wo essen, wo schlafen? 500 Städte in Frankreich, 45.000 Orte und 1.482 Schlösser, mit Karte und Öffnungszeiten.
+it|Guida di viaggio della Francia|À Côté de Toi: cosa vedere, dove mangiare, dove dormire. 500 città francesi, 45.000 luoghi e 1.482 castelli, con mappa e orari.
+pt|Guia de viagem de França|À Côté de Toi: o que ver, onde comer, onde dormir. 500 cidades de França, 45 000 locais e 1482 castelos, com mapa e horários.
+ja|フランス旅行ガイド|À Côté de Toi：見どころ、食事、宿泊。フランスの500都市、45,000スポット、1,482の城を地図と営業時間つきで。
+ko|프랑스 여행 가이드|À Côté de Toi: 볼거리, 맛집, 숙소까지. 프랑스 500개 도시, 45,000곳의 장소와 1,482개의 성을 지도와 영업시간과 함께.
+zh-cn|法国旅行指南|À Côté de Toi：看什么、吃什么、住哪里。法国500座城市、45,000个地点和1,482座城堡，附地图和营业时间。
+zh-tw|法國旅遊指南|À Côté de Toi：看什麼、吃什麼、住哪裡。法國500座城市、45,000個地點和1,482座城堡，附地圖和營業時間。
+hi|फ़्रांस यात्रा गाइड|À Côté de Toi: क्या देखें, कहाँ खाएँ, कहाँ ठहरें। फ़्रांस के 500 शहर, 45,000 जगहें और 1,482 महल, नक्शे और समय के साथ।
+id|Panduan wisata Prancis|À Côté de Toi: apa yang dilihat, di mana makan, di mana menginap. 500 kota di Prancis, 45.000 tempat, dan 1.482 kastel, lengkap dengan peta dan jam buka.
+pt-br|Guia de viagem da França|À Côté de Toi: o que ver, onde comer, onde dormir. 500 cidades da França, 45 mil lugares e 1.482 castelos, com mapa e horários.
+es-mx|Guía de viaje por Francia|À Côté de Toi: qué ver, dónde comer y dónde dormir. 500 ciudades de Francia, 45,000 lugares y 1,482 castillos, con mapa y horarios.
+ar|دليل سياحي لفرنسا|À Côté de Toi: ماذا تزور، أين تأكل، أين تنام. 500 مدينة فرنسية و45000 مكان و1482 قصرًا، مع خريطة ومواعيد العمل.
+tr|Fransa seyahat rehberi|À Côté de Toi: ne görülür, nerede yenir, nerede kalınır? Fransa'dan 500 şehir, 45.000 yer ve 1.482 şato, harita ve açılış saatleriyle.
+ru|Путеводитель по Франции|À Côté de Toi: что посмотреть, где поесть, где переночевать. 500 городов Франции, 45 000 мест и 1482 замка с картой и часами работы.
+nl|Reisgids voor Frankrijk|À Côté de Toi: wat zien, waar eten, waar slapen. 500 Franse steden, 45.000 plekken en 1.482 kastelen, met kaart en openingstijden.
+pl|Przewodnik po Francji|À Côté de Toi: co zobaczyć, gdzie zjeść, gdzie spać. 500 miast Francji, 45 000 miejsc i 1482 zamki, z mapą i godzinami otwarcia.
+th|คู่มือท่องเที่ยวฝรั่งเศส|À Côté de Toi: เที่ยวที่ไหน กินที่ไหน พักที่ไหน 500 เมืองในฝรั่งเศส 45,000 สถานที่ และปราสาท 1,482 แห่ง พร้อมแผนที่และเวลาเปิดทำการ
+vi|Cẩm nang du lịch Pháp|À Côté de Toi: tham quan gì, ăn ở đâu, ngủ ở đâu. 500 thành phố của Pháp, 45.000 địa điểm và 1.482 lâu đài, kèm bản đồ và giờ mở cửa.
+uk|Путівник Францією|À Côté de Toi: що подивитися, де поїсти, де переночувати. 500 міст Франції, 45 000 місць і 1482 замки з мапою та годинами роботи.
+sv|Reseguide till Frankrike|À Côté de Toi: vad du ska se, var du ska äta och sova. 500 franska städer, 45 000 platser och 1 482 slott, med karta och öppettider.
+ms|Panduan pelancongan Perancis|À Côté de Toi: apa yang hendak dilihat, di mana makan, di mana tidur. 500 bandar di Perancis, 45,000 tempat dan 1,482 istana, dengan peta dan waktu buka.
+ro|Ghid de călătorie prin Franța|À Côté de Toi: ce să vezi, unde să mănânci, unde să dormi. 500 de orașe din Franța, 45.000 de locuri și 1.482 de castele, cu hartă și program.
+el|Ταξιδιωτικός οδηγός Γαλλίας|À Côté de Toi: τι να δεις, πού να φας, πού να μείνεις. 500 γαλλικές πόλεις, 45.000 τοποθεσίες και 1.482 κάστρα, με χάρτη και ωράρια.
+cs|Cestovní průvodce Francií|À Côté de Toi: co vidět, kde jíst, kde spát. 500 francouzských měst, 45 000 míst a 1 482 zámků s mapou a otevírací dobou.
+hu|Franciaországi útikalauz|À Côté de Toi: mit nézz meg, hol egyél, hol aludj. 500 francia város, 45 000 hely és 1482 kastély, térképpel és nyitvatartással.
+fi|Ranskan matkaopas|À Côté de Toi: mitä nähdä, missä syödä, missä yöpyä. 500 Ranskan kaupunkia, 45 000 kohdetta ja 1 482 linnaa kartan ja aukioloaikojen kera.
+he|מדריך טיולים לצרפת|À Côté de Toi: מה לראות, איפה לאכול, איפה לישון. 500 ערים בצרפת, 45,000 מקומות ו-1,482 טירות, עם מפה ושעות פתיחה.
+da|Rejseguide til Frankrig|À Côté de Toi: hvad du skal se, hvor du skal spise og sove. 500 franske byer, 45.000 steder og 1.482 slotte med kort og åbningstider.
+nb|Reiseguide til Frankrike|À Côté de Toi: hva du skal se, hvor du skal spise og sove. 500 franske byer, 45 000 steder og 1 482 slott, med kart og åpningstider.
+sk|Cestovný sprievodca Francúzskom|À Côté de Toi: čo vidieť, kde jesť, kde spať. 500 francúzskych miest, 45 000 miest a 1 482 zámkov s mapou a otváracími hodinami.
+bg|Пътеводител за Франция|À Côté de Toi: какво да видиш, къде да ядеш, къде да спиш. 500 френски града, 45 000 места и 1482 замъка, с карта и работно време.
+hr|Turistički vodič po Francuskoj|À Côté de Toi: što vidjeti, gdje jesti, gdje spavati. 500 francuskih gradova, 45.000 mjesta i 1.482 dvorca, s kartom i radnim vremenom.
+sl|Turistični vodnik po Franciji|À Côté de Toi: kaj videti, kje jesti, kje prespati. 500 francoskih mest, 45.000 krajev in 1.482 gradov, z zemljevidom in delovnim časom.
+lt|Kelionių po Prancūziją gidas|À Côté de Toi: ką pamatyti, kur pavalgyti, kur nakvoti. 500 Prancūzijos miestų, 45 000 vietų ir 1 482 pilys su žemėlapiu ir darbo laiku.
+lv|Ceļvedis pa Franciju|À Côté de Toi: ko redzēt, kur paēst, kur palikt pa nakti. 500 Francijas pilsētas, 45 000 vietu un 1482 pilis ar karti un darba laiku.
+et|Prantsusmaa reisijuht|À Côté de Toi: mida vaadata, kus süüa, kus ööbida. 500 Prantsusmaa linna, 45 000 kohta ja 1482 lossi koos kaardi ja lahtiolekuaegadega.
+ca|Guia de viatge de França|À Côté de Toi: què veure, on menjar, on dormir. 500 ciutats de França, 45.000 llocs i 1.482 castells, amb mapa i horaris.
+is|Ferðahandbók um Frakkland|À Côté de Toi: hvað á að skoða, hvar á að borða og gista. 500 franskar borgir, 45.000 staðir og 1.482 kastalar, með korti og opnunartímum.
+sr|Туристички водич кроз Француску|À Côté de Toi: шта видети, где јести, где спавати. 500 француских градова, 45.000 места и 1.482 замка, са мапом и радним временом.
+fil|Gabay sa paglalakbay sa France|À Côté de Toi: ano ang makikita, saan kakain, saan matutulog. 500 lungsod ng France, 45,000 lugar at 1,482 kastilyo, may mapa at oras ng bukas.
+af|Reisgids vir Frankryk|À Côté de Toi: wat om te sien, waar om te eet en te slaap. 500 Franse stede, 45 000 plekke en 1 482 kastele, met kaart en openingstye.
+sw|Mwongozo wa safari wa Ufaransa|À Côté de Toi: nini cha kuona, wapi pa kula, wapi pa kulala. Miji 500 ya Ufaransa, maeneo 45,000 na kasri 1,482, pamoja na ramani na saa za kufungua.
+bn|ফ্রান্স ভ্রমণ গাইড|À Côté de Toi: কী দেখবেন, কোথায় খাবেন, কোথায় থাকবেন। ফ্রান্সের ৫০০ শহর, ৪৫,০০০ জায়গা আর ১,৪৮২টি দুর্গ, মানচিত্র আর খোলার সময়সহ।
+ta|பிரான்ஸ் பயண வழிகாட்டி|À Côté de Toi: என்ன பார்க்கலாம், எங்கே சாப்பிடலாம், எங்கே தங்கலாம். பிரான்சின் 500 நகரங்கள், 45,000 இடங்கள், 1,482 கோட்டைகள், வரைபடம் மற்றும் நேரங்களுடன்.
+kk|Франция бойынша саяхат нұсқаулығы|À Côté de Toi: не көру керек, қайда тамақтану, қайда түнеу. Францияның 500 қаласы, 45 000 орын және 1482 сарай, картасы мен жұмыс уақытымен.
+ka|საფრანგეთის სამოგზაურო გზამკვლევი|À Côté de Toi: რა ნახო, სად ჭამო, სად დაიძინო. საფრანგეთის 500 ქალაქი, 45 000 ადგილი და 1482 ციხე-სასახლე, რუკით და სამუშაო საათებით.
+az|Fransa səyahət bələdçisi|À Côté de Toi: nə görmək, harada yemək, harada qalmaq. Fransanın 500 şəhəri, 45 000 məkan və 1482 qəsr, xəritə və iş saatları ilə.
+sq|Udhëzues udhëtimi për Francën|À Côté de Toi: çfarë të shohësh, ku të hash, ku të flesh. 500 qytete të Francës, 45 000 vende dhe 1 482 kështjella, me hartë dhe orare.
+mk|Туристички водич низ Франција|À Côté de Toi: што да видиш, каде да јадеш, каде да спиеш. 500 француски градови, 45.000 места и 1.482 замоци, со мапа и работно време.
+hy|Ֆրանսիայի ճանապարհորդական ուղեցույց|À Côté de Toi. ինչ տեսնել, որտեղ ուտել, որտեղ քնել։ Ֆրանսիայի 500 քաղաք, 45 000 վայր և 1482 դղյակ՝ քարտեզով և աշխատանքային ժամերով։
+uz|Fransiya boʻyicha sayohat qoʻllanmasi|À Côté de Toi: nimani koʻrish, qayerda ovqatlanish, qayerda tunash. Fransiyaning 500 shahri, 45 000 joy va 1482 qasr, xarita va ish vaqtlari bilan.
+gl|Guía de viaxe por Francia|À Côté de Toi: que ver, onde comer e onde durmir. 500 cidades de Francia, 45.000 lugares e 1.482 castelos, con mapa e horarios.
+eu|Frantziako bidaia-gida|À Côté de Toi: zer ikusi, non jan, non lo egin. Frantziako 500 hiri, 45.000 leku eta 1.482 gaztelu, maparekin eta ordutegiekin.
+mr|फ्रान्स प्रवास मार्गदर्शक|À Côté de Toi: काय पाहावे, कुठे खावे, कुठे राहावे. फ्रान्सची 500 शहरे, 45,000 ठिकाणे आणि 1,482 किल्ले-महाल, नकाशा आणि वेळांसह.
+te|ఫ్రాన్స్ ప్రయాణ గైడ్|À Côté de Toi: ఏమి చూడాలి, ఎక్కడ తినాలి, ఎక్కడ ఉండాలి. ఫ్రాన్స్‌లోని 500 నగరాలు, 45,000 ప్రదేశాలు, 1,482 కోటలు, మ్యాప్ మరియు సమయాలతో.
+ne|फ्रान्स यात्रा गाइड|À Côté de Toi: के हेर्ने, कहाँ खाने, कहाँ बस्ने। फ्रान्सका ५०० सहर, ४५,००० ठाउँ र १,४८२ दरबार, नक्सा र समयसहित।
+si|ප්‍රංශ සංචාරක මාර්ගෝපදේශය|À Côté de Toi: බලන්නේ කුමක්ද, කන්නේ කොහේද, නවතින්නේ කොහේද. ප්‍රංශයේ නගර 500ක්, ස්ථාන 45,000ක් සහ මාලිගා 1,482ක්, සිතියම සහ වේලාවන් සමඟ.
+pa|ਫ਼ਰਾਂਸ ਯਾਤਰਾ ਗਾਈਡ|À Côté de Toi: ਕੀ ਵੇਖਣਾ, ਕਿੱਥੇ ਖਾਣਾ, ਕਿੱਥੇ ਰੁਕਣਾ। ਫ਼ਰਾਂਸ ਦੇ 500 ਸ਼ਹਿਰ, 45,000 ਥਾਵਾਂ ਅਤੇ 1,482 ਮਹਿਲ, ਨਕਸ਼ੇ ਅਤੇ ਸਮਿਆਂ ਨਾਲ।
+gu|ફ્રાન્સ પ્રવાસ માર્ગદર્શિકા|À Côté de Toi: શું જોવું, ક્યાં ખાવું, ક્યાં રહેવું. ફ્રાન્સનાં 500 શહેરો, 45,000 સ્થળો અને 1,482 કિલ્લા-મહેલ, નકશા અને સમય સાથે.
+kn|ಫ್ರಾನ್ಸ್ ಪ್ರವಾಸ ಮಾರ್ಗದರ್ಶಿ|À Côté de Toi: ಏನು ನೋಡಬೇಕು, ಎಲ್ಲಿ ತಿನ್ನಬೇಕು, ಎಲ್ಲಿ ಉಳಿಯಬೇಕು. ಫ್ರಾನ್ಸ್‌ನ 500 ನಗರಗಳು, 45,000 ಸ್ಥಳಗಳು ಮತ್ತು 1,482 ಕೋಟೆ-ಅರಮನೆಗಳು, ನಕ್ಷೆ ಮತ್ತು ಸಮಯಗಳೊಂದಿಗೆ.
+ml|ഫ്രാൻസ് യാത്രാ ഗൈഡ്|À Côté de Toi: എന്ത് കാണണം, എവിടെ കഴിക്കണം, എവിടെ താമസിക്കണം. ഫ്രാൻസിലെ 500 നഗരങ്ങൾ, 45,000 സ്ഥലങ്ങൾ, 1,482 കോട്ടകൾ, മാപ്പും സമയങ്ങളും സഹിതം.
+km|មគ្គុទ្ទេសក៍ទេសចរណ៍ប្រទេសបារាំង|À Côté de Toi៖ មើលអ្វី ញ៉ាំនៅណា ស្នាក់នៅណា។ ទីក្រុង 500 នៃប្រទេសបារាំង ទីកន្លែង 45,000 និងប្រាសាទ 1,482 មានផែនទី និងម៉ោងបើក។
+lo|ຄູ່ມືທ່ອງທ່ຽວຝຣັ່ງ|À Côté de Toi: ເບິ່ງຫຍັງ, ກິນຢູ່ໃສ, ນອນຢູ່ໃສ. 500 ເມືອງຂອງຝຣັ່ງ, 45,000 ສະຖານທີ່ ແລະ 1,482 ປາສາດ, ພ້ອມແຜນທີ່ ແລະ ເວລາເປີດ.
+my|ပြင်သစ် ခရီးသွားလမ်းညွှန်|À Côté de Toi: ဘာကြည့်မလဲ၊ ဘယ်မှာစားမလဲ၊ ဘယ်မှာတည်းမလဲ။ ပြင်သစ်မြို့ ၅၀၀၊ နေရာ ၄၅,၀၀၀ နှင့် ရဲတိုက် ၁,၄၈၂ ခု၊ မြေပုံနှင့် ဖွင့်ချိန်များပါဝင်သည်။
+mn|Францын аялалын хөтөч|À Côté de Toi: юу үзэх, хаана хооллох, хаана хонох. Францын 500 хот, 45 000 газар, 1482 шилтгээн, газрын зураг, цагийн хуваарьтай.
+am|የፈረንሳይ የጉዞ መመሪያ|À Côté de Toi፦ ምን ማየት፣ የት መብላት፣ የት ማደር። 500 የፈረንሳይ ከተሞች፣ 45,000 ቦታዎች እና 1,482 ቤተ መንግሥቶች ከካርታ እና የሥራ ሰዓት ጋር።
+cy|Tywysydd teithio i Ffrainc|À Côté de Toi: beth i'w weld, ble i fwyta, ble i gysgu. 500 o drefi Ffrainc, 45,000 o leoedd a 1,482 o gestyll, gyda map ac oriau agor.
+fa|راهنمای سفر فرانسه|À Côté de Toi: چه ببینی، کجا غذا بخوری، کجا بمانی. ۵۰۰ شهر فرانسه، ۴۵٬۰۰۰ مکان و ۱٬۴۸۲ قلعه، با نقشه و ساعت کاری.
+ur|فرانس سفری گائیڈ|À Côté de Toi: کیا دیکھیں، کہاں کھائیں، کہاں ٹھہریں۔ فرانس کے 500 شہر، 45,000 مقامات اور 1,482 قلعے، نقشے اور اوقات کے ساتھ۔
+ga|Treoir taistil don Fhrainc|À Côté de Toi: cad atá le feiceáil, cá háit le hithe agus le codladh. 500 cathair sa Fhrainc, 45,000 áit agus 1,482 caisleán, le léarscáil agus uaireanta oscailte.
+mt|Gwida tal-ivvjaġġar għal Franza|À Côté de Toi: x'tara, fejn tiekol, fejn torqod. 500 belt ta' Franza, 45,000 post u 1,482 kastell, b'mappa u ħinijiet.
+lb|Reesguide fir Frankräich|À Côté de Toi: wat kucken, wou iessen, wou schlofen. 500 franséisch Stied, 45.000 Plazen an 1.482 Schlässer, mat Kaart an Ëffnungszäiten.
+be|Даведнік па Францыі|À Côté de Toi: што паглядзець, дзе паесці, дзе пераначаваць. 500 гарадоў Францыі, 45 000 месцаў і 1482 замкі з картай і гадзінамі працы.
+jv|Pandhuan wisata Prancis|À Côté de Toi: apa sing kudu dideleng, mangan ing ngendi, turu ing ngendi. 500 kutha ing Prancis, 45.000 panggonan lan 1.482 kastil, nganggo peta lan jam bukak.
+zu|Umhlahlandlela wokuvakasha eFrance|À Côté de Toi: okufanele ukubone, lapho ungadla khona, lapho ungalala khona. Amadolobha angu-500 aseFrance, izindawo ezingu-45 000 nezinqaba ezingu-1 482, kanye nebalazwe nezikhathi zokuvula.
+ha|Jagoran tafiya a Faransa|À Côté de Toi: abin da za a gani, inda za a ci abinci, inda za a kwana. Birane 500 na Faransa, wurare 45,000 da manyan gidaje 1,482, tare da taswira da lokutan buɗewa.
+so|Hagaha safarka Faransiiska|À Côté de Toi: waxa la arko, meesha wax laga cuno, meesha la seexdo. 500 magaalo oo Faransiis ah, 45,000 goob iyo 1,482 qalcadood, khariidad iyo saacadaha furitaanka.
+tg|Роҳнамои сафар ба Фаронса|À Côté de Toi: чӣ дидан, дар куҷо хӯрдан, дар куҷо хоб рафтан. 500 шаҳри Фаронса, 45 000 макон ва 1482 қаср, бо харита ва соатҳои корӣ.
+ky|Франция боюнча саякат колдонмосу|À Côté de Toi: эмнени көрүү, кайда тамактануу, кайда түнөө. Франциянын 500 шаары, 45 000 жер жана 1482 сепил, картасы жана иш убактысы менен.
+tk|Fransiýa syýahat gollanmasy|À Côté de Toi: näme görmeli, nirede iýmeli, nirede ýatmaly. Fransiýanyň 500 şäheri, 45 000 ýer we 1482 köşk, kartasy we iş wagtlary bilen.
+ku|Rêbera rêwîtiyê ya Fransayê|À Côté de Toi: çi bibînî, li ku bixwî, li ku razê. 500 bajarên Fransayê, 45 000 cih û 1 482 qesr, bi nexşe û demjimêrên vebûnê.
+yo|Ìtọ́sọ́nà ìrìn-àjò ní Faransé|À Côté de Toi: ohun tí o máa wò, ibi tí o máa jẹun, ibi tí o máa sùn. Ìlú 500 ní Faransé, ibi 45,000 àti ààfin 1,482, pẹ̀lú máàpù àti àkókò ìṣísílẹ̀.
+ig|Nduzi njem France|À Côté de Toi: ihe ị ga-ahụ, ebe ị ga-eri nri, ebe ị ga-ehi ụra. Obodo 500 nke France, ebe 45,000 na ụlọ eze 1,482, nwere maapụ na oge mmeghe.
+mg|Torolalana fitsangatsanganana any Frantsa|À Côté de Toi: inona no hojerena, aiza no hisakafoanana, aiza no hatoriana. Tanàna 500 any Frantsa, toerana 45 000 ary lapa 1 482, misy sarintany sy ora fisokafana.
+sn|Gwaro rekufamba muFrance|À Côté de Toi: zvekuona, kwekudya, kwekurara. Maguta 500 eFrance, nzvimbo 45 000 nedzimba dzamambo 1 482, nemepu nenguva dzekuvhura.
+xh|Isikhokelo sokuhamba eFransi|À Côté de Toi: into yokubona, apho unokutya khona, apho unokulala khona. Iidolophu ezingama-500 zaseFransi, iindawo ezingama-45 000 neenqaba ezingama-1 482, kunye nemaphu namaxesha okuvula.
+ny|Wotsogolera maulendo ku France|À Côté de Toi: zoyenera kuona, kodyera, kogona. Mizinda 500 ya ku France, malo 45,000 ndi nyumba zachifumu 1,482, ndi mapu ndi nthawi zotsegulira.
+ceb|Giya sa pagbiyahe sa France|À Côté de Toi: unsay tan-awon, asa mokaon, asa matulog. 500 ka siyudad sa France, 45,000 ka lugar ug 1,482 ka kastilyo, uban ang mapa ug oras sa pag-abli.
+ht|Gid vwayaj an Frans|À Côté de Toi: kisa pou wè, ki kote pou manje, ki kote pou dòmi. 500 vil an Frans, 45 000 kote ak 1 482 chato, ak kat ak lè louvri.
+mi|Aratohu haerenga mō Wīwī|À Côté de Toi: he aha hei mātakitaki, kei hea te kai, kei hea te moe. 500 tāone o Wīwī, 45,000 wāhi me ngā whare rangatira 1,482, me te mahere me ngā hāora tuwhera.
+sm|Ta'iala malaga mo Farani|À Côté de Toi: o le a e va'ai i ai, o fea e 'ai ai, o fea e moe ai. 500 'a'ai o Farani, 45,000 nofoaga ma maota 1,482, ma se fa'afanua ma itula tatala.
+st|Tataiso ea maeto Fora|À Côté de Toi: seo u ka se bonang, moo u ka jang teng, moo u ka robalang teng. Litoropo tse 500 tsa Fora, libaka tse 45 000 le liqhobosheane tse 1 482, le 'mapa le linako tsa ho bula.
+rw|Umuyobozi w'ingendo mu Bufaransa|À Côté de Toi: ibyo kureba, aho kurya, aho kurara. Imijyi 500 yo mu Bufaransa, ahantu 45 000 n'ingoro 1 482, hamwe n'ikarita n'amasaha yo gufungura.
+om|Qajeelfama imala Faransaay|À Côté de Toi: maal ilaaluu, eessatti nyaachuu, eessatti rafuu. Magaalaawwan Faransaay 500, bakkeewwan 45,000 fi masaraawwan 1,482, kaartaa fi sa'aatii banamuu waliin.
+ti|ናይ ፈረንሳ መገሻ መምርሒ|À Côté de Toi፦ እንታይ ትርኢ፣ ኣበይ ትበልዕ፣ ኣበይ ትሓድር። 500 ከተማታት ፈረንሳ፣ 45,000 ቦታታትን 1,482 ኣብያተ-መንግስትን ምስ ካርታን ናይ ስራሕ ሰዓታትን።
+eo|Vojaĝgvidilo por Francio|À Côté de Toi: kion vidi, kie manĝi, kie dormi. 500 francaj urboj, 45 000 lokoj kaj 1 482 kasteloj, kun mapo kaj malfermohoroj.
+co|Guida di viaghju per a Francia|À Côté de Toi: ciò chì ci hè da vede, induve manghjà, induve dorme. 500 cità di Francia, 45 000 lochi è 1 482 castelli, cù carta è orarii.
+as|ফ্ৰান্স ভ্ৰমণ গাইড|À Côté de Toi: কি চাব, ক'ত খাব, ক'ত থাকিব। ফ্ৰান্সৰ ৫০০খন চহৰ, ৪৫,০০০ ঠাই আৰু ১,৪৮২টা দুৰ্গ, মানচিত্ৰ আৰু সময়সূচীৰ সৈতে।
+or|ଫ୍ରାନ୍ସ ଭ୍ରମଣ ଗାଇଡ୍|À Côté de Toi: କ'ଣ ଦେଖିବେ, କେଉଁଠି ଖାଇବେ, କେଉଁଠି ରହିବେ। ଫ୍ରାନ୍ସର ୫୦୦ ସହର, ୪୫,୦୦୦ ସ୍ଥାନ ଏବଂ ୧,୪୮୨ ଦୁର୍ଗ, ମାନଚିତ୍ର ଓ ସମୟ ସହିତ।
+ps|د فرانسې د سفر لارښود|À Côté de Toi: څه وګورې، چېرته وخورې، چېرته ودرېږې. د فرانسې ۵۰۰ ښارونه، ۴۵۰۰۰ ځایونه او ۱۴۸۲ ماڼۍ، د نقشې او کاري وختونو سره.
+sd|فرانس سفر گائيڊ|À Côté de Toi: ڇا ڏسجي، ڪٿي کائجي، ڪٿي رهجي. فرانس جا 500 شهر، 45,000 هنڌ ۽ 1,482 محل، نقشي ۽ وقتن سان.
+fy|Reisgids foar Frankryk|À Côté de Toi: wat sjen, wêr ite, wêr sliepe. 500 Frânske stêden, 45.000 plakken en 1.482 kastielen, mei kaart en iepeningstiden.
+gd|Iùl siubhail don Fhraing|À Côté de Toi: dè a chì thu, càite an ith thu, càite an caidil thu. 500 baile san Fhraing, 45,000 àite is 1,482 caisteal, le mapa is uairean fosglaidh.
+tt|Франция буенча сәяхәт кулланмасы|À Côté de Toi: нәрсә карарга, кайда ашарга, кайда йокларга. Франциянең 500 шәһәре, 45 000 урын һәм 1482 сарай, картасы һәм эш вакытлары белән.
+ln|Motambwisi ya mobembo na France|À Côté de Toi: nini ya kotala, wapi ya kolya, wapi ya kolala. Bingumba 500 ya France, bisika 45 000 mpe bandako ya bakonzi 1 482, na karte mpe ngonga ya kofungola.
+wo|Gindikaay tukki ci Faraas|À Côté de Toi: lan ngay seet, fan ngay lekk, fan ngay fanaan. 500 dëkk ci Faraas, 45 000 bérab ak 1 482 kër buur, ak kart ak waxtuy ubbi.
+ak|Akwankyerɛ ma France akwantu|À Côté de Toi: deɛ wobɛhwɛ, faako a wobɛdidi, faako a wobɛda. France nkuro 500, mmeae 45,000 ne ahemfie 1,482, a asase mfonini ne bere a wobue ka ho.
+bho|फ्रांस यात्रा गाइड|À Côté de Toi: का देखीं, कहाँ खाईं, कहाँ ठहरीं। फ्रांस के 500 शहर, 45,000 जगह आ 1,482 महल, नक्सा आ समय के साथे।
+mai|फ्रांस यात्रा मार्गदर्शिका|À Côté de Toi: की देखी, कतय खाइ, कतय रही। फ्रांसक 500 शहर, 45,000 स्थान आ 1,482 महल, नक्शा आ समयक संग।
+ug|فرانسىيە ساياھەت يېتەكچىسى|À Côté de Toi: نېمىنى كۆرۈش، قەيەردە تاماق يېيىش، قەيەردە قونۇش. فرانسىيەنىڭ 500 شەھىرى، 45 مىڭ ئورۇن ۋە 1482 ئوردا، خەرىتە ۋە ئىش ۋاقتى بىلەن.
+yi|רייזע־וועגווײַזער פֿאַר פֿראַנקרײַך|À Côté de Toi: וואָס צו זען, וווּ צו עסן, וווּ צו שלאָפֿן. 500 פֿראַנצויזישע שטעט, 45,000 ערטער און 1,482 שלעסער, מיט אַ מאַפּע און עפֿן־שעהען.
+qu|Francia llaqtapi puriy pusaq|À Côté de Toi: imata qhawanapaq, maypi mikhunapaq, maypi puñunapaq. Franciapi 500 llaqtakuna, 45 000 kitikuna, 1 482 castillokuna ima, mapawan, kichasqa pachakunawan.
+gn|Tape rechauka Francia-pe|À Côté de Toi: mbaʼépa rehecháta, moõpa rekarúta, moõpa reke. 500 táva Francia-pe, 45 000 tenda ha 1 482 óga guasu, mapa ha aravo ojepeʼa jave reheve.
+tn|Kaedi ya mesepele kwa Fora|À Côté de Toi: se o ka se bonang, kwa o ka jang teng, kwa o ka robalang teng. Ditoropo di le 500 tsa Fora, mafelo a le 45 000 le dintlo tsa bogosi di le 1 482, le mmapa le dinako tsa go bula.
+lg|Omulagirizi w'olugendo mu Bufalansa|À Côté de Toi: eby'okulaba, w'olya, w'osula. Ebibuga 500 eby'e Bufalansa, ebifo 45,000 n'embiri 1,482, n'maapu n'essaawa ez'okuggulawo.
+bm|Tagama ladilikan Faransi kɔnɔ|À Côté de Toi: mun ka kan ka ye, i bɛ dumuni kɛ min, i bɛ da min. Faransi dugu 500, yɔrɔ 45 000 ani masaso 1 482, ni kartiw ani dayɛlɛ waati ye.
+ba|Франция буйынса сәйәхәт ҡулланмаһы|À Côté de Toi: нимә ҡарарға, ҡайҙа ашарға, ҡайҙа йоҡларға. Францияның 500 ҡалаһы, 45 000 урын һәм 1482 һарай, картаһы һәм эш ваҡыттары менән.
+ckb|ڕێبەری گەشت بۆ فەرەنسا|À Côté de Toi: چی ببینیت، لە کوێ نان بخۆیت، لە کوێ بمێنیتەوە. ٥٠٠ شاری فەرەنسا، ٤٥٬٠٠٠ شوێن و ١٬٤٨٢ کۆشک، لەگەڵ نەخشە و کاتەکانی کردنەوە.
+dv|ފަރަންސޭސިވިލާތުގެ ދަތުރު ގައިޑް|À Côté de Toi: ބަލާނީ ކޮން ތަނެއް، ކާނީ ކޮންތާކު، ނިދާނީ ކޮންތާކު. ފަރަންސޭސިވިލާތުގެ 500 ސިޓީ، 45,000 ތަން އަދި 1,482 ގަނޑުވަރު، މެޕާއި ހުޅުވާ ގަޑިތަކާއެކު.
+bo|ཕ་རན་སིའི་ཡུལ་སྐོར་ལམ་སྟོན།|À Côté de Toi: ཅི་ལྟ་དགོས། གང་དུ་ཟ་དགོས། གང་དུ་ཉལ་དགོས། ཕ་རན་སིའི་གྲོང་ཁྱེར་ ༥༠༠། ས་ཆ་ ༤༥༠༠༠། པོ་བྲང་ ༡༤༨༢། ས་ཁྲ་དང་ཁ་ཕྱེ་དུས་ཚོད་བཅས།
+sa|फ्रान्सदेशयात्रामार्गदर्शिका|À Côté de Toi: किं द्रष्टव्यम्, कुत्र भोक्तव्यम्, कुत्र वस्तव्यम्। फ्रान्सदेशस्य ५०० नगराणि, ४५,००० स्थानानि, १,४८२ प्रासादाः च, मानचित्रेण समयैः च सह।
+fo|Ferðavegleiðing til Frakland|À Côté de Toi: hvat skal síggjast, hvar skal etast og sovast. 500 fronsk býir, 45.000 støð og 1.482 borgir, við korti og upplatingartíðum.
+ay|Franciana sarnaqañ irpiri|À Côté de Toi: kuns uñjañataki, kawkhans manq'añataki, kawkhans ikiñataki. Franciana 500 markanaka, 45 000 chiqanaka, 1 482 castillonaka, mapampi, jist'arañ pachanakampi.
+kok|फ्रान्स भोंवडेचो मार्गदर्शक|À Côté de Toi: कितें पळोवप, खंय जेवप, खंय रावप. फ्रान्सांतलीं 500 शारां, 45,000 जागो आनी 1,482 राजवाडे, नकासो आनी वेळांसयत.
+haw|Alakaʻi huakaʻi no Palani|À Côté de Toi: he aha e nānā ai, ma hea e ʻai ai, ma hea e moe ai. 500 kūlanakauhale o Palani, 45,000 wahi a me 1,482 hale aliʻi, me ka palapala ʻāina a me nā hola wehe.
+ts|Nkongomiso wa maendzo eFurwa|À Côté de Toi: leswi u nga swi vonaka, laha u nga dyaka kona, laha u nga etlelaka kona. Madoroba ya 500 ya Furwa, tindhawu ta 45 000 ni tiyindlu ta vuhosi ta 1 482, ni mepe ni tinkarhi to pfula.
+ee|Mɔfiame na mɔzɔzɔ le France|À Côté de Toi: nu si nàkpɔ, afi si nàɖu nu, afi si nàdɔ. France duwo 500, teƒe 45 000 kple fiasã 1 482, kple anyigbatata kple ʋuʋugaƒoƒowo.
+nn|Reiseguide til Frankrike|À Côté de Toi: kva du skal sjå, kvar du skal ete og sove. 500 franske byar, 45 000 stader og 1 482 slott, med kart og opningstider.
+br|Sturlevr beajiñ e Bro-C'hall|À Côté de Toi: petra welet, pelec'h debriñ, pelec'h kousket. 500 kêr e Bro-C'hall, 45 000 lec'h ha 1 482 kastell, gant kartenn hag eurioù digeriñ.
+oc|Guida de viatge per França|À Côté de Toi: qué veire, ont manjar, ont dormir. 500 vilas de França, 45 000 luòcs e 1 482 castèls, amb mapa e oraris.
+sc|Ghia de biàgiu pro sa Frantza|À Côté de Toi: ite bìdere, in ue mandigare, in ue dormire. 500 tzitades de sa Frantza, 45.000 logos e 1.482 casteddos, cun mapa e oràrios.
+rn|Umuyobozi w'ingendo mu Bufaransa|À Côté de Toi: ivyo kuraba, aho kurira, aho kurara. Ibisagara 500 vyo mu Bufaransa, ahantu 45 000 n'ingoro 1 482, hamwe n'ikarata n'amasaha yo kwugurura.
+kg|Ntwadisi ya nkingu na Fwalansa|À Côté de Toi: inki ya kutala, wapi ya kudia, wapi ya kulala. Bambanza 500 ya Fwalansa, bisika 45 000 mpi banzo ya bantotila 1 482, ti karti mpi bangunga ya kukangula.
+cv|Франци тӑрӑх ҫул ҫӳрев кӗнеки|À Côté de Toi: мӗн курмалла, ӑҫта ҫимелле, ӑҫта ҫывӑрмалла. Францин 500 хули, 45 000 вырӑн тата 1482 керменӗ, картӑпа тата ӗҫ вӑхӑчӗпе.
+os|Францы балцы амонӕг|À Côté de Toi: цы фенын, кӕм бахӕрын, кӕм бафынӕй кӕнын. Францы 500 горӕты, 45 000 бынаты ӕмӕ 1482 галуаны, картӕимӕ ӕмӕ куысты рӕстӕгимӕ.
+ce|Францера новкъа хьехамча|À Côté de Toi: хIун хьажа, мичахь кхача баа, мичахь вижа. Францин 500 гIала, 45 000 меттиг, 1482 гIала-керт, картица а, белхан хенашца а.
+ve|Tsumbanḓila ya lwendo ngei Fura|À Côté de Toi: zwine na nga zwi vhona, hune na nga ḽa hone, hune na nga eḓela hone. Ḓorobo dza 500 dza Fura, fhethu ha 45 000 na dzinnḓu dza vhuhosi dza 1 482, na mapa na zwifhinga zwa u vula.

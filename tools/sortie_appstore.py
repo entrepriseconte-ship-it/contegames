@@ -35,7 +35,12 @@ RELEASED = [("sauvequifleche", "Sauve qui Flèche !", "6823751966"),
             # added to the site on 13/11/2026 (tools/jeux_novembre.py), on the App Store since 18/11/2026
             ("royaumedesrunes", "Royaume des Runes", "6833400206"),
             # added to the site on 13/11/2026 (tools/jeux_novembre.py), on the App Store since 19/11/2026
-            ("serpentdesrunes", "Serpent des Runes", "6833437318")]
+            ("serpentdesrunes", "Serpent des Runes", "6833437318"),
+            # added to the site on 13/11/2026 (tools/jeux_novembre.py), on the App Store (checked 03/12/2026)
+            ("chateaudeslumieres", "Le Château des Lumières", "6834346571"),
+            ("petitdragon", "Le Petit Dragon", "6834331961"),
+            # on the App Store since 30/11/2026, added to the site on 03/12/2026 (tools/bastion_boule.py)
+            ("bastionboule", "Bastion Boule", "6839379815")]
 
 # Languages whose description does not end with the page eyebrow:
 # (old last sentence, new last sentence). "{ey}" is the new eyebrow.
