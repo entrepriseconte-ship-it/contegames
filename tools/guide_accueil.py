@@ -282,12 +282,20 @@ T["ar"] = dict(
 )
 
 
+from guide_accueil_lot2 import T2  # noqa: E402  (batch 2, 06/12/2026)
+T.update(T2)
+
+
 def esc(s: str) -> str:
     return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
 
 
-def links(s: str) -> str:
-    return LINK.sub(lambda m: f'<a href="{m.group(1)}/">{esc(NAMES[m.group(1)])}</a>', esc(s))
+def links(s: str, t: dict | None = None) -> str:
+    def one(m):
+        if m.group(1) == "jouer":  # browser games page, from a language home page (/xx/)
+            return f'<a class="guide-play" href="../jouer/">{esc(t["play"][2])}</a>'
+        return f'<a href="{m.group(1)}/">{esc(NAMES[m.group(1)])}</a>'
+    return LINK.sub(one, esc(s))
 
 
 def block(t: dict) -> str:
@@ -296,6 +304,8 @@ def block(t: dict) -> str:
     parts += [f"<p><strong>{esc(label)}</strong> : {links(body)}</p>" if t is T["fr"]
               else f"<p><strong>{esc(label)}</strong>{'：' if t is T['ja'] else ': '}{links(body)}</p>"
               for label, body in t["cats"]]
+    if "play" in t:
+        parts.append(f"<p><strong>{esc(t['play'][0])}</strong>: {links(t['play'][1], t)}</p>")
     parts += [f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in t["faq"]]
     parts.append(f"</section>{END}")
     html = "".join(parts)
