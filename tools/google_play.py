@@ -26,6 +26,15 @@ GAMES = [
     ("sauvequifleche/", "id6823751966", "com.contegames.arrowescape", "Sauve qui Flèche ! Casse-tête", "Sauve qui Flèche !"),
     # On the App Store since 19/11/2026, public on Google Play on 30/11/2026 (listing checked the same day).
     ("gnomedescavernes/", "id6834289564", "com.contegames.gnomedescavernes", "Gnome des Cavernes Enchantées"),
+    # Public on Google Play, checked on 11/12/2026 (store listings opened one by one on Anthony's PC).
+    ("royaumedesrunes/", "id6833400206", "com.contegames.royaumedesrunes", "Royaume des Runes"),
+    ("serpentdesrunes/", "id6833437318", "com.contegames.serpentdesrunes", "Serpent des Runes"),
+    ("chateaudeslumieres/", "id6834346571", "com.contegames.chateaudeslumieres", "Le Château des Lumières"),
+    ("petitdragon/", "id6834331961", "com.contegames.petitdragon", "Le Petit Dragon"),
+    ("bastionboule/", "id6839379815", "com.contegames.bastionboule", "Bastion Boule"),
+    # On Google Play only (11/12/2026): the App Store keeps its "coming soon" button.
+    ("tailleurdenuages/", None, "com.contegames.tailleurdenuages", "Le Tailleur de Nuages"),
+    ("rouagesenchantes/", None, "com.contegames.rouagesenchantes", "Les Rouages Enchantés"),
 ]
 # Texts of a game out on Google Play but not yet on the App Store (French and English pages;
 # other languages keep their "coming soon to iPhone and Android" wording).
