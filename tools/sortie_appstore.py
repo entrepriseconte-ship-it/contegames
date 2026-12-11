@@ -46,7 +46,12 @@ RELEASED = [("sauvequifleche", "Sauve qui Flèche !", "6823751966"),
             ("acroball", "Acroball", "6841109380"),
             ("legrandhotel", "Le Grand Hôtel", "6841109347"),
             ("labyrinthedeminos", "Le Labyrinthe de Minos", "6839468074"),
-            ("chateauboum", "Château Boum !", "6841109182")]
+            ("chateauboum", "Château Boum !", "6841109182"),
+            # on the App Store, checked 11/12/2026 (evening)
+            ("rouagesenchantes", "Les Rouages Enchantés", "6834353952"),
+            ("mangafoot", "Manga Foot", "6843575668"),
+            ("rouelibrebmx", "Roue Libre BMX", "6843575381"),
+            ("tonycontrelesgraffeurs", "Tony Contre Les Graffeurs", "6843575220")]
 
 # Languages whose description does not end with the page eyebrow:
 # (old last sentence, new last sentence). "{ey}" is the new eyebrow.
@@ -59,6 +64,8 @@ DESC_END = {
 # Same, for a game that was already out on Google Play (tools/google_play.py SOON_TEXTS).
 DESC_END_GAME = {
     ("fr", "caligulavsgladiators"): ("Disponible sur Android, bientôt sur iPhone.", "Disponible sur iPhone et Android."),
+    **{("fr", f): ("Disponible sur Android, bientôt sur iPhone.", "Disponible sur iPhone et Android.")
+       for f in ("rouagesenchantes", "mangafoot", "rouelibrebmx", "tonycontrelesgraffeurs")},
 }
 
 

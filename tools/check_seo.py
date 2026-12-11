@@ -56,11 +56,10 @@ GAMES = ["", "cocoboum/", "royaumedesmotscroises/", "mieuxchaquejour/", "tableau
          "origamidesmondes/", "minigrandprix/", "mangafoot/", "rouelibrebmx/",
          "tonycontrelesgraffeurs/", "rivermere/"]
 # Not on the stores yet: their pages and home cards show "coming soon" (button-soon), never a store link.
-UPCOMING = ("tailleurdenuages/", "rouagesenchantes/",  # added 13/11/2026
+UPCOMING = ("tailleurdenuages/",  # added 13/11/2026
             # added 11/12/2026, on Google Play only
             "courrierdescourants/", "manoirdesombres/", "atelieralchimiste/", "braceletdejade/",
-            "origamidesmondes/", "minigrandprix/", "mangafoot/", "rouelibrebmx/",
-            "tonycontrelesgraffeurs/", "rivermere/")
+            "origamidesmondes/", "minigrandprix/", "rivermere/")
 # Out on the App Store (tools/sortie_appstore.py): page -> App Store id.
 # Those still coming to Android must keep the Android coming-soon badge.
 RELEASED = {"sauvequifleche/": "6823751966", "royaumedesenigmes/": "6825285817",
@@ -71,10 +70,14 @@ RELEASED = {"sauvequifleche/": "6823751966", "royaumedesenigmes/": "6825285817",
             "bastionboule/": "6839379815",
             # added 11/12/2026 (tools/jeux_decembre.py)
             "lejardindessaisons/": "6841108587", "acroball/": "6841109380", "legrandhotel/": "6841109347",
-            "labyrinthedeminos/": "6839468074", "chateauboum/": "6841109182"}
+            "labyrinthedeminos/": "6839468074", "chateauboum/": "6841109182",
+            # on the App Store, checked 11/12/2026 (evening)
+            "rouagesenchantes/": "6834353952", "mangafoot/": "6843575668", "rouelibrebmx/": "6843575381",
+            "tonycontrelesgraffeurs/": "6843575220"}
 ON_GOOGLE_PLAY = {"royaumedesenigmes/", "caligulavsgladiators/", "sauvequifleche/", "gnomedescavernes/",
                   "royaumedesrunes/", "serpentdesrunes/", "chateaudeslumieres/", "petitdragon/", "bastionboule/",
-                  "lejardindessaisons/", "acroball/", "legrandhotel/", "labyrinthedeminos/"}  # Google Play button instead of the badge (tools/google_play.py)
+                  "lejardindessaisons/", "acroball/", "legrandhotel/", "labyrinthedeminos/",
+                  "rouagesenchantes/", "mangafoot/", "rouelibrebmx/", "tonycontrelesgraffeurs/"}  # Google Play button instead of the badge (tools/google_play.py)
 # Price not yet confirmed by the studio owner: no free offer is claimed for it.
 PRICE_UNCONFIRMED = ()  # every studio app is free (confirmed by Anthony on 23/10)
 ERRORS = []
