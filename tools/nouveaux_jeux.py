@@ -35,7 +35,11 @@ GAMES = [
 # YouTube video id per game, given by the studio owner.
 VIDEO = {"s": "mhKhM_90sWo", "c": "4BHv3pqZB9U",
          # added 11/12/2026 (tools/video_page_jeu.py): Le Petit Dragon, Bastion Boule
-         "d": "KVaTQiFj4Ws", "b": "XWL_rx_rAks"}
+         "d": "KVaTQiFj4Ws", "b": "XWL_rx_rAks",
+         # added 11/12/2026 (tools/video_page_jeu.py), keyed by folder
+         "gnomedescavernes": "5J-pPVBCCmA", "acroball": "9XBXVZZ8DyM", "lejardindessaisons": "OPw6D5Me4bk",
+         "legrandhotel": "HYpMvPubOOc", "chateaudeslumieres": "ARHryQct1oQ", "royaumedesrunes": "5N86q2kU-TM",
+         "serpentdesrunes": "wVzTXwidwT0"}
 
 FRAME = ('<div class="parchment" aria-hidden="true"></div><div class="frame-art" aria-hidden="true">'
          '<span class="frame-top"></span><span class="frame-middle"></span><span class="frame-bottom"></span></div>')

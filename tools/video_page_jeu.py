@@ -18,7 +18,9 @@ ROOT = Path(__file__).resolve().parents[1]
 def main(folder: str, vid: str) -> None:
     if not re.fullmatch(r"[A-Za-z0-9_-]{11}", vid):
         raise SystemExit(f"bad YouTube id: {vid}")
-    pages = [ROOT / folder / "index.html"] + sorted(ROOT.glob(f"*/{folder}/index.html"))
+    # language pages only: skip other folders holding the same game (e.g. jouer/<folder>/, the browser version)
+    pages = [ROOT / folder / "index.html"] + sorted(p for p in ROOT.glob(f"*/{folder}/index.html")
+                                                     if (p.parent.parent / "royaumedesmotscroises/index.html").exists())
     done = 0
     for page in pages:
         html = page.read_text(encoding="utf-8")
