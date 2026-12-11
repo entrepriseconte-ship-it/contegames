@@ -34,7 +34,7 @@ GAMES = [
     ("bastionboule/", "id6839379815", "com.contegames.bastionboule", "Bastion Boule"),
     # On Google Play only (11/12/2026): the App Store keeps its "coming soon" button.
     ("tailleurdenuages/", None, "com.contegames.tailleurdenuages", "Le Tailleur de Nuages"),
-    ("rouagesenchantes/", None, "com.contegames.rouagesenchantes", "Les Rouages Enchantés"),
+    ("rouagesenchantes/", "id6834353952", "com.contegames.rouagesenchantes", "Les Rouages Enchantés"),
     # Added to the site on 11/12/2026 (tools/jeux_decembre.py), public on both stores (checked 11/12/2026).
     ("lejardindessaisons/", "id6841108587", "com.contegames.jardindessaisons", "Le Jardin des Saisons"),
     ("acroball/", "id6841109380", "com.contegames.acroball", "Acroball"),
@@ -47,9 +47,9 @@ GAMES = [
     ("braceletdejade/", None, "com.contegames.braceletdejade", "Le Bracelet de Jade"),
     ("origamidesmondes/", None, "com.contegames.origamidesmondes", "L’Origami des Mondes"),
     ("minigrandprix/", None, "com.contegames.minigrandprix", "Mini Grand Prix"),
-    ("mangafoot/", None, "com.contegames.mangafoot", "Manga Foot"),
-    ("rouelibrebmx/", None, "com.contegames.rouelibrebmx", "Roue Libre BMX"),
-    ("tonycontrelesgraffeurs/", None, "com.contegames.tonycontrelesgraffeurs", "Tony Contre Les Graffeurs"),
+    ("mangafoot/", "id6843575668", "com.contegames.mangafoot", "Manga Foot"),
+    ("rouelibrebmx/", "id6843575381", "com.contegames.rouelibrebmx", "Roue Libre BMX"),
+    ("tonycontrelesgraffeurs/", "id6843575220", "com.contegames.tonycontrelesgraffeurs", "Tony Contre Les Graffeurs"),
     ("rivermere/", None, "com.contegames.rivermere", "Rivermere"),
 ]
 # Texts of a game out on Google Play but not yet on the App Store (French and English pages;
