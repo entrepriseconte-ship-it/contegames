@@ -85,8 +85,8 @@ def add_organization(html: str) -> str:
 
 def llms_txt() -> str:
     lines = ["# Conte Games Studio", "",
-             "> Independent mobile game studio based in Saint-Chamond, France. Games and apps for iPhone; "
-             "all games already released are also on Google Play for Android. "
+             "> Independent mobile game studio based in Saint-Chamond, France. Free games and apps for iPhone "
+             "and Android (App Store and Google Play); six games can also be played free in a web browser. "
              f"The website is available in {len(LANGS)} languages.", "",
              "Contact: contegamesstudio@gmail.com", "", "## Games", ""]
     for group in GROUPS[1:]:
@@ -96,6 +96,7 @@ def llms_txt() -> str:
         lines.append(f"- [{data['name']}]({url('en', group)}): {data['description']}")
     lines += ["", "## Studio", "",
               f"- [Home page]({url('en', '')}): all games, the studio and contact",
+              "- [Play in the browser](https://contegames.com/jouer/): six games playable free in a web browser, nothing to install",
               "- [YouTube channel](https://www.youtube.com/channel/UCNty6M9KyLwwPj6WUbQQbBQ): short cartoons of each game",
               "- [Sitemap](https://contegames.com/sitemap.xml): every page in every language", ""]
     return "\n".join(lines)
