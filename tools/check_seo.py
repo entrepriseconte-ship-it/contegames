@@ -49,9 +49,18 @@ LANGS = [
 GAMES = ["", "cocoboum/", "royaumedesmotscroises/", "mieuxchaquejour/", "tableauxensorceles/",
          "caligulavsgladiators/", "sauvequifleche/", "royaumedesenigmes/",
          "gnomedescavernes/", "chateaudeslumieres/", "petitdragon/", "tailleurdenuages/",
-         "rouagesenchantes/", "royaumedesrunes/", "serpentdesrunes/", "bastionboule/"]
+         "rouagesenchantes/", "royaumedesrunes/", "serpentdesrunes/", "bastionboule/",
+         # added 11/12/2026 (tools/jeux_decembre.py)
+         "lejardindessaisons/", "acroball/", "legrandhotel/", "labyrinthedeminos/", "chateauboum/",
+         "courrierdescourants/", "manoirdesombres/", "atelieralchimiste/", "braceletdejade/",
+         "origamidesmondes/", "minigrandprix/", "mangafoot/", "rouelibrebmx/",
+         "tonycontrelesgraffeurs/", "rivermere/"]
 # Not on the stores yet: their pages and home cards show "coming soon" (button-soon), never a store link.
-UPCOMING = ("tailleurdenuages/", "rouagesenchantes/")  # added 13/11/2026
+UPCOMING = ("tailleurdenuages/", "rouagesenchantes/",  # added 13/11/2026
+            # added 11/12/2026, on Google Play only
+            "courrierdescourants/", "manoirdesombres/", "atelieralchimiste/", "braceletdejade/",
+            "origamidesmondes/", "minigrandprix/", "mangafoot/", "rouelibrebmx/",
+            "tonycontrelesgraffeurs/", "rivermere/")
 # Out on the App Store (tools/sortie_appstore.py): page -> App Store id.
 # Those still coming to Android must keep the Android coming-soon badge.
 RELEASED = {"sauvequifleche/": "6823751966", "royaumedesenigmes/": "6825285817",
@@ -59,9 +68,13 @@ RELEASED = {"sauvequifleche/": "6823751966", "royaumedesenigmes/": "6825285817",
             "royaumedesrunes/": "6833400206",
             "serpentdesrunes/": "6833437318",
             "chateaudeslumieres/": "6834346571", "petitdragon/": "6834331961",
-            "bastionboule/": "6839379815"}
+            "bastionboule/": "6839379815",
+            # added 11/12/2026 (tools/jeux_decembre.py)
+            "lejardindessaisons/": "6841108587", "acroball/": "6841109380", "legrandhotel/": "6841109347",
+            "labyrinthedeminos/": "6839468074", "chateauboum/": "6841109182"}
 ON_GOOGLE_PLAY = {"royaumedesenigmes/", "caligulavsgladiators/", "sauvequifleche/", "gnomedescavernes/",
-                  "royaumedesrunes/", "serpentdesrunes/", "chateaudeslumieres/", "petitdragon/", "bastionboule/"}  # Google Play button instead of the badge (tools/google_play.py)
+                  "royaumedesrunes/", "serpentdesrunes/", "chateaudeslumieres/", "petitdragon/", "bastionboule/",
+                  "lejardindessaisons/", "acroball/", "legrandhotel/", "labyrinthedeminos/"}  # Google Play button instead of the badge (tools/google_play.py)
 # Price not yet confirmed by the studio owner: no free offer is claimed for it.
 PRICE_UNCONFIRMED = ()  # every studio app is free (confirmed by Anthony on 23/10)
 ERRORS = []
@@ -240,7 +253,11 @@ for path, parser in PARSED.items():
         error(path, "COCOBOUM SoftwareApplication JSON-LD missing")
     if game in ("", "cocoboum/", "tableauxensorceles/", "mieuxchaquejour/", "caligulavsgladiators/", "royaumedesenigmes/",
                 "royaumedesmotscroises/", "gnomedescavernes/", "royaumedesrunes/", "serpentdesrunes/",
-                "chateaudeslumieres/", "petitdragon/", "bastionboule/", "tailleurdenuages/", "rouagesenchantes/"):
+                "chateaudeslumieres/", "petitdragon/", "bastionboule/", "tailleurdenuages/", "rouagesenchantes/",
+                "lejardindessaisons/", "acroball/", "legrandhotel/", "labyrinthedeminos/",
+                "courrierdescourants/", "manoirdesombres/", "atelieralchimiste/", "braceletdejade/",
+                "origamidesmondes/", "minigrandprix/", "mangafoot/", "rouelibrebmx/",
+                "tonycontrelesgraffeurs/", "rivermere/"):
         # Public on Google Play (COCOBOUM! and Les Tableaux Ensorcelés 27/10/2026, Mieux Chaque Jour 02/11/2026):
         # real button, never the badge.
         # Caligula vs Gladiators on Google Play 04/11/2026 (App Store still coming soon).
@@ -254,8 +271,17 @@ for path, parser in PARSED.items():
                         "com.contegames.royaumedesrunes", "com.contegames.serpentdesrunes",
                         "com.contegames.chateaudeslumieres", "com.contegames.petitdragon",
                         "com.contegames.bastionboule", "com.contegames.tailleurdenuages",
-                        "com.contegames.rouagesenchantes"):
-            if game and not package.endswith(game.rstrip("/")):
+                        "com.contegames.rouagesenchantes",
+                        # added to the site on 11/12/2026 (Le Jardin des Saisons: package name differs)
+                        "com.contegames.jardindessaisons", "com.contegames.acroball",
+                        "com.contegames.legrandhotel", "com.contegames.labyrinthedeminos",
+                        "com.contegames.courrierdescourants", "com.contegames.manoirdesombres",
+                        "com.contegames.atelieralchimiste", "com.contegames.braceletdejade",
+                        "com.contegames.origamidesmondes", "com.contegames.minigrandprix",
+                        "com.contegames.mangafoot", "com.contegames.rouelibrebmx",
+                        "com.contegames.tonycontrelesgraffeurs", "com.contegames.rivermere"):
+            if game and not package.endswith(game.rstrip("/")) and not (
+                    package == "com.contegames.jardindessaisons" and game == "lejardindessaisons/"):
                 continue
             if f"play.google.com/store/apps/details?id={package}" not in FILES[path]:
                 error(path, f"Google Play button missing ({package})")

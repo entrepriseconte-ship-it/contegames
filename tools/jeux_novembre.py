@@ -138,6 +138,9 @@ def build(code: str) -> None:
     home(code)
 
 
+LASTMOD = "2026-11-13"  # date written for new sitemap entries
+
+
 def sitemap() -> None:
     path = ROOT / "sitemap.xml"
     xml = path.read_text(encoding="utf-8")
@@ -146,7 +149,7 @@ def sitemap() -> None:
         for folder in FOLDERS:
             loc = langues.url(code, folder + "/")
             if f"<loc>{loc}</loc>" not in xml:
-                new.append(f"  <url><loc>{loc}</loc><lastmod>2026-11-13</lastmod><priority>0.8</priority></url>")
+                new.append(f"  <url><loc>{loc}</loc><lastmod>{LASTMOD}</lastmod><priority>0.8</priority></url>")
     if new:
         path.write_text(xml.replace("</urlset>", "\n".join(new) + "\n</urlset>"), encoding="utf-8")
 
