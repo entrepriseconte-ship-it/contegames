@@ -60,7 +60,8 @@ RELEASED = {"sauvequifleche/": "6823751966", "royaumedesenigmes/": "6825285817",
             "serpentdesrunes/": "6833437318",
             "chateaudeslumieres/": "6834346571", "petitdragon/": "6834331961",
             "bastionboule/": "6839379815"}
-ON_GOOGLE_PLAY = {"royaumedesenigmes/", "caligulavsgladiators/", "sauvequifleche/", "gnomedescavernes/"}  # Google Play button instead of the badge (tools/google_play.py)
+ON_GOOGLE_PLAY = {"royaumedesenigmes/", "caligulavsgladiators/", "sauvequifleche/", "gnomedescavernes/",
+                  "royaumedesrunes/", "serpentdesrunes/", "chateaudeslumieres/", "petitdragon/", "bastionboule/"}  # Google Play button instead of the badge (tools/google_play.py)
 # Price not yet confirmed by the studio owner: no free offer is claimed for it.
 PRICE_UNCONFIRMED = ()  # every studio app is free (confirmed by Anthony on 23/10)
 ERRORS = []
@@ -238,7 +239,8 @@ for path, parser in PARSED.items():
     if game == "cocoboum/" and not cocoboum_schema_found:
         error(path, "COCOBOUM SoftwareApplication JSON-LD missing")
     if game in ("", "cocoboum/", "tableauxensorceles/", "mieuxchaquejour/", "caligulavsgladiators/", "royaumedesenigmes/",
-                "royaumedesmotscroises/", "gnomedescavernes/"):
+                "royaumedesmotscroises/", "gnomedescavernes/", "royaumedesrunes/", "serpentdesrunes/",
+                "chateaudeslumieres/", "petitdragon/", "bastionboule/", "tailleurdenuages/", "rouagesenchantes/"):
         # Public on Google Play (COCOBOUM! and Les Tableaux Ensorcelés 27/10/2026, Mieux Chaque Jour 02/11/2026):
         # real button, never the badge.
         # Caligula vs Gladiators on Google Play 04/11/2026 (App Store still coming soon).
@@ -247,7 +249,12 @@ for path, parser in PARSED.items():
         # Gnome des Cavernes Enchantées on Google Play 30/11/2026.
         for package in ("com.contegames.cocoboum", "com.contegames.tableauxensorceles", "com.contegames.mieuxchaquejour",
                         "com.contegames.caligulavsgladiators", "com.contegames.royaumedesenigmes",
-                        "com.contegames.royaumedesmotscroises", "com.contegames.gnomedescavernes"):
+                        "com.contegames.royaumedesmotscroises", "com.contegames.gnomedescavernes",
+                        # checked public on Google Play on 11/12/2026
+                        "com.contegames.royaumedesrunes", "com.contegames.serpentdesrunes",
+                        "com.contegames.chateaudeslumieres", "com.contegames.petitdragon",
+                        "com.contegames.bastionboule", "com.contegames.tailleurdenuages",
+                        "com.contegames.rouagesenchantes"):
             if game and not package.endswith(game.rstrip("/")):
                 continue
             if f"play.google.com/store/apps/details?id={package}" not in FILES[path]:

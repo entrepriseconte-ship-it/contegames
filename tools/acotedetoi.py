@@ -15,9 +15,11 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import langues  # noqa: E402
 from factoreo import FRAME  # noqa: E402
+import google_play  # noqa: E402
 
 NAME = "À Côté de Toi"
 APP_ID = "6837904130"  # public on the App Store (checked 03/12/2026)
+PACKAGE = "com.contegames.acotedetoi"  # public on Google Play (checked 11/12/2026)
 TEXTS = {}
 for line in (ROOT / "tools/acotedetoi_textes.txt").read_text(encoding="utf-8").splitlines():
     if line.strip():
@@ -38,7 +40,7 @@ def home(code: str) -> None:
     card = (f'<!--acotedetoi--><article class="project-card nature-panel framed-panel acotedetoi-card">{FRAME}'
             f'<div class="project-content"><p class="eyebrow">{ey}</p><h3>{NAME}</h3>'
             f'<a class="project-thumb" href="{link}" target="_blank" rel="noopener"><img src="{assets}acotedetoi-icone.jpg" alt="{NAME}" loading="lazy" width="540" height="540" /></a>'
-            f'<p>{text}</p><div class="project-links">{btn}</div></div></article><!--/acotedetoi-->')
+            f'<p>{text}</p><div class="project-links">{btn}{google_play.play_button(PACKAGE, NAME, "site-accueil")}</div></div></article><!--/acotedetoi-->')
     end = "<!--/factoreo-->"
     if html.count(end) != 1:
         raise SystemExit(f"{path}: no Factoreo frame")

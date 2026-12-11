@@ -13,9 +13,11 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import langues  # noqa: E402
+import google_play  # noqa: E402
 
 URL = "https://www.factoreo.fr/"
 APP_ID = "6835052652"  # Factoreo on the App Store, public since 24/11/2026
+PACKAGE = "com.contegames.factoreo"  # public on Google Play (checked 11/12/2026)
 FRAME = ('<div class="parchment" aria-hidden="true"></div><div class="frame-art" aria-hidden="true">'
          '<span class="frame-top"></span><span class="frame-middle"></span><span class="frame-bottom"></span></div>')
 TEXTS = {}
@@ -31,7 +33,7 @@ def card(code: str, assets: str, appstore: str) -> str:
     return (f'<!--factoreo--><article class="project-card lion-panel framed-panel factoreo-card">{FRAME}'
             f'<div class="project-content"><p class="eyebrow">{ey}</p><h3>Factoreo</h3>'
             f'<a class="project-thumb" {link}><img src="{assets}factoreo-icone.jpg" alt="Factoreo" loading="lazy" width="540" height="540" /></a>'
-            f'<p>{text}</p><div class="project-links">{appstore}'
+            f'<p>{text}</p><div class="project-links">{appstore}{google_play.play_button(PACKAGE, "Factoreo", "site-accueil")}'
             f'<a class="button button-appstore button-site" {link} aria-label="Factoreo - {visit}"><span class="store-label"><small>{visit}</small>factoreo.fr</span></a>'
             f'</div></div></article><!--/factoreo-->')
 
