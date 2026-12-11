@@ -35,6 +35,22 @@ GAMES = [
     # On Google Play only (11/12/2026): the App Store keeps its "coming soon" button.
     ("tailleurdenuages/", None, "com.contegames.tailleurdenuages", "Le Tailleur de Nuages"),
     ("rouagesenchantes/", None, "com.contegames.rouagesenchantes", "Les Rouages Enchantés"),
+    # Added to the site on 11/12/2026 (tools/jeux_decembre.py), public on both stores (checked 11/12/2026).
+    ("lejardindessaisons/", "id6841108587", "com.contegames.jardindessaisons", "Le Jardin des Saisons"),
+    ("acroball/", "id6841109380", "com.contegames.acroball", "Acroball"),
+    ("legrandhotel/", "id6841109347", "com.contegames.legrandhotel", "Le Grand Hôtel"),
+    ("labyrinthedeminos/", "id6839468074", "com.contegames.labyrinthedeminos", "Le Labyrinthe de Minos"),
+    # Added to the site on 11/12/2026 (tools/jeux_decembre.py), on Google Play only.
+    ("courrierdescourants/", None, "com.contegames.courrierdescourants", "Le Courrier des Courants"),
+    ("manoirdesombres/", None, "com.contegames.manoirdesombres", "Manoir des Ombres"),
+    ("atelieralchimiste/", None, "com.contegames.atelieralchimiste", "L’Atelier de l’Alchimiste"),
+    ("braceletdejade/", None, "com.contegames.braceletdejade", "Le Bracelet de Jade"),
+    ("origamidesmondes/", None, "com.contegames.origamidesmondes", "L’Origami des Mondes"),
+    ("minigrandprix/", None, "com.contegames.minigrandprix", "Mini Grand Prix"),
+    ("mangafoot/", None, "com.contegames.mangafoot", "Manga Foot"),
+    ("rouelibrebmx/", None, "com.contegames.rouelibrebmx", "Roue Libre BMX"),
+    ("tonycontrelesgraffeurs/", None, "com.contegames.tonycontrelesgraffeurs", "Tony Contre Les Graffeurs"),
+    ("rivermere/", None, "com.contegames.rivermere", "Rivermere"),
 ]
 # Texts of a game out on Google Play but not yet on the App Store (French and English pages;
 # other languages keep their "coming soon to iPhone and Android" wording).

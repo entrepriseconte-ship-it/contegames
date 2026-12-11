@@ -1,0 +1,132 @@
+#!/usr/bin/env python3
+"""Add the 15 games found public on the App Store and/or Google Play on 11/12/2026, in every language.
+
+Same layout as the games of 13/11/2026 (tools/jeux_novembre.py) and Bastion Boule:
+- texts: French/English in tools/jeux_decembre_textes.py; every other language in
+  tools/jeux_decembre/*.txt (code|key|card|genre|tag|desc|h2|p1|p2|f1|f2|f3), merged into
+  tools/langues_jeux/<code>.json as "<key>.<field>";
+- each page is built in every language that has its texts, the cards are added at the end of the
+  game cards of the home page (block <!--jeux-decembre-->, before <!--/jeux-novembre-->);
+- once every language exists: sitemap + hreflang, then tools/sortie_appstore.py (App Store button)
+  and tools/google_play.py (Google Play button) put the real store buttons.
+The other games' pages and cards are never rebuilt. Idempotent:  python3 tools/jeux_decembre.py
+"""
+from pathlib import Path
+import json
+import re
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+import jeux_novembre as jn  # noqa: E402
+import langues  # noqa: E402
+from jeux_decembre_textes import FR, EN  # noqa: E402
+
+P = jn.PRIV
+GAMES = [
+    ("lejardindessaisons", "lejardindessaisons", "Le Jardin des Saisons", "Le Jardin des Saisons", "lejardindessaisons-icone.jpg", "nature-panel", P, "Le Jardin<br />des Saisons"),
+    ("acroball", "acroball", "Acroball", "Acroball : Odyssée 3D", "acroball-icone.jpg", "tableaux-panel", [], "Acroball"),
+    ("legrandhotel", "legrandhotel", "Le Grand Hôtel", "Le Grand Hôtel : Échecs", "legrandhotel-icone.jpg", "lion-panel", P, "Le Grand<br />Hôtel"),
+    ("labyrinthedeminos", "labyrinthedeminos", "Le Labyrinthe de Minos", "Le Labyrinthe de Minos", "labyrinthedeminos-icone.jpg", "dragon-panel", P, "Le Labyrinthe<br />de Minos"),
+    ("chateauboum", "chateauboum", "Château Boum !", "Château Boum !", "chateauboum-icone.jpg", "tableaux-panel", P, "Château<br />Boum !"),
+    ("courrierdescourants", "courrierdescourants", "Le Courrier des Courants", "Le Courrier des Courants", "courrierdescourants-icone.jpg", "lion-panel", P, "Le Courrier<br />des Courants"),
+    ("manoirdesombres", "manoirdesombres", "Manoir des Ombres", "Manoir des Ombres", "manoirdesombres-icone.jpg", "dragon-panel", P, "Manoir<br />des Ombres"),
+    ("atelieralchimiste", "atelieralchimiste", "L’Atelier de l’Alchimiste", "L'Atelier de l'Alchimiste", "atelieralchimiste-icone.jpg", "nature-panel", P, "L’Atelier<br />de l’Alchimiste"),
+    ("braceletdejade", "braceletdejade", "Le Bracelet de Jade", "Le Bracelet de Jade", "braceletdejade-icone.jpg", "nature-panel", P, "Le Bracelet<br />de Jade"),
+    ("origamidesmondes", "origamidesmondes", "L’Origami des Mondes", "L'Origami des Mondes", "origamidesmondes-icone.jpg", "tableaux-panel", [], "L’Origami<br />des Mondes"),
+    ("minigrandprix", "minigrandprix", "Mini Grand Prix", "Mini Grand Prix", "minigrandprix-icone.jpg", "lion-panel", [], "Mini<br />Grand Prix"),
+    ("mangafoot", "mangafoot", "Manga Foot", "Manga Foot : Éclairs FC", "mangafoot-icone.jpg", "dragon-panel", [], "Manga Foot"),
+    ("rouelibrebmx", "rouelibrebmx", "Roue Libre BMX", "Roue Libre BMX", "rouelibrebmx-icone.jpg", "nature-panel", [], "Roue Libre<br />BMX"),
+    ("tonycontrelesgraffeurs", "tonycontrelesgraffeurs", "Tony Contre Les Graffeurs", "Tony Contre Les Graffeurs", "tonycontrelesgraffeurs-icone.jpg", "tableaux-panel", P, "Tony Contre<br />Les Graffeurs"),
+    ("rivermere", "rivermere", "Rivermere", "Rivermere : Les 4 Poings", "rivermere-icone.jpg", "lion-panel", P, "Rivermere"),
+]
+FOLDERS = [g[1] for g in GAMES]
+KEYS = [g[0] for g in GAMES]
+
+
+def merge_texts() -> set:
+    """Merge tools/jeux_decembre/*.txt into tools/langues_jeux; return the complete languages."""
+    by_code = {}
+    for f in sorted((ROOT / "tools/jeux_decembre").glob("*.txt")):
+        for n, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+            if not line.strip():
+                continue
+            code, key, *values = line.split("|")
+            if key not in KEYS or len(values) != len(jn.FIELDS):
+                raise SystemExit(f"{f.name}:{n}: bad line ({code}|{key}, {len(values)} fields)")
+            by_code.setdefault(code, {}).update({f"{key}.{fld}": v.strip() for fld, v in zip(jn.FIELDS, values)})
+    for code, values in by_code.items():
+        path = ROOT / f"tools/langues_jeux/{code}.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        data.update(values)
+        path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return {c for c, v in by_code.items() if all(f"{k}.card" in v for k in KEYS)}
+
+
+def add_cards(code: str) -> None:
+    path = ROOT / ("index.html" if code == "fr" else f"{code}/index.html")
+    html = path.read_text(encoding="utf-8")
+    html = re.sub(r"<!--jeux-decembre-->.*?<!--/jeux-decembre-->", "", html, flags=re.S)
+    discover = re.search(r'<a class="discover" href="royaumedesmotscroises/">([^<]*)<', html).group(1)
+    assets = re.search(r'<img src="([^"]*)royaume-icone\.jpg"', html).group(1)
+    cards = "".join(jn.card_html(code, g, discover, assets) for g in GAMES)
+    end = "<!--/jeux-novembre-->"
+    if html.count(end) != 1:
+        raise SystemExit(f"{path}: game cards marker not found")
+    path.write_text(html.replace(end, f"<!--jeux-decembre-->{cards}<!--/jeux-decembre-->" + end, 1), encoding="utf-8")
+
+
+def add_llms() -> None:
+    """llms.txt: one line per game (English page description), before the Studio section."""
+    path = ROOT / "llms.txt"
+    text = path.read_text(encoding="utf-8")
+    lines = []
+    for key, folder, name, store_name, *_ in GAMES:
+        url = f"https://contegames.com/en/{folder}/"
+        if f"({url})" in text:
+            continue
+        desc = re.search(r'<meta name="description" content="([^"]*)"',
+                         (ROOT / "en" / folder / "index.html").read_text(encoding="utf-8")).group(1)
+        lines.append(f"- [{store_name}]({url}): {desc}")
+    if lines:
+        path.write_text(text.replace("\n\n## Studio", "\n" + "\n".join(lines) + "\n\n## Studio", 1), encoding="utf-8")
+
+
+def main() -> None:
+    ready = merge_texts() | {"fr", "en"}
+    jn.GAMES[:] = GAMES
+    for k in KEYS:
+        jn.T["fr"][k], jn.T["en"][k] = FR[k], EN[k]
+    done = 0
+    for code, _h, _n in langues.LANGS:
+        if code not in ready:
+            continue
+        if code not in ("fr", "en"):
+            jn.load_texts(code)
+        for game in GAMES:
+            jn.NJ["build_page"](code, game)
+            p = jn.NJ["page_path"](code, game[1])
+            html = jn.add_faq(p.read_text(encoding="utf-8"))
+            html = re.sub(r'(<h2 id="features-title">[^<]*</h2>)<p>[^<]*</p>', r"\1", html, count=1)
+            p.write_text(html, encoding="utf-8")
+        add_cards(code)
+        done += 1
+    if done < len(langues.LANGS):
+        print(f"{done} languages built; hreflang, sitemap and store buttons wait for every language")
+        return
+    for f in FOLDERS:
+        if f + "/" not in langues.GROUPS:
+            langues.GROUPS.append(f + "/")
+    jn.FOLDERS[:] = FOLDERS
+    jn.LASTMOD = "2026-12-11"
+    jn.sitemap()
+    add_llms()
+    print(f"{done} languages, relinked {langues.link_all()} pages")
+    import sortie_appstore
+    import google_play
+    sortie_appstore.main()
+    google_play.main()
+
+
+if __name__ == "__main__":
+    main()
