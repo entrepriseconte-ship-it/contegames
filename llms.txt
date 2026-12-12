@@ -37,6 +37,9 @@ Contact: contegamesstudio@gmail.com
 - [Tony Contre Les Graffeurs](https://contegames.com/en/tonycontrelesgraffeurs/): Tony Contre Les Graffeurs: help Tony the painter save 100 French monuments in 10 regions, roller in hand, before time runs out. Available on Android, coming soon to iPhone.
 - [Rivermere : Les 4 Poings](https://contegames.com/en/rivermere/): Rivermere : Les 4 Poings: a 3D arcade beat ’em up with 4 heroes, 64 stages in 8 worlds and 8 bosses. Available on Android, coming soon to iPhone.
 
+- [Kiri: The Little Ninja](https://contegames.com/en/kirilepetitninja/): Leap across 100 handcrafted levels in 7 illustrated Japanese worlds and battle 7 epic bosses. Available free on Google Play.
+- [Path of the Three Gestures](https://contegames.com/en/voiedestroisgestes/): Read your opponent’s strike, parry, dodge, and counter across 100 tactical manga duels and 10 epic bosses. Available free on Google Play.
+
 ## Studio
 
 - [Home page](https://contegames.com/en/): all games, the studio and contact
