@@ -228,5 +228,15 @@
  "rivermere.p2": "64 szakasz 8 világban, a kikötőtől a metrón át a fellegvárig. 8 többfázisú főellenség és több mint 100 féle ellenfél.",
  "rivermere.f1": "4 bármikor váltható hős",
  "rivermere.f2": "64 szakasz és 8 főellenség",
- "rivermere.f3": "Fiók nélkül, ingyenes"
+ "rivermere.f3": "Fiók nélkül, ingyenes",
+ "aeropistils.card": "Repülj a gépeddel lebegő szigetek fölött, és győzz le 10 óriási gépi főellenséget.",
+ "aeropistils.genre": "Légi lövöldözős játék",
+ "aeropistils.tag": "Szállj fel a Felhőbrigáddal!",
+ "aeropistils.desc": "AéroPistils: varázslatos légi lövöldözős játék 100 pályával 10 égi világban, 10 háromfázisú főellenséggel és 5 feloldható repülővel.",
+ "aeropistils.h2": "Ragyogó légi lövöldözős játék",
+ "aeropistils.p1": "Irányítsd egy ujjal a magától tüzelő gépet lebegő szigetek és arany fellegvárak fölött, és verd vissza a csintalan automaták rajait.",
+ "aeropistils.p2": "100 pálya 10 világban, 10 háromfázisú óriás főellenség, 5 játék közben feloldható repülő és 18 anime stílusú zene.",
+ "aeropistils.f1": "100 pálya 10 világban",
+ "aeropistils.f2": "10 háromfázisú óriás főellenség",
+ "aeropistils.f3": "Fiók nélkül, ingyenes"
 }

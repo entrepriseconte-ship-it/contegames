@@ -228,5 +228,15 @@
  "rivermere.p2": "64 etape u 8 svjetova, od luke preko podzemne željeznice do citadele. 8 šefova u više faza i više od 100 vrsta neprijatelja.",
  "rivermere.f1": "4 junaka za izmjenu u bilo kojem trenutku",
  "rivermere.f2": "64 etape i 8 šefova",
- "rivermere.f3": "Bez računa, besplatno"
+ "rivermere.f3": "Bez računa, besplatno",
+ "aeropistils.card": "Leti avionom iznad lebdećih otoka i pobijedi 10 golemih mehaničkih šefova.",
+ "aeropistils.genre": "Zračna pucačina",
+ "aeropistils.tag": "Poleti s Brigadom oblaka!",
+ "aeropistils.desc": "AéroPistils: čarobna zračna pucačina sa 100 razina u 10 nebeskih svjetova, 10 šefova u 3 faze i 5 aviona za otključavanje.",
+ "aeropistils.h2": "Blistava zračna pucačina",
+ "aeropistils.p1": "Upravljaj jednim prstom avionom koji sam puca, iznad lebdećih otoka i zlatnih citadela, i otjeraj rojeve nestašnih automata.",
+ "aeropistils.p2": "100 razina u 10 svjetova, 10 golemih šefova u 3 faze, 5 aviona koji se otključavaju igranjem i 18 glazbi u anime stilu.",
+ "aeropistils.f1": "100 razina u 10 svjetova",
+ "aeropistils.f2": "10 golemih šefova u 3 faze",
+ "aeropistils.f3": "Bez računa, besplatno"
 }

@@ -228,5 +228,15 @@
  "rivermere.p2": "64 etappi 8 maailmas, sadamast läbi metroo tsitadellini. 8 mitmefaasilist bossi ja üle 100 liigi vaenlasi.",
  "rivermere.f1": "4 kangelast igal hetkel vahetamiseks",
  "rivermere.f2": "64 etappi ja 8 bossi",
- "rivermere.f3": "Kontota, tasuta"
+ "rivermere.f3": "Kontota, tasuta",
+ "aeropistils.card": "Lenda oma lennukiga hõljuvate saarte kohal ja võida 10 hiiglaslikku mehaanilist bossi.",
+ "aeropistils.genre": "Õhulaskmismäng",
+ "aeropistils.tag": "Tõuse lendu koos Pilvebrigaadiga!",
+ "aeropistils.desc": "AéroPistils: muinasjutuline õhulaskmismäng, kus on 100 taset 10 taevamaailmas, 10 kolmefaasilist bossi ja 5 avatavat lennukit.",
+ "aeropistils.h2": "Särav õhulaskmismäng",
+ "aeropistils.p1": "Juhi ühe sõrmega lennukit, mis tulistab ise, hõljuvate saarte ja kuldsete kindluste kohal ning tõrju vallatute automaatide parvi.",
+ "aeropistils.p2": "100 taset 10 maailmas, 10 hiidbossi kolmes faasis, 5 mängides avatavat lennukit ja 18 anime-stiilis lugu.",
+ "aeropistils.f1": "100 taset 10 maailmas",
+ "aeropistils.f2": "10 hiidbossi kolmes faasis",
+ "aeropistils.f3": "Kontota, tasuta"
 }

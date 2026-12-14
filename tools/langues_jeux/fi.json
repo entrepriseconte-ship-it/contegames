@@ -228,5 +228,15 @@
  "rivermere.p2": "64 vaihetta 8 maailmassa, satamasta metron kautta linnoitukseen. 8 monivaiheista pomoa ja yli 100 vihollistyyppiä.",
  "rivermere.f1": "4 milloin tahansa vaihdettavaa sankaria",
  "rivermere.f2": "64 vaihetta ja 8 pomoa",
- "rivermere.f3": "Ei tiliä, ilmainen"
+ "rivermere.f3": "Ei tiliä, ilmainen",
+ "aeropistils.card": "Lennä koneellasi leijuvien saarten yllä ja voita 10 jättimäistä mekaanista pomoa.",
+ "aeropistils.genre": "Ilma-ammuskelupeli",
+ "aeropistils.tag": "Nouse ilmaan Pilviprikaatin kanssa!",
+ "aeropistils.desc": "AéroPistils: satumainen ilma-ammuskelupeli, jossa on 100 tasoa 10 taivasmaailmassa, 10 kolmivaiheista pomoa ja 5 avattavaa konetta.",
+ "aeropistils.h2": "Kirkas ilma-ammuskelupeli",
+ "aeropistils.p1": "Ohjaa yhdellä sormella konetta, joka ampuu itse, leijuvien saarten ja kultaisten linnoitusten yllä, ja torju veitikkamaisten automaattien parvet.",
+ "aeropistils.p2": "100 tasoa 10 maailmassa, 10 jättipomoa kolmessa vaiheessa, 5 pelaamalla avattavaa konetta ja 18 anime-tyylistä musiikkikappaletta.",
+ "aeropistils.f1": "100 tasoa 10 maailmassa",
+ "aeropistils.f2": "10 jättipomoa kolmessa vaiheessa",
+ "aeropistils.f3": "Ei tiliä, ilmainen"
 }

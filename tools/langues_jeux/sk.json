@@ -228,5 +228,15 @@
  "rivermere.p2": "64 etáp v 8 svetoch, od prístavu cez metro po citadelu. 8 bossov s viacerými fázami a vyše 100 druhov nepriateľov.",
  "rivermere.f1": "4 hrdinovia na prepínanie kedykoľvek",
  "rivermere.f2": "64 etáp a 8 bossov",
- "rivermere.f3": "Bez účtu, zadarmo"
+ "rivermere.f3": "Bez účtu, zadarmo",
+ "aeropistils.card": "Leť lietadlom nad plávajúcimi ostrovmi a poraz 10 obrovských mechanických bossov.",
+ "aeropistils.genre": "Letecká strieľačka",
+ "aeropistils.tag": "Vzlietni s Oblačnou brigádou!",
+ "aeropistils.desc": "AéroPistils: čarovná letecká strieľačka so 100 úrovňami v 10 nebeských svetoch, 10 bossmi v 3 fázach a 5 lietadlami na odomknutie.",
+ "aeropistils.h2": "Žiarivá letecká strieľačka",
+ "aeropistils.p1": "Riaď jedným prstom lietadlo, ktoré strieľa samo, nad plávajúcimi ostrovmi a zlatými citadelami, a odrážaj roje šibalských automatov.",
+ "aeropistils.p2": "100 úrovní v 10 svetoch, 10 obrovských bossov v 3 fázach, 5 lietadiel odomykaných hraním a 18 skladieb v štýle anime.",
+ "aeropistils.f1": "100 úrovní v 10 svetoch",
+ "aeropistils.f2": "10 obrovských bossov v 3 fázach",
+ "aeropistils.f3": "Bez účtu, zadarmo"
 }

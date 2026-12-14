@@ -228,5 +228,15 @@
  "rivermere.p2": "Matanho makumi matanhatu nemana munyika sere, kubva pachiteshi chengarava kusvika kunhare uchipfuura nechitima chepasi pevhu. Mabhosi masere ane zvikamu zvakawanda nemhando dzevavengi dzinopfuura zana.",
  "rivermere.f1": "Magamba mana anogona kuchinjwa chero nguva",
  "rivermere.f2": "Matanho makumi matanhatu nemana nemabhosi masere",
- "rivermere.f3": "Hapana akaundi inodiwa, mahara"
+ "rivermere.f3": "Hapana akaundi inodiwa, mahara",
+ "aeropistils.card": "Bhururutsa ndege yako pamusoro pezvitsuwa zvinoyangarara uye ukunde mabhosi makuru 10 emuchina.",
+ "aeropistils.genre": "Mutambo wekupfura mudenga",
+ "aeropistils.tag": "Bhururuka neBrigedhi yeMakore!",
+ "aeropistils.desc": "AéroPistils: mutambo unoshamisa wekupfura mudenga, une nhanho 100 munyika 10 dzedenga, mabhosi 10 ane zvikamu 3 nendege 5 dzekuvhura.",
+ "aeropistils.h2": "Mutambo unopenya wekupfura mudenga",
+ "aeropistils.p1": "Tungamira nemunwe mumwe ndege inopfura yoga, pamusoro pezvitsuwa zvinoyangarara nenhare dzegoridhe, udzinge mapoka emichina inotamba.",
+ "aeropistils.p2": "Nhanho 100 munyika 10, mabhosi makuru 10 ane zvikamu 3, ndege 5 dzaunovhura uchitamba nemimhanzi 18 yemhando ye anime.",
+ "aeropistils.f1": "Nhanho 100 munyika 10",
+ "aeropistils.f2": "Mabhosi makuru 10 ane zvikamu 3",
+ "aeropistils.f3": "Hapana akaundi inodiwa, mahara"
 }

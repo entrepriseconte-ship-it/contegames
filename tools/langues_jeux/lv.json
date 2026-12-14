@@ -228,5 +228,15 @@
  "rivermere.p2": "64 posmi 8 pasaulēs, no ostas caur metro līdz citadelei. 8 vairākfāžu bosi un vairāk nekā 100 veidu ienaidnieku.",
  "rivermere.f1": "4 varoņi, ko mainīt jebkurā brīdī",
  "rivermere.f2": "64 posmi un 8 bosi",
- "rivermere.f3": "Bez konta, bez maksas"
+ "rivermere.f3": "Bez konta, bez maksas",
+ "aeropistils.card": "Lido ar savu lidmašīnu pāri peldošām salām un uzvari 10 milzu mehāniskos bosus.",
+ "aeropistils.genre": "Gaisa šaušanas spēle",
+ "aeropistils.tag": "Paceļies kopā ar Mākoņu brigādi!",
+ "aeropistils.desc": "AéroPistils: burvīga gaisa šaušanas spēle ar 100 līmeņiem 10 debess pasaulēs, 10 trīs fāžu bosiem un 5 atbloķējamām lidmašīnām.",
+ "aeropistils.h2": "Spoža gaisa šaušanas spēle",
+ "aeropistils.p1": "Vadi ar vienu pirkstu lidmašīnu, kas šauj pati, pāri peldošām salām un zelta citadelēm, un atvairi nerātnu automātu barus.",
+ "aeropistils.p2": "100 līmeņi 10 pasaulēs, 10 milzu bosi trīs fāzēs, 5 spēlējot atbloķējamas lidmašīnas un 18 anime stila melodijas.",
+ "aeropistils.f1": "100 līmeņi 10 pasaulēs",
+ "aeropistils.f2": "10 milzu bosi trīs fāzēs",
+ "aeropistils.f3": "Bez konta, bez maksas"
 }

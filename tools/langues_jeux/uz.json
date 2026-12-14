@@ -228,5 +228,15 @@
  "rivermere.p2": "8 dunyoda 64 bosqich, portdan metro orqali qal’agacha. Bir necha fazali 8 boss va 100 dan ortiq dushman turi.",
  "rivermere.f1": "Istalgan paytda almashadigan 4 qahramon",
  "rivermere.f2": "64 bosqich va 8 boss",
- "rivermere.f3": "Hisobsiz, bepul"
+ "rivermere.f3": "Hisobsiz, bepul",
+ "aeropistils.card": "Samolyotingni suzuvchi orollar ustidan uchir va 10 ta ulkan mexanik bossni yeng.",
+ "aeropistils.genre": "Havo otishma o‘yini",
+ "aeropistils.tag": "Bulutlar brigadasi bilan havoga ko‘taril!",
+ "aeropistils.desc": "AéroPistils: 10 ta osmon olamida 100 bosqich, 3 fazali 10 boss va ochiladigan 5 samolyotga ega sehrli havo otishma o‘yini.",
+ "aeropistils.h2": "Yorqin havo otishma o‘yini",
+ "aeropistils.p1": "O‘zi o‘q uzadigan samolyotni bir barmoq bilan boshqar, suzuvchi orollar va oltin qal’alar ustidan uch, sho‘x avtomatlar to‘dalarini quv.",
+ "aeropistils.p2": "10 olamda 100 bosqich, 3 fazali 10 ulkan boss, o‘ynab ochiladigan 5 samolyot va anime uslubidagi 18 ta musiqa.",
+ "aeropistils.f1": "10 olamda 100 bosqich",
+ "aeropistils.f2": "3 fazali 10 ulkan boss",
+ "aeropistils.f3": "Hisobsiz, bepul"
 }

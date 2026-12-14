@@ -228,5 +228,15 @@
  "rivermere.p2": "64 etapa në 8 botë, nga porti përmes metrosë deri te kalaja. 8 bosë me disa faza dhe mbi 100 lloje armiqsh.",
  "rivermere.f1": "4 heronj për t’u ndërruar në çdo çast",
  "rivermere.f2": "64 etapa dhe 8 bosë",
- "rivermere.f3": "Pa llogari, falas"
+ "rivermere.f3": "Pa llogari, falas",
+ "aeropistils.card": "Fluturo aeroplanin mbi ishuj pluskues dhe mund 10 bosë mekanikë gjigantë.",
+ "aeropistils.genre": "Lojë qitjeje ajrore",
+ "aeropistils.tag": "Ngrihu në fluturim me Brigadën e Reve!",
+ "aeropistils.desc": "AéroPistils: një lojë magjike qitjeje ajrore, me 100 nivele në 10 botë qiellore, 10 bosë me 3 faza dhe 5 aeroplanë për t’u zhbllokuar.",
+ "aeropistils.h2": "Një lojë qitjeje ajrore plot dritë",
+ "aeropistils.p1": "Drejto me një gisht aeroplanin që qëllon vetë, mbi ishuj pluskues dhe kështjella të arta, dhe zmbraps tufat e automatëve çapkënë.",
+ "aeropistils.p2": "100 nivele në 10 botë, 10 bosë gjigantë me 3 faza, 5 aeroplanë që zhbllokohen duke luajtur dhe 18 këngë në stil anime.",
+ "aeropistils.f1": "100 nivele në 10 botë",
+ "aeropistils.f2": "10 bosë gjigantë me 3 faza",
+ "aeropistils.f3": "Pa llogari, falas"
 }

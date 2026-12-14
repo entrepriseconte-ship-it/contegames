@@ -158,6 +158,16 @@ FR = dict(
         p1="Enchaîne combos, projections et coups spéciaux, ramasse les armes au sol et change à tout moment entre Léo, Lina, Bruno et Zack pour battre chaque gang.",
         p2="64 étapes dans 8 mondes, du port à la citadelle en passant par le métro. 8 boss en plusieurs phases et plus de 100 sortes d’ennemis.",
         f=["4 héros à échanger à tout moment", "64 étapes et 8 boss", "Sans compte, gratuit"]),
+    aeropistils=dict(
+        ey="Avions, pétales et boss géants",
+        card="AéroPistils : pilote ton avion au-dessus des îles flottantes et affronte 10 boss mécaniques géants.",
+        genre="Shoot’em up aérien",
+        tag="Envole-toi avec la Brigade des Nuages !",
+        desc="AéroPistils : un shoot’em up aérien féerique, avec 100 niveaux dans 10 mondes célestes, 10 boss en 3 phases et 5 avions à débloquer. Bientôt sur iPhone et Android.",
+        h2="Un shoot’em up aérien lumineux",
+        p1="Pilote ton avion du bout du doigt pendant qu’il tire tout seul, au-dessus d’îles flottantes et de citadelles dorées, et repousse des nuées d’automates espiègles.",
+        p2="100 niveaux dans 10 mondes, 10 boss géants en 3 phases, 5 avions à débloquer en jouant et 18 musiques façon animé.",
+        f=["100 niveaux dans 10 mondes", "10 boss géants en 3 phases", "Sans compte, gratuit"]),
 )
 
 EN = dict(
@@ -296,4 +306,13 @@ EN = dict(
         p1="Chain combos, throws and special moves, pick up weapons from the ground and switch at any time between Léo, Lina, Bruno and Zack to beat every gang.",
         p2="64 stages in 8 worlds, from the port to the citadel via the subway. 8 multi-phase bosses and over 100 kinds of enemies.",
         f=["4 heroes to switch at any time", "64 stages and 8 bosses", "No account needed, free"]),
+    aeropistils=dict(
+        card="Fly your plane over floating islands and defeat 10 giant mechanical bosses.",
+        genre="Aerial shoot ’em up",
+        tag="Take off with the Cloud Brigade!",
+        desc="AéroPistils: a magical aerial shoot ’em up, with 100 levels in 10 sky worlds, 10 three-phase bosses and 5 planes to unlock. Coming soon to iPhone and Android.",
+        h2="A bright aerial shoot ’em up",
+        p1="Steer your plane with one finger while it fires on its own, above floating islands and golden citadels, and push back swarms of mischievous automatons.",
+        p2="100 levels in 10 worlds, 10 giant bosses in 3 phases, 5 planes to unlock by playing and 18 anime-style music tracks.",
+        f=["100 levels in 10 worlds", "10 giant bosses in 3 phases", "No account needed, free"]),
 )

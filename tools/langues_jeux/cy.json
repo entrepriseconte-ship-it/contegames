@@ -228,5 +228,15 @@
  "rivermere.p2": "64 cam mewn 8 byd, o'r porthladd i'r gaer drwy'r isffordd. 8 bos aml-gam a dros 100 math o elynion.",
  "rivermere.f1": "4 arwr i newid rhyngddynt unrhyw bryd",
  "rivermere.f2": "64 cam ac 8 bos",
- "rivermere.f3": "Dim cyfrif angenrheidiol, am ddim"
+ "rivermere.f3": "Dim cyfrif angenrheidiol, am ddim",
+ "aeropistils.card": "Hedfa dy awyren dros ynysoedd arnofiol a threcha 10 bos mecanyddol enfawr.",
+ "aeropistils.genre": "Gêm saethu yn yr awyr",
+ "aeropistils.tag": "Hedfana gyda Brigâd y Cymylau!",
+ "aeropistils.desc": "AéroPistils: gêm saethu hudol yn yr awyr, gyda 100 lefel mewn 10 byd awyrol, 10 bos mewn 3 cham a 5 awyren i’w datgloi.",
+ "aeropistils.h2": "Gêm saethu ddisglair yn yr awyr",
+ "aeropistils.p1": "Llywia dy awyren ag un bys tra’i bod yn saethu ar ei phen ei hun, dros ynysoedd arnofiol a chaerau euraid, a gyrra heidiau o awtomatonau direidus i ffwrdd.",
+ "aeropistils.p2": "100 lefel mewn 10 byd, 10 bos enfawr mewn 3 cham, 5 awyren i’w datgloi wrth chwarae a 18 darn o gerddoriaeth yn arddull anime.",
+ "aeropistils.f1": "100 lefel mewn 10 byd",
+ "aeropistils.f2": "10 bos enfawr mewn 3 cham",
+ "aeropistils.f3": "Dim cyfrif angenrheidiol, am ddim"
 }

@@ -46,7 +46,15 @@ RELEASED = [("sauvequifleche", "Sauve qui Flèche !", "6823751966"),
             ("acroball", "Acroball", "6841109380"),
             ("legrandhotel", "Le Grand Hôtel", "6841109347"),
             ("labyrinthedeminos", "Le Labyrinthe de Minos", "6839468074"),
-            ("chateauboum", "Château Boum !", "6841109182")]
+            ("chateauboum", "Château Boum !", "6841109182"),
+            # on the App Store, checked 11/12/2026 (evening)
+            ("rouagesenchantes", "Les Rouages Enchantés", "6834353952"),
+            ("mangafoot", "Manga Foot", "6843575668"),
+            ("rouelibrebmx", "Roue Libre BMX", "6843575381"),
+            ("tonycontrelesgraffeurs", "Tony Contre Les Graffeurs", "6843575220"),
+            # on the App Store 14/12/2026
+            ("atelieralchimiste", "L’Atelier de l’Alchimiste", "6841109117"),
+            ("aeropistils", "AéroPistils", "6846421193")]
 
 # Languages whose description does not end with the page eyebrow:
 # (old last sentence, new last sentence). "{ey}" is the new eyebrow.
@@ -59,6 +67,8 @@ DESC_END = {
 # Same, for a game that was already out on Google Play (tools/google_play.py SOON_TEXTS).
 DESC_END_GAME = {
     ("fr", "caligulavsgladiators"): ("Disponible sur Android, bientôt sur iPhone.", "Disponible sur iPhone et Android."),
+    **{("fr", f): ("Disponible sur Android, bientôt sur iPhone.", "Disponible sur iPhone et Android.")
+       for f in ("rouagesenchantes", "mangafoot", "rouelibrebmx", "tonycontrelesgraffeurs", "atelieralchimiste")},
 }
 
 
@@ -87,7 +97,7 @@ def store_button(button: str, folder: str, name: str, app_id: str, campaign: str
 def release_page(code: str, folder: str, name: str, app_id: str) -> None:
     path, where = page_path(code, folder + "/"), f"{code}/{folder}"
     html = path.read_text(encoding="utf-8")
-    if f"id{app_id}" in html:
+    if f"app-id={app_id}" in html:  # Smart App Banner: the page is fully released
         return
     src = page_path(code, SOURCE + "/").read_text(encoding="utf-8")
     old_ey, new_ey = eyebrow(html), eyebrow(src)
@@ -97,6 +107,8 @@ def release_page(code: str, folder: str, name: str, app_id: str) -> None:
     if html.count(old_end) < 3 and html.count(old_ey) >= 3:  # pages of tools/jeux_novembre.py end with the eyebrow
         old_end, new_end = old_ey, new_ey
     new_end = new_end.format(ey=new_ey)
+    if html.count(old_end) < 3 and html.count(new_end) >= 3:  # description already switched by hand
+        old_end = new_end
     if html.count(old_end) < 3:
         raise SystemExit(f"{where}: description ending not found: {old_end!r}")
     if code != "fr":
@@ -114,8 +126,9 @@ def release_page(code: str, folder: str, name: str, app_id: str) -> None:
     html = html.replace(old_answer, answer)
 
     button = re.search(r'<a class="button button-store button-appstore".*?</a>', src, re.S).group(0)
-    html = sub1(r'<span class="button button-soon">[^<]*</span>',
-                store_button(button, folder, name, app_id, "site-" + folder), html, where)
+    if "button-soon" in html or f"id{app_id}" not in html:  # a button may already be there (added by hand)
+        html = sub1(r'<span class="button button-soon">[^<]*</span>',
+                    store_button(button, folder, name, app_id, "site-" + folder), html, where)
 
     banner = f'<meta name="apple-itunes-app" content="app-id={app_id}, affiliate-data=pt={PROVIDER}&amp;ct=site-banner" />'
     html = sub1(r'<meta charset="utf-8" />', '<meta charset="utf-8" />' + banner, html, where)
