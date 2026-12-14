@@ -56,11 +56,11 @@ GAMES = ["", "cocoboum/", "royaumedesmotscroises/", "mieuxchaquejour/", "tableau
          "origamidesmondes/", "minigrandprix/", "mangafoot/", "rouelibrebmx/",
          "tonycontrelesgraffeurs/", "rivermere/"]
 # Not on the stores yet: their pages and home cards show "coming soon" (button-soon), never a store link.
-UPCOMING = ("tailleurdenuages/", "rouagesenchantes/",  # added 13/11/2026
-            # added 11/12/2026, on Google Play only
+UPCOMING = ("tailleurdenuages/",  # added 13/11/2026
+            # added 11/12/2026, on Google Play only (Les Rouages Enchantés, Manga Foot, Roue Libre BMX
+            # and Tony Contre Les Graffeurs: App Store buttons live since 12/12/2026)
             "courrierdescourants/", "manoirdesombres/", "atelieralchimiste/", "braceletdejade/",
-            "origamidesmondes/", "minigrandprix/", "mangafoot/", "rouelibrebmx/",
-            "tonycontrelesgraffeurs/", "rivermere/")
+            "origamidesmondes/", "minigrandprix/", "rivermere/")
 # Out on the App Store (tools/sortie_appstore.py): page -> App Store id.
 # Those still coming to Android must keep the Android coming-soon badge.
 RELEASED = {"sauvequifleche/": "6823751966", "royaumedesenigmes/": "6825285817",
