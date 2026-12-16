@@ -55,7 +55,10 @@ RELEASED = [("sauvequifleche", "Sauve qui Flèche !", "6823751966"),
             # on the App Store 14/12/2026
             ("atelieralchimiste", "L’Atelier de l’Alchimiste", "6841109117"),
             ("aeropistils", "AéroPistils", "6846421193"),
-            ("zeuslechat", "Zeus le Chat", "6846706510")]
+            ("zeuslechat", "Zeus le Chat", "6846706510"),
+            # on the App Store 16/12/2026
+            ("manoirdesombres", "Manoir des Ombres", "6841108003"),
+            ("minigrandprix", "Mini Grand Prix", "6843575784")]
 
 # Languages whose description does not end with the page eyebrow:
 # (old last sentence, new last sentence). "{ey}" is the new eyebrow.
@@ -69,7 +72,7 @@ DESC_END = {
 DESC_END_GAME = {
     ("fr", "caligulavsgladiators"): ("Disponible sur Android, bientôt sur iPhone.", "Disponible sur iPhone et Android."),
     **{("fr", f): ("Disponible sur Android, bientôt sur iPhone.", "Disponible sur iPhone et Android.")
-       for f in ("rouagesenchantes", "mangafoot", "rouelibrebmx", "tonycontrelesgraffeurs", "atelieralchimiste")},
+       for f in ("rouagesenchantes", "mangafoot", "rouelibrebmx", "tonycontrelesgraffeurs", "atelieralchimiste", "manoirdesombres", "minigrandprix")},
 }
 
 
