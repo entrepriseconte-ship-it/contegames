@@ -54,7 +54,7 @@ GAMES = ["", "cocoboum/", "royaumedesmotscroises/", "mieuxchaquejour/", "tableau
          "lejardindessaisons/", "acroball/", "legrandhotel/", "labyrinthedeminos/", "chateauboum/",
          "courrierdescourants/", "manoirdesombres/", "atelieralchimiste/", "braceletdejade/",
          "origamidesmondes/", "minigrandprix/", "mangafoot/", "rouelibrebmx/",
-         "tonycontrelesgraffeurs/", "rivermere/", "aeropistils/", "zeuslechat/"]
+         "tonycontrelesgraffeurs/", "rivermere/", "aeropistils/", "zeuslechat/", "grimoiredestroislunes/", "cirquedudernierfil/"]
 # Not on the stores yet: their pages and home cards show "coming soon" (button-soon), never a store link.
 UPCOMING = ("tailleurdenuages/",  # added 13/11/2026
             # added 11/12/2026, on Google Play only
@@ -76,12 +76,14 @@ RELEASED = {"sauvequifleche/": "6823751966", "royaumedesenigmes/": "6825285817",
             "tonycontrelesgraffeurs/": "6843575220",
             "atelieralchimiste/": "6841109117", "aeropistils/": "6846421193",
             "zeuslechat/": "6846706510",  # on the App Store 14/12/2026
-            "manoirdesombres/": "6841108003", "minigrandprix/": "6843575784"}  # on the App Store 16/12/2026
+            "manoirdesombres/": "6841108003", "minigrandprix/": "6843575784",
+            "grimoiredestroislunes/": "6846617292", "cirquedudernierfil/": "6846617461"}  # on the App Store 16/12/2026
 ON_GOOGLE_PLAY = {"royaumedesenigmes/", "caligulavsgladiators/", "sauvequifleche/", "gnomedescavernes/",
                   "royaumedesrunes/", "serpentdesrunes/", "chateaudeslumieres/", "petitdragon/", "bastionboule/",
                   "lejardindessaisons/", "acroball/", "legrandhotel/", "labyrinthedeminos/",
                   "rouagesenchantes/", "mangafoot/", "rouelibrebmx/", "tonycontrelesgraffeurs/",
-                  "atelieralchimiste/", "manoirdesombres/", "minigrandprix/"}  # Google Play button instead of the badge (tools/google_play.py)
+                  "atelieralchimiste/", "manoirdesombres/", "minigrandprix/",
+                  "grimoiredestroislunes/", "cirquedudernierfil/"}  # Google Play button instead of the badge (tools/google_play.py)
 # Price not yet confirmed by the studio owner: no free offer is claimed for it.
 PRICE_UNCONFIRMED = ()  # every studio app is free (confirmed by Anthony on 23/10)
 ERRORS = []
@@ -264,7 +266,7 @@ for path, parser in PARSED.items():
                 "lejardindessaisons/", "acroball/", "legrandhotel/", "labyrinthedeminos/",
                 "courrierdescourants/", "manoirdesombres/", "atelieralchimiste/", "braceletdejade/",
                 "origamidesmondes/", "minigrandprix/", "mangafoot/", "rouelibrebmx/",
-                "tonycontrelesgraffeurs/", "rivermere/"):
+                "tonycontrelesgraffeurs/", "rivermere/", "grimoiredestroislunes/", "cirquedudernierfil/"):
         # Public on Google Play (COCOBOUM! and Les Tableaux Ensorcelés 27/10/2026, Mieux Chaque Jour 02/11/2026):
         # real button, never the badge.
         # Caligula vs Gladiators on Google Play 04/11/2026 (App Store still coming soon).
@@ -286,7 +288,8 @@ for path, parser in PARSED.items():
                         "com.contegames.atelieralchimiste", "com.contegames.braceletdejade",
                         "com.contegames.origamidesmondes", "com.contegames.minigrandprix",
                         "com.contegames.mangafoot", "com.contegames.rouelibrebmx",
-                        "com.contegames.tonycontrelesgraffeurs", "com.contegames.rivermere"):
+                        "com.contegames.tonycontrelesgraffeurs", "com.contegames.rivermere",
+                        "com.contegames.grimoiredestroislunes", "com.contegames.cirquedudernierfil"):
             if game and not package.endswith(game.rstrip("/")) and not (
                     package == "com.contegames.jardindessaisons" and game == "lejardindessaisons/"):
                 continue
