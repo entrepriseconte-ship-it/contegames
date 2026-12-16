@@ -238,5 +238,15 @@
  "aeropistils.p2": "10 olamda 100 bosqich, 3 fazali 10 ulkan boss, o‘ynab ochiladigan 5 samolyot va anime uslubidagi 18 ta musiqa.",
  "aeropistils.f1": "10 olamda 100 bosqich",
  "aeropistils.f2": "3 fazali 10 ulkan boss",
- "aeropistils.f3": "Hisobsiz, bepul"
+ "aeropistils.f3": "Hisobsiz, bepul",
+ "zeuslechat.card": "Ulkan oq ajdarning ustida 8 ta ertak qirolligi bo‘ylab uch.",
+ "zeuslechat.genre": "Havo sarguzasht o‘yini",
+ "zeuslechat.tag": "Zevs va uning ajdari bilan havoga ko‘taril!",
+ "zeuslechat.desc": "Zeus le Chat: oq ajdar ustidagi sehrli havo sarguzashti, 8 qirollikda 100 bosqich va 8 boss.",
+ "zeuslechat.h2": "Ajdar ustidagi havo sarguzashti",
+ "zeuslechat.p1": "Meyn-kun mushugi Zevs ulkan oq ajdarni minib, vodiylar, billur daralar va yulduzli qal’alar ustidan uchadi. Uchish va to‘siqlardan qochish uchun barmog‘ingni sur.",
+ "zeuslechat.p2": "8 ta ertak qirolligida 100 bosqich, hujumlari oldindan ko‘rinadigan 8 boss va 10 ta original musiqa. Internetsiz o‘ynaladi.",
+ "zeuslechat.f1": "8 qirollikda 100 bosqich",
+ "zeuslechat.f2": "Yengish uchun 8 boss",
+ "zeuslechat.f3": "Hisobsiz, bepul"
 }

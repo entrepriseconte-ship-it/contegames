@@ -41,6 +41,8 @@ GAMES = [
     ("rivermere", "rivermere", "Rivermere", "Rivermere : Les 4 Poings", "rivermere-icone.jpg", "lion-panel", P, "Rivermere"),
     # added 14/12/2026 (App Store id6846421193; Google Play not public yet)
     ("aeropistils", "aeropistils", "AéroPistils", "AéroPistils : Brigade Nuages", "aeropistils-icone.jpg", "dragon-panel", P, "AéroPistils"),
+    # added 16/12/2026 (App Store id6846706510; Google Play not public yet)
+    ("zeuslechat", "zeuslechat", "Zeus le Chat", "Zeus le Chat", "zeuslechat-icone.jpg", "nature-panel", [], "Zeus<br />le Chat"),
 ]
 FOLDERS = [g[1] for g in GAMES]
 KEYS = [g[0] for g in GAMES]

@@ -238,5 +238,15 @@
  "aeropistils.p2": "100 tasoa 10 maailmassa, 10 jättipomoa kolmessa vaiheessa, 5 pelaamalla avattavaa konetta ja 18 anime-tyylistä musiikkikappaletta.",
  "aeropistils.f1": "100 tasoa 10 maailmassa",
  "aeropistils.f2": "10 jättipomoa kolmessa vaiheessa",
- "aeropistils.f3": "Ei tiliä, ilmainen"
+ "aeropistils.f3": "Ei tiliä, ilmainen",
+ "zeuslechat.card": "Lennä suuren valkoisen lohikäärmeen selässä 8 satumaisen kuningaskunnan halki.",
+ "zeuslechat.genre": "Ilmaseikkailupeli",
+ "zeuslechat.tag": "Nouse ilmaan Zeuksen ja hänen lohikäärmeensä kanssa!",
+ "zeuslechat.desc": "Zeus le Chat: satumainen ilmaseikkailu valkoisen lohikäärmeen selässä, 100 tasoa 8 kuningaskunnassa ja 8 pomoa.",
+ "zeuslechat.h2": "Ilmaseikkailu lohikäärmeen selässä",
+ "zeuslechat.p1": "Zeus, maine coon -kissa, ratsastaa suurella valkoisella lohikäärmeellä laaksojen, kristallirotkojen ja tähtilinnoitusten yllä. Liu’uta sormea lentääksesi ja väistääksesi esteitä.",
+ "zeuslechat.p2": "100 tasoa 8 satumaisessa kuningaskunnassa, 8 pomoa ennalta näkyvine hyökkäyksineen ja 10 alkuperäistä musiikkikappaletta. Pelattavissa ilman verkkoa.",
+ "zeuslechat.f1": "100 tasoa 8 kuningaskunnassa",
+ "zeuslechat.f2": "8 pomoa voitettavana",
+ "zeuslechat.f3": "Ei tiliä, ilmainen"
 }

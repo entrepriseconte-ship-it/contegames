@@ -168,6 +168,16 @@ FR = dict(
         p1="Pilote ton avion du bout du doigt pendant qu’il tire tout seul, au-dessus d’îles flottantes et de citadelles dorées, et repousse des nuées d’automates espiègles.",
         p2="100 niveaux dans 10 mondes, 10 boss géants en 3 phases, 5 avions à débloquer en jouant et 18 musiques façon animé.",
         f=["100 niveaux dans 10 mondes", "10 boss géants en 3 phases", "Sans compte, gratuit"]),
+    zeuslechat=dict(
+        ey="Chat, dragon et royaumes célestes",
+        card="Zeus le Chat : vole sur le dos d’un grand dragon blanc à travers 8 royaumes féeriques.",
+        genre="Jeu d’aventure aérienne",
+        tag="Envole-toi avec Zeus et son dragon !",
+        desc="Zeus le Chat : une aventure aérienne féerique sur le dos d’un dragon blanc, avec 100 niveaux dans 8 royaumes et 8 boss. Bientôt sur iPhone et Android.",
+        h2="Une aventure aérienne à dos de dragon",
+        p1="Zeus, un chat Maine Coon, chevauche un grand dragon blanc au-dessus de vallées, de gorges de cristal et de citadelles étoilées. Glisse le doigt pour voler et éviter les obstacles.",
+        p2="100 niveaux dans 8 royaumes féeriques, 8 boss aux attaques annoncées et 10 musiques originales. Jouable hors ligne.",
+        f=["100 niveaux dans 8 royaumes", "8 boss à affronter", "Sans compte, gratuit"]),
 )
 
 EN = dict(
@@ -315,4 +325,13 @@ EN = dict(
         p1="Steer your plane with one finger while it fires on its own, above floating islands and golden citadels, and push back swarms of mischievous automatons.",
         p2="100 levels in 10 worlds, 10 giant bosses in 3 phases, 5 planes to unlock by playing and 18 anime-style music tracks.",
         f=["100 levels in 10 worlds", "10 giant bosses in 3 phases", "No account needed, free"]),
+    zeuslechat=dict(
+        card="Fly on the back of a great white dragon through 8 fairy-tale kingdoms.",
+        genre="Aerial adventure game",
+        tag="Take off with Zeus and his dragon!",
+        desc="Zeus le Chat: a magical aerial adventure on the back of a white dragon, with 100 levels in 8 kingdoms and 8 bosses. Coming soon to iPhone and Android.",
+        h2="An aerial adventure on dragonback",
+        p1="Zeus, a Maine Coon cat, rides a great white dragon over valleys, crystal gorges and starry citadels. Slide your finger to fly and dodge obstacles.",
+        p2="100 levels in 8 fairy-tale kingdoms, 8 bosses whose attacks are signalled in advance and 10 original music tracks. Playable offline.",
+        f=["100 levels in 8 kingdoms", "8 bosses to face", "No account needed, free"]),
 )
