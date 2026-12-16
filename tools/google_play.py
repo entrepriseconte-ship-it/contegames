@@ -42,11 +42,11 @@ GAMES = [
     ("labyrinthedeminos/", "id6839468074", "com.contegames.labyrinthedeminos", "Le Labyrinthe de Minos"),
     # Added to the site on 11/12/2026 (tools/jeux_decembre.py), on Google Play only.
     ("courrierdescourants/", None, "com.contegames.courrierdescourants", "Le Courrier des Courants"),
-    ("manoirdesombres/", None, "com.contegames.manoirdesombres", "Manoir des Ombres"),
+    ("manoirdesombres/", "id6841108003", "com.contegames.manoirdesombres", "Manoir des Ombres"),
     ("atelieralchimiste/", "id6841109117", "com.contegames.atelieralchimiste", "L’Atelier de l’Alchimiste"),
     ("braceletdejade/", None, "com.contegames.braceletdejade", "Le Bracelet de Jade"),
     ("origamidesmondes/", None, "com.contegames.origamidesmondes", "L’Origami des Mondes"),
-    ("minigrandprix/", None, "com.contegames.minigrandprix", "Mini Grand Prix"),
+    ("minigrandprix/", "id6843575784", "com.contegames.minigrandprix", "Mini Grand Prix"),
     ("mangafoot/", "id6843575668", "com.contegames.mangafoot", "Manga Foot"),
     ("rouelibrebmx/", "id6843575381", "com.contegames.rouelibrebmx", "Roue Libre BMX"),
     ("tonycontrelesgraffeurs/", "id6843575220", "com.contegames.tonycontrelesgraffeurs", "Tony Contre Les Graffeurs"),
