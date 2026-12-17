@@ -45,7 +45,6 @@ GAMES = [
     ("zeuslechat", "zeuslechat", "Zeus le Chat", "Zeus le Chat", "zeuslechat-icone.jpg", "nature-panel", [], "Zeus<br />le Chat"),
     # added 16/12/2026 (App Store and Google Play)
     ("grimoiredestroislunes", "grimoiredestroislunes", "Le Grimoire des Trois Lunes", "Le Grimoire des Trois Lunes", "grimoiredestroislunes-icone.jpg", "dragon-panel", [], "Le Grimoire<br />des Trois Lunes"),
-    ("cirquedudernierfil", "cirquedudernierfil", "Le Cirque du Dernier Fil", "Le Cirque du Dernier Fil", "cirquedudernierfil-icone.jpg", "lion-panel", [], "Le Cirque<br />du Dernier Fil"),
 ]
 FOLDERS = [g[1] for g in GAMES]
 KEYS = [g[0] for g in GAMES]

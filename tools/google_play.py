@@ -52,7 +52,6 @@ GAMES = [
     ("tonycontrelesgraffeurs/", "id6843575220", "com.contegames.tonycontrelesgraffeurs", "Tony Contre Les Graffeurs"),
     # added 16/12/2026, on both stores
     ("grimoiredestroislunes/", "id6846617292", "com.contegames.grimoiredestroislunes", "Le Grimoire des Trois Lunes"),
-    ("cirquedudernierfil/", "id6846617461", "com.contegames.cirquedudernierfil", "Le Cirque du Dernier Fil"),
     ("rivermere/", None, "com.contegames.rivermere", "Rivermere"),
 ]
 # Texts of a game out on Google Play but not yet on the App Store (French and English pages;
