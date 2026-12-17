@@ -248,5 +248,15 @@
  "zeuslechat.p2": "Viwango 100 katika falme 8 za hadithi, wakubwa 8 wenye mashambulizi yanayotangazwa na nyimbo 10 asilia. Unacheza bila mtandao.",
  "zeuslechat.f1": "Viwango 100 katika falme 8",
  "zeuslechat.f2": "Wakubwa 8 wa kukabili",
- "zeuslechat.f3": "Bila akaunti, bure"
+ "zeuslechat.f3": "Bila akaunti, bure",
+ "grimoiredestroislunes.card": "Linganisha alama zinazong’aa kwa jozi na kwa tatu na urejeshe kurasa 100 za kitabu cha uchawi.",
+ "grimoiredestroislunes.genre": "Mchezo wa kumbukumbu wa kichawi",
+ "grimoiredestroislunes.tag": "Rejesha kitabu cha uchawi chini ya Miezi Mitatu!",
+ "grimoiredestroislunes.desc": "Le Grimoire des Trois Lunes: mchezo wa kumbukumbu wa kichawi uliochorwa kwa mkono, wenye viwango 100 katika sura 10, jozi, matatu na nguvu ya Miezi.",
+ "grimoiredestroislunes.h2": "Mchezo wa kumbukumbu katika kituo cha kutazama nyota",
+ "grimoiredestroislunes.p1": "Geuza kadi na ulinganishe jozi na matatu ya alama zinazong’aa kabla muda haujaisha, ukishinda kadi zilizoganda, minyororo na kufuli.",
+ "grimoiredestroislunes.p2": "Viwango 100 katika sura 10, nguvu ya Miezi inayojazwa kwa mfululizo, kadi za kichawi za kukusanya na nyimbo 10 za okestra. Inachezwa bila mtandao.",
+ "grimoiredestroislunes.f1": "Viwango 100 katika sura 10",
+ "grimoiredestroislunes.f2": "Jozi, matatu na nguvu ya Miezi",
+ "grimoiredestroislunes.f3": "Bila akaunti, bure"
 }

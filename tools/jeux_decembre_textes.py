@@ -178,6 +178,16 @@ FR = dict(
         p1="Zeus, un chat Maine Coon, chevauche un grand dragon blanc au-dessus de vallées, de gorges de cristal et de citadelles étoilées. Glisse le doigt pour voler et éviter les obstacles.",
         p2="100 niveaux dans 8 royaumes féeriques, 8 boss aux attaques annoncées et 10 musiques originales. Jouable hors ligne.",
         f=["100 niveaux dans 8 royaumes", "8 boss à affronter", "Sans compte, gratuit"]),
+    grimoiredestroislunes=dict(
+        ey="Mémoire magique et 100 chapitres",
+        card="Le Grimoire des Trois Lunes : associe les symboles lumineux par paires et par trios et restaure les 100 pages du grimoire.",
+        genre="Jeu de mémoire magique",
+        tag="Restaure le grimoire sous les Trois Lunes !",
+        desc="Le Grimoire des Trois Lunes : un jeu de mémoire magique illustré à la main, avec 100 niveaux dans 10 chapitres, des paires, des trios et le pouvoir des Lunes. Bientôt sur iPhone et Android.",
+        h2="Un jeu de mémoire dans un observatoire céleste",
+        p1="Retourne les cartes et associe paires et trios de symboles lumineux avant la fin du chrono, en déjouant cartes gelées, chaînes et verrous.",
+        p2="100 niveaux dans 10 chapitres, le pouvoir des Lunes à remplir en enchaînant les séries, des cartes magiques à collectionner et 10 musiques orchestrales. Jouable hors ligne.",
+        f=["100 niveaux dans 10 chapitres", "Paires, trios et pouvoir des Lunes", "Sans compte, gratuit"]),
 )
 
 EN = dict(
@@ -334,4 +344,13 @@ EN = dict(
         p1="Zeus, a Maine Coon cat, rides a great white dragon over valleys, crystal gorges and starry citadels. Slide your finger to fly and dodge obstacles.",
         p2="100 levels in 8 fairy-tale kingdoms, 8 bosses whose attacks are signalled in advance and 10 original music tracks. Playable offline.",
         f=["100 levels in 8 kingdoms", "8 bosses to face", "No account needed, free"]),
+    grimoiredestroislunes=dict(
+        card="Match glowing symbols in pairs and trios and restore the 100 pages of the spellbook.",
+        genre="Magic memory game",
+        tag="Restore the spellbook under the Three Moons!",
+        desc="Le Grimoire des Trois Lunes: a hand-illustrated magic memory game, with 100 levels in 10 chapters, pairs, trios and the power of the Moons. Coming soon to iPhone and Android.",
+        h2="A memory game in a celestial observatory",
+        p1="Flip the cards and match pairs and trios of glowing symbols before time runs out, while outwitting frozen cards, chains and locks.",
+        p2="100 levels in 10 chapters, the Moon power to charge with streaks, magic cards to collect and 10 orchestral tracks. Playable offline.",
+        f=["100 levels in 10 chapters", "Pairs, trios and Moon power", "No account needed, free"]),
 )

@@ -43,6 +43,8 @@ GAMES = [
     ("aeropistils", "aeropistils", "AéroPistils", "AéroPistils : Brigade Nuages", "aeropistils-icone.jpg", "dragon-panel", P, "AéroPistils"),
     # added 16/12/2026 (App Store id6846706510; Google Play not public yet)
     ("zeuslechat", "zeuslechat", "Zeus le Chat", "Zeus le Chat", "zeuslechat-icone.jpg", "nature-panel", [], "Zeus<br />le Chat"),
+    # added 16/12/2026 (App Store and Google Play)
+    ("grimoiredestroislunes", "grimoiredestroislunes", "Le Grimoire des Trois Lunes", "Le Grimoire des Trois Lunes", "grimoiredestroislunes-icone.jpg", "dragon-panel", [], "Le Grimoire<br />des Trois Lunes"),
 ]
 FOLDERS = [g[1] for g in GAMES]
 KEYS = [g[0] for g in GAMES]

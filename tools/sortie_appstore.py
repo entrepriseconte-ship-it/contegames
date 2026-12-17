@@ -58,7 +58,8 @@ RELEASED = [("sauvequifleche", "Sauve qui Flèche !", "6823751966"),
             ("zeuslechat", "Zeus le Chat", "6846706510"),
             # on the App Store 16/12/2026
             ("manoirdesombres", "Manoir des Ombres", "6841108003"),
-            ("minigrandprix", "Mini Grand Prix", "6843575784")]
+            ("minigrandprix", "Mini Grand Prix", "6843575784"),
+            ("grimoiredestroislunes", "Le Grimoire des Trois Lunes", "6846617292")]
 
 # Languages whose description does not end with the page eyebrow:
 # (old last sentence, new last sentence). "{ey}" is the new eyebrow.

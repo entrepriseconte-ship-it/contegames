@@ -248,5 +248,15 @@
  "zeuslechat.p2": "100 leibhéal in 8 ríocht sí, 8 boss a fhógraíonn a n-ionsaithe roimh ré agus 10 bport bhunaidh. Is féidir é a imirt as líne.",
  "zeuslechat.f1": "100 leibhéal in 8 ríocht",
  "zeuslechat.f2": "8 boss le treascairt",
- "zeuslechat.f3": "Níl cuntas ag teastáil, saor in aisce"
+ "zeuslechat.f3": "Níl cuntas ag teastáil, saor in aisce",
+ "grimoiredestroislunes.card": "Meaitseáil siombailí lonracha ina bpéirí agus ina dtriúir agus athchóirigh 100 leathanach an leabhair draíochta.",
+ "grimoiredestroislunes.genre": "Cluiche cuimhne draíochta",
+ "grimoiredestroislunes.tag": "Athchóirigh an leabhar draíochta faoi na Trí Ghealach!",
+ "grimoiredestroislunes.desc": "Le Grimoire des Trois Lunes: cluiche cuimhne draíochta lámhdhéanta, le 100 leibhéal in 10 gcaibidil, péirí, triúir agus cumhacht na nGealach.",
+ "grimoiredestroislunes.h2": "Cluiche cuimhne i réadlann neamhaí",
+ "grimoiredestroislunes.p1": "Iompaigh na cártaí agus meaitseáil péirí agus triúir de shiombailí lonracha sula n-imíonn an t-am, thar chártaí reoite, slabhraí agus glais.",
+ "grimoiredestroislunes.p2": "100 leibhéal in 10 gcaibidil, cumhacht na nGealach a líontar le sraitheanna, cártaí draíochta le bailiú agus 10 bpíosa ceolfhoirne. Is féidir é a imirt as líne.",
+ "grimoiredestroislunes.f1": "100 leibhéal in 10 gcaibidil",
+ "grimoiredestroislunes.f2": "Péirí, triúir agus cumhacht na nGealach",
+ "grimoiredestroislunes.f3": "Níl cuntas ag teastáil, saor in aisce"
 }

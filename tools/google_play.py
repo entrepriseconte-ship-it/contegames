@@ -50,6 +50,8 @@ GAMES = [
     ("mangafoot/", "id6843575668", "com.contegames.mangafoot", "Manga Foot"),
     ("rouelibrebmx/", "id6843575381", "com.contegames.rouelibrebmx", "Roue Libre BMX"),
     ("tonycontrelesgraffeurs/", "id6843575220", "com.contegames.tonycontrelesgraffeurs", "Tony Contre Les Graffeurs"),
+    # added 16/12/2026, on both stores
+    ("grimoiredestroislunes/", "id6846617292", "com.contegames.grimoiredestroislunes", "Le Grimoire des Trois Lunes"),
     ("rivermere/", None, "com.contegames.rivermere", "Rivermere"),
 ]
 # Texts of a game out on Google Play but not yet on the App Store (French and English pages;
