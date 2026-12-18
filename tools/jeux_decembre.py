@@ -10,6 +10,10 @@ Same layout as the games of 13/11/2026 (tools/jeux_novembre.py) and Bastion Boul
 - once every language exists: sitemap + hreflang, then tools/sortie_appstore.py (App Store button)
   and tools/google_play.py (Google Play button) put the real store buttons.
 The other games' pages and cards are never rebuilt. Idempotent:  python3 tools/jeux_decembre.py
+
+To add new games WITHOUT touching the pages and cards already online (videos, texts edited by hand):
+    python3 tools/jeux_decembre.py --only=key1,key2
+builds only those games' pages and inserts only their cards at the end of the December block.
 """
 from pathlib import Path
 import json
@@ -49,6 +53,9 @@ GAMES = [
     ("billedevasion", "billedevasion", "Bille d’Évasion", "Bille d'Évasion", "billedevasion-icone.jpg", "tableaux-panel", P, "Bille<br />d’Évasion"),
     ("colonnesdolympe", "colonnesdolympe", "Les Colonnes d’Olympe", "Les Colonnes d'Olympe", "colonnesdolympe-icone.jpg", "lion-panel", P, "Les Colonnes<br />d’Olympe"),
     ("sousmarincorail", "sousmarincorail", "Le Sous-Marin de Corail", "Le Sous-Marin de Corail", "sousmarincorail-icone.jpg", "nature-panel", P, "Le Sous-Marin<br />de Corail"),
+    # added 18/12/2026 (App Store; Google Play not public yet; privacy pages on jeux.contegames.com)
+    ("ninoskate", "ninoskate", "Nino Skate", "Nino Skate", "ninoskate-icone.jpg", "tableaux-panel", [], "Nino<br />Skate"),
+    ("dominoclubriviera", "dominoclubriviera", "Domino Club – Riviera 1962", "Domino Club - Riviera 1962", "dominoclubriviera-icone.jpg", "lion-panel", [], "Domino Club<br />Riviera 1962"),
 ]
 FOLDERS = [g[1] for g in GAMES]
 KEYS = [g[0] for g in GAMES]
@@ -86,6 +93,21 @@ def add_cards(code: str) -> None:
     path.write_text(html.replace(end, f"<!--jeux-decembre-->{cards}<!--/jeux-decembre-->" + end, 1), encoding="utf-8")
 
 
+def append_cards(code: str, games: list) -> None:
+    """Insert the cards of `games` at the end of the December block, leaving the other cards alone."""
+    path = ROOT / ("index.html" if code == "fr" else f"{code}/index.html")
+    html = path.read_text(encoding="utf-8")
+    discover = re.search(r'<a class="discover" href="royaumedesmotscroises/">([^<]*)<', html).group(1)
+    assets = re.search(r'<img src="([^"]*)royaume-icone\.jpg"', html).group(1)
+    cards = "".join(jn.card_html(code, g, discover, assets) for g in games
+                    if f'<a class="project-thumb" href="{g[1]}/">' not in html)
+    end = "<!--/jeux-decembre-->"
+    if html.count(end) != 1:
+        raise SystemExit(f"{path}: December block not found")
+    if cards:
+        path.write_text(html.replace(end, cards + end, 1), encoding="utf-8")
+
+
 def add_llms() -> None:
     """llms.txt: one line per game (English page description), before the Studio section."""
     path = ROOT / "llms.txt"
@@ -103,8 +125,13 @@ def add_llms() -> None:
 
 
 def main() -> None:
+    only = None
+    for arg in sys.argv[1:]:
+        if arg.startswith("--only="):
+            only = set(arg[len("--only="):].split(","))
     ready = merge_texts() | {"fr", "en"}
     jn.GAMES[:] = GAMES
+    games = GAMES if only is None else [g for g in GAMES if g[0] in only]
     for k in KEYS:
         jn.T["fr"][k], jn.T["en"][k] = FR[k], EN[k]
     done = 0
@@ -113,13 +140,16 @@ def main() -> None:
             continue
         if code not in ("fr", "en"):
             jn.load_texts(code)
-        for game in GAMES:
+        for game in games:
             jn.NJ["build_page"](code, game)
             p = jn.NJ["page_path"](code, game[1])
             html = jn.add_faq(p.read_text(encoding="utf-8"))
             html = re.sub(r'(<h2 id="features-title">[^<]*</h2>)<p>[^<]*</p>', r"\1", html, count=1)
             p.write_text(html, encoding="utf-8")
-        add_cards(code)
+        if only is None:
+            add_cards(code)
+        else:
+            append_cards(code, games)
         done += 1
     if done < len(langues.LANGS):
         print(f"{done} languages built; hreflang, sitemap and store buttons wait for every language")
