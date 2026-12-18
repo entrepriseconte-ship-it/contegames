@@ -59,7 +59,14 @@ RELEASED = [("sauvequifleche", "Sauve qui Flèche !", "6823751966"),
             # on the App Store 16/12/2026
             ("manoirdesombres", "Manoir des Ombres", "6841108003"),
             ("minigrandprix", "Mini Grand Prix", "6843575784"),
-            ("grimoiredestroislunes", "Le Grimoire des Trois Lunes", "6846617292")]
+            ("grimoiredestroislunes", "Le Grimoire des Trois Lunes", "6846617292"),
+            # on the App Store 17/12/2026
+            ("braceletdejade", "Le Bracelet de Jade", "6846709478"),
+            ("rivermere", "Rivermere", "6841109477"),
+            # added to the site 18/12/2026, on the App Store 17/12/2026 (Google Play not public yet)
+            ("billedevasion", "Bille d’Évasion", "6846616484"),
+            ("colonnesdolympe", "Les Colonnes d’Olympe", "6846420361"),
+            ("sousmarincorail", "Le Sous-Marin de Corail", "6846617753")]
 
 # Languages whose description does not end with the page eyebrow:
 # (old last sentence, new last sentence). "{ey}" is the new eyebrow.
@@ -73,7 +80,7 @@ DESC_END = {
 DESC_END_GAME = {
     ("fr", "caligulavsgladiators"): ("Disponible sur Android, bientôt sur iPhone.", "Disponible sur iPhone et Android."),
     **{("fr", f): ("Disponible sur Android, bientôt sur iPhone.", "Disponible sur iPhone et Android.")
-       for f in ("rouagesenchantes", "mangafoot", "rouelibrebmx", "tonycontrelesgraffeurs", "atelieralchimiste", "manoirdesombres", "minigrandprix")},
+       for f in ("rouagesenchantes", "mangafoot", "rouelibrebmx", "tonycontrelesgraffeurs", "atelieralchimiste", "manoirdesombres", "minigrandprix", "braceletdejade", "rivermere")},
 }
 
 
@@ -117,7 +124,9 @@ def release_page(code: str, folder: str, name: str, app_id: str) -> None:
     if html.count(old_end) < 3:
         raise SystemExit(f"{where}: description ending not found: {old_end!r}")
     if code != "fr":
-        html = html.replace(old_ey, new_ey)  # eyebrow + descriptions
+        # eyebrow + descriptions; when the new eyebrow extends the old one ("for Android" ->
+        # "for Android / iPhone"), leave the texts already saying it alone (no "/ iPhone / iPhone").
+        html = html.replace(new_ey, "\0").replace(old_ey, new_ey).replace("\0", new_ey)
     html = html.replace(old_end, new_end)
 
     # "When can I download it?": visible answer and FAQ data.
