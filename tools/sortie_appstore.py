@@ -62,7 +62,11 @@ RELEASED = [("sauvequifleche", "Sauve qui Flèche !", "6823751966"),
             ("grimoiredestroislunes", "Le Grimoire des Trois Lunes", "6846617292"),
             # on the App Store 17/12/2026
             ("braceletdejade", "Le Bracelet de Jade", "6846709478"),
-            ("rivermere", "Rivermere", "6841109477")]
+            ("rivermere", "Rivermere", "6841109477"),
+            # added to the site 18/12/2026, on the App Store 17/12/2026 (Google Play not public yet)
+            ("billedevasion", "Bille d’Évasion", "6846616484"),
+            ("colonnesdolympe", "Les Colonnes d’Olympe", "6846420361"),
+            ("sousmarincorail", "Le Sous-Marin de Corail", "6846617753")]
 
 # Languages whose description does not end with the page eyebrow:
 # (old last sentence, new last sentence). "{ey}" is the new eyebrow.

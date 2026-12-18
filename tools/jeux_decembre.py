@@ -45,6 +45,10 @@ GAMES = [
     ("zeuslechat", "zeuslechat", "Zeus le Chat", "Zeus le Chat", "zeuslechat-icone.jpg", "nature-panel", [], "Zeus<br />le Chat"),
     # added 16/12/2026 (App Store and Google Play)
     ("grimoiredestroislunes", "grimoiredestroislunes", "Le Grimoire des Trois Lunes", "Le Grimoire des Trois Lunes", "grimoiredestroislunes-icone.jpg", "dragon-panel", [], "Le Grimoire<br />des Trois Lunes"),
+    # added 18/12/2026 (App Store; Google Play not public yet)
+    ("billedevasion", "billedevasion", "Bille d’Évasion", "Bille d'Évasion", "billedevasion-icone.jpg", "tableaux-panel", P, "Bille<br />d’Évasion"),
+    ("colonnesdolympe", "colonnesdolympe", "Les Colonnes d’Olympe", "Les Colonnes d'Olympe", "colonnesdolympe-icone.jpg", "lion-panel", P, "Les Colonnes<br />d’Olympe"),
+    ("sousmarincorail", "sousmarincorail", "Le Sous-Marin de Corail", "Le Sous-Marin de Corail", "sousmarincorail-icone.jpg", "nature-panel", P, "Le Sous-Marin<br />de Corail"),
 ]
 FOLDERS = [g[1] for g in GAMES]
 KEYS = [g[0] for g in GAMES]
