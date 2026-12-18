@@ -379,3 +379,79 @@ Enchaîne combos, projections, coups spéciaux, armes ramassées au sol et chang
 
 Quatre poings, une ville à reprendre — entre dans la bagarre !
 
+---
+
+## Ajout du 18/12/2026 : 3 jeux sortis sur l’App Store le 17/12 (Google Play : pas encore publics)
+
+## Bille d'Évasion
+
+- Dossier : `billedevasion/` — icône : `assets/billedevasion-icone.jpg`
+- App Store : https://apps.apple.com/fr/app/id6846616484 (id6846616484)
+- Google Play : pas public (com.contegames.billedevasion en brouillon ou en examen dans la Play Console)
+- Nom exact sur le store : Bille d'Évasion
+- Sous-titre : aucun sous-titre sur la fiche App Store (Apple affiche la catégorie : Casse-tête)
+- Niveaux / mondes indiqués : 100 labyrinthes 3D
+- Source du texte : App Store
+
+### Description complète
+
+Retrouve le charme intemporel du labyrinthe à bille en bois dans Bille d'Évasion, revisité en 3D haute définition avec 100 plateaux uniques !
+
+Incline délicatement ton téléphone posé à plat (ou joue au stick tactile) pour faire rouler ta bille d'acier sans tomber dans les pièges. Traverse 100 décors distincts — velours, acajou, marbre, jade, glace, obsidienne, améthyste — et relève les pièges inédits : ponts basculants 3D, murs électriques à éviter et chronos calibrés à la seconde.
+
+• 100 labyrinthes 3D uniques avec 100 décors et matières différentes
+• Mécaniques captivantes : ponts basculants 3D, murs électriques et défis chronométrés
+• Physique réaliste fluide à 60 i/s, calibration gyroscope instantanée et commandes tactiles incluses
+• 10 musiques d'atelier 100 % instrumentales originales en qualité studio
+• 31 langues, jouable hors ligne, 100 % gratuit, sans compte et sans achat intégré
+
+Garderas-tu la main assez ferme jusqu'à la porte dorée du niveau 100 ?
+
+## Les Colonnes d'Olympe
+
+- Dossier : `colonnesdolympe/` — icône : `assets/colonnesdolympe-icone.jpg`
+- App Store : https://apps.apple.com/fr/app/id6846420361 (id6846420361)
+- Google Play : pas public (com.contegames.colonnesdolympe en brouillon ou en examen dans la Play Console)
+- Nom exact sur le store : Les Colonnes d'Olympe
+- Sous-titre : aucun sous-titre sur la fiche App Store (Apple affiche la catégorie : Casse-tête)
+- Niveaux / mondes indiqués : 100 temples · 5 cités
+- Source du texte : App Store
+
+### Description complète
+
+Plongez dans la Grèce antique avec Les Colonnes d'Olympe, un jeu de mémoire architecturale et de précision au cœur des sanctuaires sacrés !
+
+Observez attentivement le plan complet du temple pendant quelques secondes, puis reconstituez chaque colonne bloc par bloc dans l'ordre exact avant la fin du chrono. Chaque mauvaise pose peut tout faire basculer : concentration, sens de l'observation et maîtrise seront vos meilleurs alliés !
+
+• 100 temples uniques à rebâtir à travers 5 cités mythologiques de la Grèce antique
+• Un vrai défi de mémoire et de précision : observez le modèle puis posez chaque bloc exactement à sa place
+• Rappel tactique du plan, bouclier de protection et gestion de vos Drachmes gagnées en jouant
+• 12 musiques instrumentales grecques de qualité studio avec Playlist intégrée
+• Commandes fluides et précises sur mobile tactile comme sur ordinateur
+• 31 langues incluses, jouable hors ligne, 100 % gratuit, sans achat intégré et sans compte
+
+Sauras-tu reconstruire les 100 sanctuaires de l'Olympe ?
+
+## Le Sous-Marin de Corail
+
+- Dossier : `sousmarincorail/` — icône : `assets/sousmarincorail-icone.jpg`
+- App Store : https://apps.apple.com/fr/app/id6846617753 (id6846617753)
+- Google Play : pas public (com.contegames.sousmarincorail en brouillon ou en examen dans la Play Console)
+- Nom exact sur le store : Le Sous-Marin de Corail
+- Sous-titre : aucun sous-titre sur la fiche App Store (Apple affiche la catégorie : Aventure)
+- Niveaux / mondes indiqués : 100 missions · 10 océans
+- Source du texte : App Store
+
+### Description complète
+
+Plonge aux commandes du Sous-Marin de Corail, une aventure sous-marine lumineuse et chaleureuse à travers 10 océans tropicaux et abyssaux !
+
+Pilote ton mini sous-marin jaune équipé d’une pince articulée, d’un sonar et d’un turbo pour libérer les dauphins et tortues, récolter perles et coffres engloutis, ouvrir les serrures dorées et éviter méduses et tourbillons avant la fin de l’oxygène.
+
+• 100 missions variées sur 10 océans illustrés : sauvetages, perles, clés dorées, courants et épaves
+• Commandes tactiles fluides (joystick + Pince, Sonar, Turbo) en mode paysage ou portrait, et clavier/souris sur PC
+• Récifs coralliens vivants baignés de rayons de soleil, collection de trésors marins et médailles 3 étoiles
+• 10 musiques aquatiques 100 % instrumentales originales en qualité studio
+• 31 langues, jouable hors ligne, 100 % gratuit, sans compte et sans achat intégré
+
+Cap sur le récif, Capitaine !
