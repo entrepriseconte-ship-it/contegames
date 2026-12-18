@@ -44,7 +44,7 @@ GAMES = [
     ("courrierdescourants/", None, "com.contegames.courrierdescourants", "Le Courrier des Courants"),
     ("manoirdesombres/", "id6841108003", "com.contegames.manoirdesombres", "Manoir des Ombres"),
     ("atelieralchimiste/", "id6841109117", "com.contegames.atelieralchimiste", "L’Atelier de l’Alchimiste"),
-    ("braceletdejade/", None, "com.contegames.braceletdejade", "Le Bracelet de Jade"),
+    ("braceletdejade/", "id6846709478", "com.contegames.braceletdejade", "Le Bracelet de Jade"),
     ("origamidesmondes/", None, "com.contegames.origamidesmondes", "L’Origami des Mondes"),
     ("minigrandprix/", "id6843575784", "com.contegames.minigrandprix", "Mini Grand Prix"),
     ("mangafoot/", "id6843575668", "com.contegames.mangafoot", "Manga Foot"),
@@ -52,7 +52,7 @@ GAMES = [
     ("tonycontrelesgraffeurs/", "id6843575220", "com.contegames.tonycontrelesgraffeurs", "Tony Contre Les Graffeurs"),
     # added 16/12/2026, on both stores
     ("grimoiredestroislunes/", "id6846617292", "com.contegames.grimoiredestroislunes", "Le Grimoire des Trois Lunes"),
-    ("rivermere/", None, "com.contegames.rivermere", "Rivermere"),
+    ("rivermere/", "id6841109477", "com.contegames.rivermere", "Rivermere"),
 ]
 # Texts of a game out on Google Play but not yet on the App Store (French and English pages;
 # other languages keep their "coming soon to iPhone and Android" wording).

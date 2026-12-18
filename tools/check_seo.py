@@ -58,8 +58,7 @@ GAMES = ["", "cocoboum/", "royaumedesmotscroises/", "mieuxchaquejour/", "tableau
 # Not on the stores yet: their pages and home cards show "coming soon" (button-soon), never a store link.
 UPCOMING = ("tailleurdenuages/",  # added 13/11/2026
             # added 11/12/2026, on Google Play only
-            "courrierdescourants/", "braceletdejade/",
-            "origamidesmondes/", "rivermere/")
+            "courrierdescourants/", "origamidesmondes/")
 # Out on the App Store (tools/sortie_appstore.py): page -> App Store id.
 # Those still coming to Android must keep the Android coming-soon badge.
 RELEASED = {"sauvequifleche/": "6823751966", "royaumedesenigmes/": "6825285817",
@@ -77,13 +76,14 @@ RELEASED = {"sauvequifleche/": "6823751966", "royaumedesenigmes/": "6825285817",
             "atelieralchimiste/": "6841109117", "aeropistils/": "6846421193",
             "zeuslechat/": "6846706510",  # on the App Store 14/12/2026
             "manoirdesombres/": "6841108003", "minigrandprix/": "6843575784",
-            "grimoiredestroislunes/": "6846617292"}  # on the App Store 16/12/2026
+            "grimoiredestroislunes/": "6846617292",  # on the App Store 16/12/2026
+            "braceletdejade/": "6846709478", "rivermere/": "6841109477"}  # on the App Store 17/12/2026
 ON_GOOGLE_PLAY = {"royaumedesenigmes/", "caligulavsgladiators/", "sauvequifleche/", "gnomedescavernes/",
                   "royaumedesrunes/", "serpentdesrunes/", "chateaudeslumieres/", "petitdragon/", "bastionboule/",
                   "lejardindessaisons/", "acroball/", "legrandhotel/", "labyrinthedeminos/",
                   "rouagesenchantes/", "mangafoot/", "rouelibrebmx/", "tonycontrelesgraffeurs/",
                   "atelieralchimiste/", "manoirdesombres/", "minigrandprix/",
-                  "grimoiredestroislunes/"}  # Google Play button instead of the badge (tools/google_play.py)
+                  "grimoiredestroislunes/", "braceletdejade/", "rivermere/"}  # Google Play button instead of the badge (tools/google_play.py)
 # Price not yet confirmed by the studio owner: no free offer is claimed for it.
 PRICE_UNCONFIRMED = ()  # every studio app is free (confirmed by Anthony on 23/10)
 ERRORS = []
