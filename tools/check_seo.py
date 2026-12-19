@@ -55,7 +55,7 @@ GAMES = ["", "cocoboum/", "royaumedesmotscroises/", "mieuxchaquejour/", "tableau
          "courrierdescourants/", "manoirdesombres/", "atelieralchimiste/", "braceletdejade/",
          "origamidesmondes/", "minigrandprix/", "mangafoot/", "rouelibrebmx/",
          "tonycontrelesgraffeurs/", "rivermere/", "aeropistils/", "zeuslechat/", "grimoiredestroislunes/",
-         "billedevasion/", "colonnesdolympe/", "sousmarincorail/"]
+         "billedevasion/", "colonnesdolympe/", "sousmarincorail/", "ninoskate/", "dominoclubriviera/"]
 # Not on the stores yet: their pages and home cards show "coming soon" (button-soon), never a store link.
 UPCOMING = ("tailleurdenuages/",  # added 13/11/2026
             # added 11/12/2026, on Google Play only
@@ -79,7 +79,8 @@ RELEASED = {"sauvequifleche/": "6823751966", "royaumedesenigmes/": "6825285817",
             "manoirdesombres/": "6841108003", "minigrandprix/": "6843575784",
             "grimoiredestroislunes/": "6846617292",  # on the App Store 16/12/2026
             "braceletdejade/": "6846709478", "rivermere/": "6841109477",  # on the App Store 17/12/2026
-            "billedevasion/": "6846616484", "colonnesdolympe/": "6846420361", "sousmarincorail/": "6846617753"}
+            "billedevasion/": "6846616484", "colonnesdolympe/": "6846420361", "sousmarincorail/": "6846617753",
+            "ninoskate/": "6846617563", "dominoclubriviera/": "6846421029"}  # on the App Store 18/12/2026
 ON_GOOGLE_PLAY = {"royaumedesenigmes/", "caligulavsgladiators/", "sauvequifleche/", "gnomedescavernes/",
                   "royaumedesrunes/", "serpentdesrunes/", "chateaudeslumieres/", "petitdragon/", "bastionboule/",
                   "lejardindessaisons/", "acroball/", "legrandhotel/", "labyrinthedeminos/",
