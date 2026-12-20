@@ -35,7 +35,9 @@ GAMES = [
 # YouTube video id per game, given by the studio owner.
 VIDEO = {"s": "mhKhM_90sWo", "c": "4BHv3pqZB9U",
          # added 11/12/2026 (tools/video_page_jeu.py): Le Petit Dragon, Bastion Boule
-         "d": "KVaTQiFj4Ws", "b": "XWL_rx_rAks"}
+         "d": "KVaTQiFj4Ws", "b": "XWL_rx_rAks",
+         # added 20/12/2026: Royaume des Énigmes
+         "r": "H1_DK5cIZG0"}
 
 FRAME = ('<div class="parchment" aria-hidden="true"></div><div class="frame-art" aria-hidden="true">'
          '<span class="frame-top"></span><span class="frame-middle"></span><span class="frame-bottom"></span></div>')
