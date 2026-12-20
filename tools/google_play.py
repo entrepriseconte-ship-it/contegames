@@ -53,6 +53,10 @@ GAMES = [
     # added 16/12/2026, on both stores
     ("grimoiredestroislunes/", "id6846617292", "com.contegames.grimoiredestroislunes", "Le Grimoire des Trois Lunes"),
     ("rivermere/", "id6841109477", "com.contegames.rivermere", "Rivermere"),
+    # public on Google Play, checked 20/12/2026
+    ("aeropistils/", "id6846421193", "com.contegames.aeropistils", "AéroPistils : Brigade Nuages", "AéroPistils"),
+    ("colonnesdolympe/", "id6846420361", "com.contegames.colonnesdolympe", "Les Colonnes d'Olympe", "Les Colonnes d’Olympe"),
+    ("cirquedudernierfil/", "id6846617461", "com.contegames.cirquedudernierfil", "Le Cirque du Dernier Fil"),
 ]
 # Texts of a game out on Google Play but not yet on the App Store (French and English pages;
 # other languages keep their "coming soon to iPhone and Android" wording).

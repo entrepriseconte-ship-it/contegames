@@ -56,6 +56,11 @@ GAMES = [
     # added 18/12/2026 (App Store; Google Play not public yet; privacy pages on jeux.contegames.com)
     ("ninoskate", "ninoskate", "Nino Skate", "Nino Skate", "ninoskate-icone.jpg", "tableaux-panel", [], "Nino<br />Skate"),
     ("dominoclubriviera", "dominoclubriviera", "Domino Club – Riviera 1962", "Domino Club - Riviera 1962", "dominoclubriviera-icone.jpg", "lion-panel", [], "Domino Club<br />Riviera 1962"),
+    # added 20/12/2026: App Store (L'Effet Domino id6846707601, Les Jardins de Cristal id6847042045) and
+    # Le Cirque du Dernier Fil (App Store id6846617461 + Google Play), put back at Anthony's request
+    ("cirquedudernierfil", "cirquedudernierfil", "Le Cirque du Dernier Fil", "Le Cirque du Dernier Fil", "cirquedudernierfil-icone.jpg", "dragon-panel", [], "Le Cirque<br />du Dernier Fil"),
+    ("effetdomino", "effetdomino", "L’Effet Domino", "L'Effet Domino", "effetdomino-icone.jpg", "tableaux-panel", [], "L’Effet<br />Domino"),
+    ("jardinsdecristal", "jardinsdecristal", "Les Jardins de Cristal", "Les Jardins de Cristal", "jardinsdecristal-icone.jpg", "nature-panel", [], "Les Jardins<br />de Cristal"),
 ]
 FOLDERS = [g[1] for g in GAMES]
 KEYS = [g[0] for g in GAMES]
