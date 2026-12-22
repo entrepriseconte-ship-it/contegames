@@ -298,6 +298,9 @@ from guide_accueil_lot2 import T2  # noqa: E402  (batch 2, 06/12/2026)
 T.update(T2)
 from guide_accueil_lot3 import T3  # noqa: E402  (batch 3, 11/12/2026)
 T.update(T3)
+from guide_accueil_lot4 import T4, NAMES4  # noqa: E402  (batch 4, 22/12/2026)
+T.update(T4)
+NAMES.update(NAMES4)
 
 
 def esc(s: str) -> str:
@@ -323,8 +326,8 @@ def block(t: dict) -> str:
     parts += [f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in t["faq"]]
     parts.append(f"</section>{END}")
     html = "".join(parts)
-    if t is T["ar"] or t is T["he"]:  # Right-to-left: isolate Latin names so "!" and "." stay in place
-        latin = re.compile(r"[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ0-9 .@'!-]*[A-Za-zÀ-ÿ0-9!]")
+    if t is T["ar"] or t is T["he"] or t is T["fa"]:  # Right-to-left: isolate Latin names so "!" and "." stay in place
+        latin = re.compile(r"[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ0-9 .@'’–!-]*[A-Za-zÀ-ÿ0-9!]")
         html = "".join(part if part.startswith("<") else latin.sub(lambda m: f"<bdi>{m.group(0)}</bdi>", part)
                        for part in re.split(r"(<[^>]+>)", html))
     if t is T["fr"]:  # French typography: no line break before : ? !
