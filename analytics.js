@@ -54,3 +54,47 @@
   if (ios) document.documentElement.classList.add('os-ios');
   else if (/Android/.test(ua)) document.documentElement.classList.add('os-android');
 })();
+
+/* Pages de jeu sur téléphone : quand le bouton « Télécharger » du jeu n'est plus à l'écran, une copie de ce bouton
+   (celui de la boutique du téléphone, déjà traduit) reste en bas de l'écran. Rien n'est envoyé ni stocké. */
+(() => {
+  'use strict';
+  const ua = navigator.userAgent || '';
+  const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  const android = /Android/.test(ua);
+  if (!ios && !android) return;
+  const start = () => {
+    const sel = ios ? 'a.button-appstore[href*="apps.apple.com/app/id"]' : 'a.button-play[href*="play.google.com/store/apps/details"]';
+    const boutons = [...document.querySelectorAll(sel)].filter((a) => !a.closest('header, footer, nav'));
+    const appli = (a) => ios ? (a.href.match(/id\d+/) || [''])[0] : new URL(a.href).searchParams.get('id');
+    // Seulement sur une page d'un seul jeu (pas sur l'accueil qui en montre plusieurs).
+    if (!boutons.length || new Set(boutons.map(appli)).size !== 1) return;
+    const copie = boutons[0].cloneNode(true);
+    copie.removeAttribute('id');
+    const barre = document.createElement('div');
+    barre.id = 'cg-telecharger';
+    barre.appendChild(copie);
+    const css = document.createElement('style');
+    css.textContent = '#cg-telecharger{position:fixed;left:50%;z-index:9998;transform:translate(-50%,160%);transition:transform .35s ease;'
+      + 'filter:drop-shadow(0 0 14px rgba(170,90,255,.7)) drop-shadow(0 4px 10px rgba(0,0,0,.6));bottom:calc(12px + env(safe-area-inset-bottom))}'
+      + '#cg-telecharger.visible{transform:translate(-50%,0)}#cg-telecharger a{margin:0}';
+    document.head.appendChild(css);
+    document.body.appendChild(barre);
+    const visibles = new Set();
+    const placer = () => {
+      // Se place au-dessus de la suggestion de langue si elle est affichée.
+      const langue = document.querySelector('.cg-language-suggestion');
+      barre.style.bottom = langue ? `calc(${langue.offsetHeight + 24}px + env(safe-area-inset-bottom))` : '';
+      barre.classList.toggle('visible', visibles.size === 0);
+    };
+    const obs = new IntersectionObserver((entrees) => {
+      for (const e of entrees) e.isIntersecting ? visibles.add(e.target) : visibles.delete(e.target);
+      placer();
+    });
+    boutons.forEach((b) => obs.observe(b));
+    window.addEventListener('scroll', placer, {passive: true});
+    document.addEventListener('click', () => setTimeout(placer, 50), {passive: true});
+    setTimeout(placer, 1500);
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
