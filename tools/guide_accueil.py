@@ -301,6 +301,8 @@ T.update(T3)
 from guide_accueil_lot4 import T4, NAMES4  # noqa: E402  (batch 4, 22/12/2026)
 T.update(T4)
 NAMES.update(NAMES4)
+from guide_accueil_lot5 import T5  # noqa: E402  (batch 5, 23/12/2026)
+T.update(T5)
 
 
 def esc(s: str) -> str:
