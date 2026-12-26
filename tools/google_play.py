@@ -57,6 +57,13 @@ GAMES = [
     ("aeropistils/", "id6846421193", "com.contegames.aeropistils", "AéroPistils : Brigade Nuages", "AéroPistils"),
     ("colonnesdolympe/", "id6846420361", "com.contegames.colonnesdolympe", "Les Colonnes d'Olympe", "Les Colonnes d’Olympe"),
     ("cirquedudernierfil/", "id6846617461", "com.contegames.cirquedudernierfil", "Le Cirque du Dernier Fil"),
+    # public on Google Play, checked 26/12/2026 (store listings fetched one by one)
+    ("zeuslechat/", "id6846706510", "com.contegames.zeuslechat", "Zeus le Chat"),
+    ("chateauboum/", "id6841109182", "com.contegames.chateauboum", "Château Boum !"),
+    ("billedevasion/", "id6846616484", "com.contegames.billedevasion", "Bille d'Évasion", "Bille d’Évasion"),
+    ("sousmarincorail/", "id6846617753", "com.contegames.sousmarincorail", "Le Sous-Marin de Corail"),
+    ("dominoclubriviera/", "id6846421029", "com.contegames.dominoclubriviera", "Domino Club Riviera 1962", "Domino Club – Riviera 1962"),
+    ("jardinsdecristal/", "id6847042045", "com.contegames.lesjardinsdecristal", "Les Jardins de Cristal"),
 ]
 # Texts of a game out on Google Play but not yet on the App Store (French and English pages;
 # other languages keep their "coming soon to iPhone and Android" wording).
@@ -168,7 +175,8 @@ def process(path: Path, appstore_id: str, package: str, name: str, text_name: st
 
 
 def main() -> None:
-    codes = [""] + sorted(p.name for p in ROOT.iterdir() if p.is_dir() and (p / "cocoboum/index.html").exists())
+    codes = [""] + sorted(p.name for p in ROOT.iterdir() if p.is_dir() and p.name not in ("go", "jouer", "genres")
+                          and (p / "cocoboum/index.html").exists())
     changed = 0
     for folder, appstore_id, package, name, *text_name in GAMES:
         for code in codes:

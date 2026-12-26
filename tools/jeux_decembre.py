@@ -61,6 +61,19 @@ GAMES = [
     ("cirquedudernierfil", "cirquedudernierfil", "Le Cirque du Dernier Fil", "Le Cirque du Dernier Fil", "cirquedudernierfil-icone.jpg", "dragon-panel", [], "Le Cirque<br />du Dernier Fil"),
     ("effetdomino", "effetdomino", "L’Effet Domino", "L'Effet Domino", "effetdomino-icone.jpg", "tableaux-panel", [], "L’Effet<br />Domino"),
     ("jardinsdecristal", "jardinsdecristal", "Les Jardins de Cristal", "Les Jardins de Cristal", "jardinsdecristal-icone.jpg", "nature-panel", [], "Les Jardins<br />de Cristal"),
+    # added 26/12/2026 (store listings checked 26/12/2026): App Store
+    ("manoirdesobjetsperdus", "manoirdesobjetsperdus", "Le Manoir des Objets Perdus", "Le Manoir des Objets Perdus", "manoirdesobjetsperdus-icone.jpg", "dragon-panel", [], "Le Manoir<br />des Objets Perdus"),
+    ("corsairesarchipel", "corsairesarchipel", "Les Corsaires de l’Archipel", "Les Corsaires de l'Archipel", "corsairesarchipel-icone.jpg", "lion-panel", [], "Les Corsaires<br />de l’Archipel"),
+    ("horlogerdesetoiles", "horlogerdesetoiles", "L’Horloger des Étoiles", "L'Horloger des Étoiles", "horlogerdesetoiles-icone.jpg", "tableaux-panel", [], "L’Horloger<br />des Étoiles"),
+    # added 26/12/2026: Google Play only
+    ("aeronebula", "aeronebula", "AÉRO-NÉBULA", "AÉRO-NÉBULA", "aeronebula-icone.jpg", "dragon-panel", [], "AÉRO-NÉBULA"),
+    ("anouchkapoulevolante", "anouchkapoulevolante", "Anouchka, la Poule Volante", "Anouchka, la Poule Volante", "anouchkapoulevolante-icone.jpg", "nature-panel", [], "Anouchka,<br />la Poule Volante"),
+    ("archeologuedesbrumes", "archeologuedesbrumes", "L’Archéologue des Brumes", "L'Archéologue des Brumes", "archeologuedesbrumes-icone.jpg", "lion-panel", [], "L’Archéologue<br />des Brumes"),
+    ("marinaliseusecartes", "marinaliseusecartes", "Marina, Liseuse de Cartes", "Marina, Liseuse de Cartes", "marinaliseusecartes-icone.jpg", "tableaux-panel", [], "Marina,<br />Liseuse de Cartes"),
+    ("solitaireroyal", "solitaireroyal", "Solitaire Royal", "Solitaire Royal", "solitaireroyal-icone.jpg", "lion-panel", [], "Solitaire<br />Royal"),
+    ("ringlegends", "ringlegends", "Ring Legends : Boxe", "Ring Legends : Boxe", "ringlegends-icone.jpg", "dragon-panel", [], "Ring Legends<br />Boxe"),
+    ("strikeclub", "strikeclub", "Strike Club : Bowling 3D", "Strike Club : Bowling 3D", "strikeclub-icone.jpg", "nature-panel", [], "Strike Club<br />Bowling 3D"),
+    ("tetesenfolie", "tetesenfolie", "Têtes en Folie !", "Têtes en Folie !", "tetesenfolie-icone.jpg", "tableaux-panel", [], "Têtes<br />en Folie !"),
 ]
 FOLDERS = [g[1] for g in GAMES]
 KEYS = [g[0] for g in GAMES]
