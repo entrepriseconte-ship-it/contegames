@@ -98,3 +98,13 @@
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
+
+/* Musique continue : chaque page du site charge la musique (si la page ne l'a pas déjà),
+   pour qu'elle ne s'arrête plus quand on passe de l'accueil à la page d'un jeu. */
+(() => {
+  if (window.__conteMusique || document.querySelector('script[src*="music.js"]')) return;
+  const s = document.createElement('script');
+  s.src = '/music.js?v=4';
+  s.defer = true;
+  document.head.appendChild(s);
+})();
