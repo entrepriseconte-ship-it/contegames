@@ -31,7 +31,7 @@ Contact: contegamesstudio@gmail.com
 - [Acroball : Odyssée 3D](https://contegames.com/en/acroball/): Acroball: a 3D skill and speed odyssey in ancient Greece, with 200 courses in 5 worlds. Free Android / iPhone game.
 - [Le Grand Hôtel : Échecs](https://contegames.com/en/legrandhotel/): Le Grand Hôtel: 3D chess and 10×10 international draughts in an Art Deco palace, with 80 levels per mode and 12 opponents. Free Android / iPhone game.
 - [Le Labyrinthe de Minos](https://contegames.com/en/labyrinthedeminos/): Le Labyrinthe de Minos: escape the Minotaur in 60 rooms of a hand-painted Cretan palace. Hide, create diversions and find the exit. Free Android / iPhone game.
-- [Château Boum !](https://contegames.com/en/chateauboum/): Château Boum !: defend the kingdom with a slingshot in a 3D action strategy game, with 50 battles in 5 kingdoms and 5 giant bosses. Mobile game on iPhone.
+- [Château Boum !](https://contegames.com/en/chateauboum/): Château Boum !: defend the kingdom with a slingshot in a 3D action strategy game, with 50 battles in 5 kingdoms and 5 giant bosses. Free Android / iPhone game.
 - [Le Courrier des Courants](https://contegames.com/en/courrierdescourants/): Le Courrier des Courants: a sky puzzle game where your paper glider letter flies to the red mailbox, with 100 levels in 5 worlds. Available on Android, coming soon to iPhone.
 - [Manoir des Ombres](https://contegames.com/en/manoirdesombres/): Manoir des Ombres: a magical 3D puzzle game in a haunted house full of mischievous ghosts, with 100 levels in 5 wings. Free Android / iPhone game.
 - [L'Atelier de l'Alchimiste](https://contegames.com/en/atelieralchimiste/): L’Atelier de l’Alchimiste: a 3D magic potion sorting game, with 200 levels in 6 alchemy rooms. Free Android / iPhone game.
@@ -58,6 +58,10 @@ Contact: contegamesstudio@gmail.com
 - [Ring Legends : Boxe](https://contegames.com/en/ringlegends/): Ring Legends: Boxe: a hand-illustrated arcade boxing game, with 300 career levels in 10 arenas and more than 100 boxers. Coming soon to iPhone and Android.
 - [Strike Club : Bowling 3D](https://contegames.com/en/strikeclub/): Strike Club: Bowling 3D: a smooth, realistic 3D bowling game, with 10 outstanding alleys, 100 challenges and a Tournament mode. Coming soon to iPhone and Android.
 - [Têtes en Folie !](https://contegames.com/en/tetesenfolie/): Têtes en Folie !: a reflex arcade game in a crazy funfair, with 100 levels, bosses and 100 heads to collect. Coming soon to iPhone and Android.
+- [Ciels d'Acier](https://contegames.com/en/cielsdacier/): Ciels d’Acier: a colourful, bloodless aerial shooter, with 300 missions across 10 theatres of operations, 10 giant bosses and 5 planes to unlock. Coming soon to iPhone and Android.
+- [Mots Croisés du Grand Bleu](https://contegames.com/en/motscroisesgrandbleu/): Mots Croisés du Grand Bleu: a relaxing, hand-painted crossword game, with 600 levels across 6 seaside destinations, playable in 31 languages. Coming soon to iPhone and Android.
+- [Marina : Potions et Sortilèges](https://contegames.com/en/potionsetsortileges/): Marina : Potions et Sortilèges: a gentle, elegant match-3 game, with 300 levels through the parlours, greenhouses and libraries of an enchanted manor. Coming soon to iPhone and Android.
+- [L'Ombre du Butin](https://contegames.com/en/ombredubutin/): L’Ombre du Butin: a tactical stealth and strategy game set in Belle Époque Paris, with 100 missions in manors, museums and opera houses. Free Android / iPhone game.
 
 ## Studio
 

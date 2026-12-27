@@ -74,6 +74,13 @@ GAMES = [
     ("ringlegends/", None, "com.contegames.ringlegends", "Ring Legends : Boxe"),
     ("strikeclub/", None, "com.contegames.strikeclub", "Strike Club : Bowling 3D"),
     ("tetesenfolie/", None, "com.contegames.tetesenfolie", "Têtes en Folie !"),
+    # public on Google Play, checked 27/12/2026 (L'Effet Domino and Mots Croisés du Grand Bleu: package name differs from the folder)
+    ("ninoskate/", "id6846617563", "com.contegames.ninoskate", "Nino Skate"),
+    ("effetdomino/", "id6846707601", "com.contegames.leffetdomino", "L’Effet Domino", "L'Effet Domino"),
+    ("ombredubutin/", "id6846617188", "com.contegames.ombredubutin", "L’Ombre du Butin", "L'Ombre du Butin"),
+    ("cielsdacier/", None, "com.contegames.cielsdacier", "Ciels d’Acier", "Ciels d'Acier"),
+    ("motscroisesgrandbleu/", None, "com.contegames.grandbleu", "Mots Croisés du Grand Bleu"),
+    ("potionsetsortileges/", None, "com.contegames.potionsetsortileges", "Marina : Potions et Sortilèges"),
 ]
 # Texts of a game out on Google Play but not yet on the App Store (French and English pages;
 # other languages keep their "coming soon to iPhone and Android" wording).

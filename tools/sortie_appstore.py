@@ -77,7 +77,9 @@ RELEASED = [("sauvequifleche", "Sauve qui Flèche !", "6823751966"),
             # 26/12/2026
             ("manoirdesobjetsperdus", "Le Manoir des Objets Perdus", "6846708684"),
             ("corsairesarchipel", "Les Corsaires de l’Archipel", "6846421206"),
-            ("horlogerdesetoiles", "L’Horloger des Étoiles", "6846708740")]
+            ("horlogerdesetoiles", "L’Horloger des Étoiles", "6846708740"),
+            # 27/12/2026
+            ("ombredubutin", "L’Ombre du Butin", "6846617188")]
 
 # Languages whose description does not end with the page eyebrow:
 # (old last sentence, new last sentence). "{ey}" is the new eyebrow.
