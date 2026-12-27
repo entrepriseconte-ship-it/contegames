@@ -64,6 +64,16 @@ GAMES = [
     ("sousmarincorail/", "id6846617753", "com.contegames.sousmarincorail", "Le Sous-Marin de Corail"),
     ("dominoclubriviera/", "id6846421029", "com.contegames.dominoclubriviera", "Domino Club Riviera 1962", "Domino Club – Riviera 1962"),
     ("jardinsdecristal/", "id6847042045", "com.contegames.lesjardinsdecristal", "Les Jardins de Cristal"),
+    # new games added 26/12/2026
+    ("manoirdesobjetsperdus/", "id6846708684", "com.contegames.manoirdesobjetsperdus", "Le Manoir des Objets Perdus"),
+    ("aeronebula/", None, "com.contegames.aeronebula", "AÉRO-NÉBULA"),
+    ("anouchkapoulevolante/", None, "com.contegames.anouchkapoulevolante", "Anouchka, la Poule Volante"),
+    ("archeologuedesbrumes/", None, "com.contegames.archeologuedesbrumes", "L'Archéologue des Brumes", "L’Archéologue des Brumes"),
+    ("marinaliseusecartes/", None, "com.contegames.marinaliseusecartes", "Marina, Liseuse de Cartes"),
+    ("solitaireroyal/", None, "com.contegames.solitaireroyal", "Solitaire Royal"),
+    ("ringlegends/", None, "com.contegames.ringlegends", "Ring Legends : Boxe"),
+    ("strikeclub/", None, "com.contegames.strikeclub", "Strike Club : Bowling 3D"),
+    ("tetesenfolie/", None, "com.contegames.tetesenfolie", "Têtes en Folie !"),
 ]
 # Texts of a game out on Google Play but not yet on the App Store (French and English pages;
 # other languages keep their "coming soon to iPhone and Android" wording).

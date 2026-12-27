@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Tri des jeux par genre (demande d'Anthony, 26/12/2026).
 
-- Ajoute une rangée de boutons « genre » en haut de l'accueil (FR et EN),
+- Ajoute une rangée de boutons « genre » en haut de l'accueil (les 140 langues ;
+  textes des autres langues que FR/EN dans tools/genres_textes.txt),
   juste sous le jeu vedette, entre <!--genres--> et <!--/genres-->.
-- Crée une page par genre (/genres/<cle>/ et /en/genres/<cle>/) qui reprend
+- Crée une page par genre (/genres/<cle>/, /en/genres/<cle>/, /de/genres/<cle>/…) qui reprend
   les cadres dorés de l'accueil, seulement pour les jeux du genre.
   Un jeu peut être dans plusieurs genres ; tous les jeux restent sur l'accueil.
 - Ajoute les pages au sitemap.
@@ -77,7 +78,28 @@ UI = {
     "en": {"label": "Browse by genre", "all": "All games", "back": "← All games on the home page",
            "count": "{n} games in this genre", "count1": "1 game in this genre", "home": "Home", "genres": "Genres"},
 }
-LANG_DIR = {"fr": "", "en": "en/"}
+sys.path.insert(0, str(ROOT / "tools"))
+import langues  # noqa: E402
+
+LANG_DIR = {code: ("" if code == "fr" else f"{code}/") for code, _h, _n in langues.LANGS}
+HREFLANG = {code: h for code, h, _n in langues.LANGS}
+
+
+def load_texts():
+    """Autres langues : tools/genres_textes.txt, une ligne par langue :
+    code|label|all|back|count|count1|home|titre ({name})|description ({name}, {n})|7 noms de genre."""
+    for line in (ROOT / "tools/genres_textes.txt").read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        f = line.split("|")
+        code, label, all_, back, count, count1, home, title, desc = f[:9]
+        UI[code] = {"label": label, "all": all_, "back": back, "count": count, "count1": count1,
+                    "home": home, "genres": label}
+        for (key, emoji, texts, games), name in zip(GENRES, f[9:]):
+            texts[code] = (name, title.replace("{name}", name), desc.replace("{name}", name))
+
+
+load_texts()
 
 CARD_RE = re.compile(r'<article class="project-card[^"]*".*?</article>', re.S)
 
@@ -124,6 +146,7 @@ def add_to_home(lang):
 def build_page(lang, home, key, emoji, texts, games):
     name, title, desc = texts[lang]
     ui = UI[lang]
+    desc = desc.replace("{n}", str(len(games)))
     d = LANG_DIR[lang]
     url = f"https://contegames.com/{d}genres/{key}/"
     cards = {}
@@ -150,10 +173,9 @@ def build_page(lang, home, key, emoji, texts, games):
     head = re.sub(r'\s*<link rel="alternate" hreflang="[^"]*" href="[^"]*"\s*/?>', "", head)
     head = re.sub(r'\s*<script type="application/ld\+json">.*?</script>', "", head, flags=re.S)
     head = re.sub(r'\s*<link rel="preload" href="[^"]*studio-hero[^"]*"[^>]*>', "", head)
-    other = "en" if lang == "fr" else "fr"
-    alt = (f'\n    <link rel="alternate" hreflang="{lang}" href="{url}" />'
-           f'\n    <link rel="alternate" hreflang="{other}" href="https://contegames.com/{LANG_DIR[other]}genres/{key}/" />'
-           f'\n    <link rel="alternate" hreflang="x-default" href="https://contegames.com/genres/{key}/" />')
+    alt = "".join(f'\n    <link rel="alternate" hreflang="{HREFLANG[c]}" href="https://contegames.com/{LANG_DIR[c]}genres/{key}/" />'
+                  for c in LANG_DIR)
+    alt += f'\n    <link rel="alternate" hreflang="x-default" href="https://contegames.com/genres/{key}/" />'
     base = f'\n    <base href="/{d}" />'
     head = head.replace('<meta charset="utf-8" />', '<meta charset="utf-8" />' + base, 1)
     head = head.replace(f'<link rel="canonical" href="{url}" />', f'<link rel="canonical" href="{url}" />' + alt, 1)
@@ -208,7 +230,7 @@ def update_sitemap(urls):
 
 def main():
     urls = []
-    for lang in ("fr", "en"):
+    for lang in LANG_DIR:
         home = add_to_home(lang)
         for key, emoji, texts, games in GENRES:
             urls.append(build_page(lang, home, key, emoji, texts, games))
