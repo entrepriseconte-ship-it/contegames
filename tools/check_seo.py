@@ -60,14 +60,18 @@ GAMES = ["", "cocoboum/", "royaumedesmotscroises/", "mieuxchaquejour/", "tableau
          # added 26/12/2026
          "manoirdesobjetsperdus/", "corsairesarchipel/", "horlogerdesetoiles/", "aeronebula/",
          "anouchkapoulevolante/", "archeologuedesbrumes/", "marinaliseusecartes/", "solitaireroyal/",
-         "ringlegends/", "strikeclub/", "tetesenfolie/"]
+         "ringlegends/", "strikeclub/", "tetesenfolie/",
+         # added 27/12/2026
+         "cielsdacier/", "motscroisesgrandbleu/", "potionsetsortileges/", "ombredubutin/"]
 # Not on the stores yet: their pages and home cards show "coming soon" (button-soon), never a store link.
 UPCOMING = ("tailleurdenuages/",  # added 13/11/2026
             # added 11/12/2026, on Google Play only
             "courrierdescourants/", "origamidesmondes/",
             # added 26/12/2026, on Google Play only
             "aeronebula/", "anouchkapoulevolante/", "archeologuedesbrumes/", "marinaliseusecartes/",
-            "solitaireroyal/", "ringlegends/", "strikeclub/", "tetesenfolie/")
+            "solitaireroyal/", "ringlegends/", "strikeclub/", "tetesenfolie/",
+            # added 27/12/2026, on Google Play only
+            "cielsdacier/", "motscroisesgrandbleu/", "potionsetsortileges/")
 # Out on the App Store (tools/sortie_appstore.py): page -> App Store id.
 # Those still coming to Android must keep the Android coming-soon badge.
 RELEASED = {"sauvequifleche/": "6823751966", "royaumedesenigmes/": "6825285817",
@@ -92,7 +96,8 @@ RELEASED = {"sauvequifleche/": "6823751966", "royaumedesenigmes/": "6825285817",
             "cirquedudernierfil/": "6846617461", "effetdomino/": "6846707601",
             "jardinsdecristal/": "6847042045",  # on the App Store 20/12/2026
             "manoirdesobjetsperdus/": "6846708684", "corsairesarchipel/": "6846421206",
-            "horlogerdesetoiles/": "6846708740"}  # added 26/12/2026
+            "horlogerdesetoiles/": "6846708740",  # added 26/12/2026
+            "ombredubutin/": "6846617188"}  # added 27/12/2026
 ON_GOOGLE_PLAY = {"royaumedesenigmes/", "caligulavsgladiators/", "sauvequifleche/", "gnomedescavernes/",
                   "royaumedesrunes/", "serpentdesrunes/", "chateaudeslumieres/", "petitdragon/", "bastionboule/",
                   "lejardindessaisons/", "acroball/", "legrandhotel/", "labyrinthedeminos/",
@@ -102,7 +107,9 @@ ON_GOOGLE_PLAY = {"royaumedesenigmes/", "caligulavsgladiators/", "sauvequifleche
                   "aeropistils/", "colonnesdolympe/", "cirquedudernierfil/",
                   # public on Google Play, checked 26/12/2026
                   "zeuslechat/", "chateauboum/", "billedevasion/", "sousmarincorail/", "dominoclubriviera/",
-                  "jardinsdecristal/", "manoirdesobjetsperdus/"}  # Google Play button instead of the badge (tools/google_play.py)
+                  "jardinsdecristal/", "manoirdesobjetsperdus/",
+                  # public on Google Play, checked 27/12/2026
+                  "ninoskate/", "effetdomino/", "ombredubutin/"}  # Google Play button instead of the badge (tools/google_play.py)
 # Price not yet confirmed by the studio owner: no free offer is claimed for it.
 PRICE_UNCONFIRMED = ()  # every studio app is free (confirmed by Anthony on 23/10)
 ERRORS = []

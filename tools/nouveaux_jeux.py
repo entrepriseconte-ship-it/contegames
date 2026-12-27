@@ -137,8 +137,10 @@ def build_page(code: str, game: tuple) -> None:
                         for href, label in fr_links)
         html = sub1(r'<ul class="legal-list">.*?</ul>', f'<ul class="legal-list">{links}</ul>', html, where)
 
+    # a game whose own name contains "Mots Croisés" (Mots Croisés du Grand Bleu) is not a leftover
+    rest = html.replace("<br />", " ").replace(esc(name), "").replace(name, "")
     for left in ("Mots Croisés", "6817612983", "JVnfulHUOPo", "apps.apple.com", "button-appstore"):
-        if left in html:
+        if left in rest:
             raise SystemExit(f"{where}: leftover {left!r}")
     out = page_path(code, folder)
     out.parent.mkdir(parents=True, exist_ok=True)

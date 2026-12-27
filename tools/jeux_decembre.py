@@ -74,6 +74,11 @@ GAMES = [
     ("ringlegends", "ringlegends", "Ring Legends : Boxe", "Ring Legends : Boxe", "ringlegends-icone.jpg", "dragon-panel", [], "Ring Legends<br />Boxe"),
     ("strikeclub", "strikeclub", "Strike Club : Bowling 3D", "Strike Club : Bowling 3D", "strikeclub-icone.jpg", "nature-panel", [], "Strike Club<br />Bowling 3D"),
     ("tetesenfolie", "tetesenfolie", "Têtes en Folie !", "Têtes en Folie !", "tetesenfolie-icone.jpg", "tableaux-panel", [], "Têtes<br />en Folie !"),
+    # added 27/12/2026 (store listings checked 27/12/2026): Google Play (L'Ombre du Butin also App Store id6846617188)
+    ("cielsdacier", "cielsdacier", "Ciels d’Acier", "Ciels d'Acier", "cielsdacier-icone.jpg", "dragon-panel", [], "Ciels<br />d’Acier"),
+    ("motscroisesgrandbleu", "motscroisesgrandbleu", "Mots Croisés du Grand Bleu", "Mots Croisés du Grand Bleu", "motscroisesgrandbleu-icone.jpg", "nature-panel", [], "Mots Croisés<br />du Grand Bleu"),
+    ("potionsetsortileges", "potionsetsortileges", "Marina : Potions et Sortilèges", "Marina : Potions et Sortilèges", "potionsetsortileges-icone.jpg", "tableaux-panel", [], "Marina : Potions<br />et Sortilèges"),
+    ("ombredubutin", "ombredubutin", "L’Ombre du Butin", "L'Ombre du Butin", "ombredubutin-icone.jpg", "lion-panel", [], "L’Ombre<br />du Butin"),
 ]
 FOLDERS = [g[1] for g in GAMES]
 KEYS = [g[0] for g in GAMES]
@@ -176,7 +181,7 @@ def main() -> None:
         if f + "/" not in langues.GROUPS:
             langues.GROUPS.append(f + "/")
     jn.FOLDERS[:] = FOLDERS
-    jn.LASTMOD = "2026-12-26"
+    jn.LASTMOD = "2026-12-27"
     jn.sitemap()
     add_llms()
     print(f"{done} languages, relinked {langues.link_all()} pages")

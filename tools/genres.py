@@ -30,7 +30,8 @@ GENRES = [
         "chateaudeslumieres", "tailleurdenuages", "rouagesenchantes", "royaumedesrunes",
         "lejardindessaisons", "labyrinthedeminos", "courrierdescourants", "manoirdesombres",
         "atelieralchimiste", "braceletdejade", "origamidesmondes", "billedevasion",
-        "effetdomino", "jardinsdecristal", "cocoboum", "manoirdesobjetsperdus", "horlogerdesetoiles", "archeologuedesbrumes"]),
+        "effetdomino", "jardinsdecristal", "cocoboum", "manoirdesobjetsperdus", "horlogerdesetoiles", "archeologuedesbrumes",
+        "potionsetsortileges", "ombredubutin"]),
     ("plateforme", "🐉", {
         "fr": ("Plateforme & aventure", "Jeux de plateforme et d'aventure gratuits",
                "Cours, saute, vole et explore : nos jeux de plateforme et d'aventure gratuits pour iPhone et Android."),
@@ -45,7 +46,7 @@ GENRES = [
                "Arenas, cannons, planes, duels and quick reflexes: our free action and arcade games for iPhone and Android."),
     }, ["caligulavsgladiators", "bastionboule", "chateauboum", "aeropistils", "rivermere",
         "voiedestroisgestes", "serpentdesrunes", "tonycontrelesgraffeurs", "cocoboum",
-        "cirquedudernierfil", "corsairesarchipel", "aeronebula", "anouchkapoulevolante", "tetesenfolie", "ringlegends"]),
+        "cirquedudernierfil", "corsairesarchipel", "aeronebula", "anouchkapoulevolante", "tetesenfolie", "ringlegends", "cielsdacier"]),
     ("sport", "🏁", {
         "fr": ("Sport & course", "Jeux de sport et de course gratuits",
                "Petites voitures, football, BMX, skate, boxe et bowling : nos jeux de sport et de course gratuits pour iPhone et Android."),
@@ -63,7 +64,8 @@ GENRES = [
                "Mots croisés, énigmes et jeux de mémoire : nos jeux gratuits pour faire travailler l'esprit, sur iPhone et Android."),
         "en": ("Words & memory", "Free word and memory games",
                "Crosswords, riddles and memory games: free games to train your mind on iPhone and Android."),
-    }, ["royaumedesmotscroises", "grimoiredestroislunes", "colonnesdolympe", "royaumedesenigmes", "archeologuedesbrumes", "manoirdesobjetsperdus"]),
+    }, ["royaumedesmotscroises", "grimoiredestroislunes", "colonnesdolympe", "royaumedesenigmes", "archeologuedesbrumes", "manoirdesobjetsperdus",
+      "motscroisesgrandbleu"]),
     ("applis", "✨", {
         "fr": ("Bien-être & applis", "Applis gratuites : bien-être, voyage et gestion",
                "Nos applis utiles : bien-être au quotidien, guide de voyage en France et logiciel de devis et factures."),
