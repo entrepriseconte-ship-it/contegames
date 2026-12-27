@@ -60,11 +60,12 @@ img { display: block; max-width: 100%; height: auto; }
 .royal-panel .frame-top { top: 0; height: 16cqw; background-size: 100% auto; background-position: center top; }
 .royal-panel .frame-middle { top: 16cqw; bottom: 12cqw; }
 .royal-panel .frame-bottom { bottom: 0; height: 12cqw; background-size: 100% auto; background-position: center bottom; }
-.royal-panel .frame-art .frame-middle {
-  background: none;
-  border: 0 solid transparent;
-  border-image: url("assets/top-royal-frame.webp") 289 240 217 240 / 0 13.2964cqw / 0 stretch;
-}
+/* Side rails are never stretched: the carved corner tails stay natural and a gem section of the rail repeats as the panel grows. */
+.royal-panel { --royal-src: url("assets/top-royal-frame.webp"); --royal-tile: url("assets/royal-rail-tile.webp"); --royal-mid: 16.0111cqw; --royal-a: 2.8255cqw; --royal-b: 6.3158cqw; --royal-step: 11.0803cqw; --royal-after: 29.9169cqw; }
+.royal-panel .frame-art .frame-middle { box-sizing: border-box; padding-block: var(--royal-a) var(--royal-b); background: var(--royal-tile) center top / 100% var(--royal-step) no-repeat round content-box; }
+.royal-panel .frame-middle::before, .royal-panel .frame-middle::after { content: ""; position: absolute; left: 0; width: 100%; background: var(--royal-src) no-repeat; background-size: 100% auto; }
+.royal-panel .frame-middle::before { top: 0; height: var(--royal-a); background-position: center calc(0px - var(--royal-mid)); }
+.royal-panel .frame-middle::after { bottom: 0; height: var(--royal-b); background-position: center calc(0px - var(--royal-after)); }
 .royal-content { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.35fr); align-items: center; gap: 44px; padding: 17.5cqw 13cqw 12cqw; }
 .official-logo { width: 100%; max-width: 270px; justify-self: center; border-radius: 4px; box-shadow: 0 8px 22px rgb(53 27 7 / 30%); }
 .royal-copy { text-align: center; }
@@ -199,7 +200,8 @@ h1 span { display: block; font-size: 3.8rem; }
     .royal-panel .frame-art span { background-image: url("assets/top-royal-frame-portrait.webp"); }
   .royal-panel .frame-top { height: 29cqw; }
   .royal-panel .frame-bottom { height: 23cqw; }
-  .royal-panel .frame-art .frame-middle { top: 29cqw; bottom: 23cqw; background: none; border-image: url("assets/top-royal-frame-portrait.webp") 297 180 236 180 / 0 17.578125cqw / 0 stretch; }
+  .royal-panel { --royal-src: url("assets/top-royal-frame-portrait.webp"); --royal-tile: url("assets/royal-rail-tile-portrait.webp"); --royal-mid: 29.0039cqw; --royal-a: 35.4492cqw; --royal-b: 29.1016cqw; --royal-step: 33.3984cqw; --royal-after: 97.8516cqw; }
+  .royal-panel .frame-art .frame-middle { top: 29cqw; bottom: 23cqw; }
   .royal-panel .parchment { inset: 22cqw 7cqw 15cqw; }
   .royal-content { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 32cqw 18cqw 26cqw; }
   .official-logo { width: 184px; }
