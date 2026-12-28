@@ -85,6 +85,7 @@ GAMES = [
     # 28/12/2026 : en ligne sur Google Play ; App Store en examen (id 6852695417, à ajouter après l'accord d'Apple).
     # Pas encore de page dans toutes les langues : page=False enlève « Voir la page du jeu ».
     dict(slug="ithaca-bricks", name="Les Briques d’Ithaque", name_en="Ithaca Bricks", icon="ithacabricks-icone.jpg", play="com.contegames.ithacabricks",
+         itch="ithaca-bricks", itch_web=True,
          page=False,
          fr="Casse les briques et ramène Ulysse chez lui : 600 niveaux, 600 décors, 20 gardiens géants.",
          en="Break the bricks and sail Odysseus home: 600 levels, 600 backdrops, 20 giant guardians."),
