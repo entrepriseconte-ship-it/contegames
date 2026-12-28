@@ -82,6 +82,12 @@ GAMES = [
          itch="le-tailleur-de-nuages", jouer=True,
          fr="Découpe, tourne et assemble les nuages pour ouvrir un chemin.",
          en="Cut, rotate and place the clouds to open a path."),
+    # 28/12/2026 : en ligne sur Google Play ; App Store en examen (id 6852695417, à ajouter après l'accord d'Apple).
+    # Pas encore de page dans toutes les langues : page=False enlève « Voir la page du jeu ».
+    dict(slug="ithaca-bricks", name="Les Briques d’Ithaque", name_en="Ithaca Bricks", icon="ithacabricks-icone.jpg", play="com.contegames.ithacabricks",
+         page=False,
+         fr="Casse les briques et ramène Ulysse chez lui : 600 niveaux, 600 décors, 20 gardiens géants.",
+         en="Break the bricks and sail Odysseus home: 600 levels, 600 backdrops, 20 giant guardians."),
 ]
 
 APPLE_SVG = ('<svg class="ico" viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8'
@@ -164,7 +170,7 @@ def page(g):
     if g.get("jouer"):
         buttons.append(f'<a class="btn alt b-web" href="/jouer/{slug}/"><span><small data-t="pc">Sur ordinateur, sans rien installer</small><b data-t="play_web">Jouer dans le navigateur</b></span></a>')
     if g.get("itch"):
-        buttons.append(f'<a class="btn alt b-itch" href="https://anthonycontegames.itch.io/{g["itch"]}" rel="noopener"><span><small data-t="itch_s">Android (APK) et ordinateur</small>itch.io</span></a>')
+        buttons.append(f'<a class="btn alt b-itch" href="https://anthonycontegames.itch.io/{g["itch"]}" rel="noopener"><span><small data-t="itch_s">{"Sur ordinateur, dans le navigateur" if g.get("itch_web") else "Android (APK) et ordinateur"}</small>itch.io</span></a>')
 
     hints = []
     if not g.get("ios"):
@@ -176,20 +182,23 @@ def page(g):
     texts = {
         "fr": {"tag": g["fr"], "free": free, "dl_ios": "Télécharger dans", "dl_play": "Disponible sur",
                "pc": "Sur ordinateur, sans rien installer", "play_web": "Jouer dans le navigateur",
-               "itch_s": "Android (APK) et ordinateur", "qr1": "Sur ordinateur ?",
+               "itch_s": "Sur ordinateur, dans le navigateur" if g.get("itch_web") else "Android (APK) et ordinateur", "qr1": "Sur ordinateur ?",
                "qr2": "Scanne ce code avec ton téléphone : il ouvre directement le bon magasin.",
                "site": "Voir la page du jeu", "studio": "Tous nos jeux",
                "no_ios": "Bientôt sur l’App Store. En attendant, voici où y jouer :",
                "no_play": "Bientôt sur Google Play. En attendant, voici où y jouer :"},
         "en": {"tag": g["en"], "free": "Free", "dl_ios": "Download on the", "dl_play": "Get it on",
                "pc": "On a computer, nothing to install", "play_web": "Play in your browser",
-               "itch_s": "Android (APK) and computer", "qr1": "On a computer?",
+               "itch_s": "On a computer, in your browser" if g.get("itch_web") else "Android (APK) and computer", "qr1": "On a computer?",
                "qr2": "Scan this code with your phone: it opens the right store directly.",
                "site": "See the game page", "studio": "All our games",
                "no_ios": "Coming soon to the App Store. Meanwhile, here is where to play:",
                "no_play": "Coming soon to Google Play. Meanwhile, here is where to play:"},
     }
 
+    if g.get("name_en"):
+        texts["fr"]["name"], texts["en"]["name"] = g["name"], g["name_en"]
+    site_link = "" if g.get("page") is False else f'<a href="/{slug}/" data-t="site">Voir la page du jeu</a> · '
     title = f"{g['name']} | Conte Games Studio"
     desc = g["fr"]
     return f"""<!doctype html>
@@ -232,7 +241,7 @@ def page(g):
 <body>
 <main class="card">
 <img class="icon" src="/assets/{g['icon']}" alt="{e(g['name'])}" width="112" height="112">
-<h1>{e(g['name'])}</h1>
+<h1{' data-t="name"' if g.get("name_en") else ''}>{e(g['name'])}</h1>
 <p class="tag" data-t="tag">{e(g['fr'])}</p>
 <span class="free" data-t="free">{free}</span>
 {''.join(hints)}
@@ -240,7 +249,7 @@ def page(g):
 {chr(10).join(buttons)}
 </div>
 <div class="qr">{qr_svg(short)}<div><b data-t="qr1">Sur ordinateur ?</b><br><span data-t="qr2">Scanne ce code avec ton téléphone : il ouvre directement le bon magasin.</span></div></div>
-<p class="foot"><a href="/{slug}/" data-t="site">Voir la page du jeu</a> · <a href="/" data-t="studio">Tous nos jeux</a> · Conte Games Studio</p>
+<p class="foot">{site_link}<a href="/" data-t="studio">Tous nos jeux</a> · Conte Games Studio</p>
 </main>
 <script>
 (function(){{
