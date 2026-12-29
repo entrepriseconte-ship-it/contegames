@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Titles and descriptions written from the words people type in Google (29/12/2026).
 
+Pages: Le Tailleur de Nuages in 7 languages, COCOBOUM! in Korean.
+
 Search Console (01/12 -> 29/12/2026): the pages of Le Tailleur de Nuages are
 shown for "cloud game" in several languages (« bulud oyunu » 85 times,
 « бұлт ойын » 34, « bulut oʻyini » 31, « बादल वाला गेम » 12, « ហ្គេមពពក » 12,
@@ -44,6 +46,11 @@ PAGES = {
     ("pt-br", "tailleurdenuages/"): (
         f"Jogo das nuvens: grátis, jogue no navegador | {N}",
         f"Jogo das nuvens {N}: jogue grátis no navegador ou baixe no Android. 240 quebra-cabeças em 12 regiões do céu: corte, gire e encaixe as nuvens."),
+    # 29/12/2026: COCOBOUM! in Korean (38 impressions in Korea, position 6.8, no click):
+    # "버블팡" is the usual Korean name of bubble-pop games.
+    ("ko", "cocoboum/"): (
+        "무료 버블팡 게임 · 친구와 대결 | COCOBOUM!",
+        "COCOBOUM!은 무료 버블팡 게임입니다. Android와 iPhone에서 버블을 터뜨리고 스테이지를 깨며 다른 플레이어와 대결하고 세계 순위에 도전하세요."),
 }
 
 

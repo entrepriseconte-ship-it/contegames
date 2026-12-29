@@ -133,8 +133,8 @@ ES_BASE = dict(
 T["es"] = ES_BASE
 T["es-mx"] = dict(
     ES_BASE,
-    title="Conte Games Studio | Juegos gratis para celular, iPhone y Android: rompecabezas y crucigramas",
-    desc="Juegos gratis para celular, iPhone y Android: rompecabezas, crucigramas, acertijos, juegos arcade y una app de bienestar, creados por un estudio independiente francés con estilo pintado a mano.",
+    title="Conte Games Studio | Juegos gratis online y para celular: acertijos, rompecabezas, crucigramas",
+    desc="Juegos gratis online, sin descargar: juega acertijos y rompecabezas en el navegador, o descárgalos en tu celular iPhone o Android. Crucigramas, arcade y más, de un estudio independiente francés.",
     h2="Juegos gratis para celular: iPhone y Android",
     intro="Conte Games Studio es un estudio de videojuegos independiente de Saint-Chamond, Francia. Crea juegos gratis para celular con mundos pintados a mano, llenos de dragones, castillos y magia: rompecabezas, juegos de palabras, acertijos, juegos arcade y una app de bienestar. Cada juego tiene su página con un video y sus enlaces de descarga.",
     play=('Juega en el navegador', 'Seis juegos se pueden jugar gratis directamente en el navegador, en la computadora o en el celular, sin instalar nada: [serpentdesrunes], [tailleurdenuages], [royaumedesrunes], [gnomedescavernes], [chateaudeslumieres] y [rouagesenchantes]. [jouer]', 'Jugar ahora en el navegador'),
@@ -273,8 +273,8 @@ T["ko"] = dict(
 )
 
 T["ar"] = dict(
-    title="Conte Games Studio | ألعاب مجانية للآيفون والأندرويد: ألغاز، بازل، كلمات متقاطعة",
-    desc="ألعاب جوال مجانية للآيفون والأندرويد: ألعاب ألغاز وذكاء، بازل، كلمات متقاطعة، أحاجي، ألعاب أركيد وتطبيق للصحة، من استوديو فرنسي مستقل بأسلوب مرسوم يدويًا.",
+    title="Conte Games Studio | ألعاب مجانية أونلاين وللجوال: ألغاز، بازل، كلمات متقاطعة",
+    desc="ألعاب مجانية أونلاين بدون تحميل: العب الألغاز والبازل في المتصفح، أو حمّلها على الآيفون والأندرويد. كلمات متقاطعة وألعاب أركيد وأكثر، من استوديو فرنسي مستقل بأسلوب مرسوم يدويًا.",
     h2="ألعاب مجانية للآيفون والأندرويد",
     intro="Conte Games Studio استوديو ألعاب مستقل في مدينة سان شامون بفرنسا. يصنع ألعاب جوال مجانية بعوالم مرسومة يدويًا مليئة بالتنانين والقلاع والسحر: ألعاب ذكاء، بازل، ألعاب كلمات، أحاجي، ألعاب أركيد وتطبيق للصحة. لكل لعبة صفحتها الخاصة مع فيديو وروابط التحميل.",
     cats=[
