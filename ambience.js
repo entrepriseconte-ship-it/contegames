@@ -31,11 +31,15 @@
   }
 
   let dragon;
-  // Register each pose at the shoulder so the body remains steady during a beat: anchor, then shift and tilt.
-  const anchors = [[306, 350], [309, 350], [309, 348], [294, 254], [320, 268], [327, 313]];
-  const offsets = [null, null, null, [-23, 18, 16 * Math.PI / 180], null, null];
-  // One wingbeat, starting and ending on the gliding pose.
-  const beat = [2, 1, 0, 1, 2, 4, 3, 4];
+  let header = 0;
+  // Wingbeat frames, in-betweened offline from the painted poses and registered at the shoulder.
+  // Frames 0 to 12 raise the wings from the glide to the top; 13 to 18 lower them below the glide.
+  const cell = [429, 372];
+  const origin = [259.2, 275.2];
+  const resolution = .8;
+  const columns = 5;
+  const raise = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
+  const lower = [0, 13, 14, 15, 16, 17, 18];
   const flapTime = 1.8;
   const flaps = 2;
   // Farthest first: the small dragon flies low near the mountains, slower and veiled by the haze.
@@ -45,71 +49,62 @@
     { offset: .25, period: 34, size: .27, y: .215, phase: 0, direction: 1, haze: 0 },
   ];
 
-  // Poses are cross-faded on a scratch canvas: additive blending of premultiplied pixels keeps the body opaque.
+  // The far dragon is tinted on a scratch canvas so the haze only covers its own pixels.
   const blend = document.createElement('canvas');
   const blendCtx = blend.getContext('2d');
 
-  function drawPose(target, pose, scale, alpha) {
-    const col = pose % 3;
-    const row = Math.floor(pose / 3);
-    const anchor = anchors[pose];
-    const offset = offsets[pose];
-    target.save();
-    if (offset) {
-      target.translate(offset[0] * scale, offset[1] * scale);
-      target.rotate(offset[2]);
-    }
+  function drawFrame(target, frame, scale, alpha) {
+    const k = scale / resolution;
     target.globalAlpha = alpha;
-    target.drawImage(dragon, col * 512, row * 512, 512, 512,
-      -anchor[0] * scale, -anchor[1] * scale, 512 * scale, 512 * scale);
-    target.restore();
+    target.drawImage(dragon, (frame % columns) * cell[0], Math.floor(frame / columns) * cell[1], cell[0], cell[1],
+      -origin[0] * k, -origin[1] * k, cell[0] * k, cell[1] * k);
   }
 
-  // Wing position along the beat, from 0 to beat.length: eased so the wings linger at the top and bottom.
-  function wingPosition(cycle) {
-    if (cycle >= flapTime * flaps) return 0;
-    const flap = (cycle / flapTime) % 1;
-    const eased = flap + Math.sin(flap * Math.PI * 4) / (Math.PI * 8);
-    return eased * beat.length;
+  // Wing height from -1 (lowest) to 1 (highest), 0 being the glide. A sine keeps the speed continuous,
+  // and the first and last half-beats grow and fade so the wings ease in and out of the glide.
+  function wingHeight(cycle) {
+    const total = flapTime * flaps;
+    if (cycle >= total) return 0;
+    const ramp = Math.min(cycle, total - cycle) / (flapTime / 2);
+    const envelope = ramp >= 1 ? 1 : ramp * ramp * (3 - 2 * ramp);
+    return Math.sin(cycle / flapTime * Math.PI * 2) * envelope;
   }
 
-  function drawWings(position, scale, density, haze) {
-    const index = Math.floor(position) % beat.length;
-    // A short, eased fade between two poses: each pose stays crisp most of the time.
-    const fade = Math.min(Math.max((position - Math.floor(position) - .25) / .5, 0), 1);
-    const mix = fade * fade * (3 - 2 * fade);
-    const from = beat[index];
-    const to = beat[(index + 1) % beat.length];
-    const single = mix < .01 || mix > .99 || from === to;
-    if (single && !haze) { drawPose(ctx, mix > .99 ? to : from, scale, 1); return; }
-    const box = Math.ceil(1400 * scale * density);
-    if (blend.width < box) blend.width = blend.height = box;
+  function drawWings(target, height, scale) {
+    const chain = height >= 0 ? raise : lower;
+    const position = Math.abs(height) * (chain.length - 1);
+    const index = Math.min(Math.floor(position), chain.length - 2);
+    const mix = position - index;
+    // Neighbouring frames differ by only a few pixels, so a plain cross-fade between them leaves no ghost.
+    drawFrame(target, chain[index], scale, 1);
+    if (mix > .01) drawFrame(target, chain[index + 1], scale, mix);
+    target.globalAlpha = 1;
+  }
+
+  function drawHazy(height, scale, density, haze) {
+    const k = scale / resolution * density;
+    const w = Math.ceil(cell[0] * k) + 2;
+    const h = Math.ceil(cell[1] * k) + 2;
+    if (blend.width < w) blend.width = w;
+    if (blend.height < h) blend.height = h;
     blendCtx.setTransform(1, 0, 0, 1, 0, 0);
     blendCtx.globalCompositeOperation = 'source-over';
-    blendCtx.clearRect(0, 0, box, box);
-    blendCtx.setTransform(density, 0, 0, density, box / 2, box / 2);
-    blendCtx.globalCompositeOperation = 'lighter';
-    if (single) drawPose(blendCtx, mix > .99 ? to : from, scale, 1);
-    else {
-      drawPose(blendCtx, from, scale, 1 - mix);
-      drawPose(blendCtx, to, scale, mix);
-    }
-    if (haze) {
-      // Distant air: tint the dragon towards the pale blue of the far mountains.
-      blendCtx.setTransform(1, 0, 0, 1, 0, 0);
-      blendCtx.globalCompositeOperation = 'source-atop';
-      blendCtx.globalAlpha = haze;
-      blendCtx.fillStyle = '#a9bcd6';
-      blendCtx.fillRect(0, 0, box, box);
-    }
-    ctx.globalAlpha = 1;
-    ctx.drawImage(blend, 0, 0, box, box, -box / 2 / density, -box / 2 / density, box / density, box / density);
+    blendCtx.clearRect(0, 0, blend.width, blend.height);
+    blendCtx.setTransform(density, 0, 0, density, origin[0] * k + 1, origin[1] * k + 1);
+    drawWings(blendCtx, height, scale);
+    // Distant air: tint the dragon towards the pale blue of the far mountains.
+    blendCtx.setTransform(1, 0, 0, 1, 0, 0);
+    blendCtx.globalCompositeOperation = 'source-atop';
+    blendCtx.globalAlpha = haze;
+    blendCtx.fillStyle = '#a9bcd6';
+    blendCtx.fillRect(0, 0, w, h);
+    blendCtx.globalAlpha = 1;
+    ctx.drawImage(blend, 0, 0, w, h, -(origin[0] * k + 1) / density, -(origin[1] * k + 1) / density, w / density, h / density);
   }
 
   function drawDragons(time) {
-    if (!ctx || !dragon) return;
+    if (!ctx || !dragon || !width) return;
     ctx.clearRect(0, 0, width, height);
-    const header = document.querySelector('.site-header').offsetHeight;
     const density = Math.min(devicePixelRatio || 1, 2);
     for (const flight of flights) {
       const size = Math.max(flight.size * width, flight.size * 760);
@@ -117,14 +112,15 @@
       const x = flight.direction === 1
         ? -size + progress * (width + size * 2)
         : width + size - progress * (width + size * 2);
-      const y = header + (flight.y - .08) * 650 + Math.sin(time * .19 + flight.phase) * 17;
-      const cycle = (time + flight.phase) % 9;
-      // Broad, slow wingbeats alternate with long quiet glides.
+      // Broad, slow wingbeats alternate with long quiet glides; each downstroke lifts the body a little.
+      const wings = wingHeight((time + flight.phase) % 9);
+      const y = header + (flight.y - .08) * 650 + Math.sin(time * .19 + flight.phase) * 17 + wings * size * .025;
       ctx.save();
       ctx.translate(x, y);
       ctx.scale(flight.direction, 1);
       ctx.rotate(Math.sin(time * .2 + flight.phase) * .025 - .055);
-      drawWings(wingPosition(cycle), size / 512, density, flight.haze);
+      if (flight.haze) drawHazy(wings, size / 512, density, flight.haze);
+      else drawWings(ctx, wings, size / 512);
       ctx.restore();
     }
   }
@@ -238,6 +234,7 @@
     sky.width = Math.round(width * density);
     sky.height = Math.round(height * density);
     ctx?.setTransform(density, 0, 0, density, 0, 0);
+    header = document.querySelector('.site-header').offsetHeight;
     drawDragons(elapsed);
     const portrait = mobile.matches;
     const [royal, projects] = await Promise.all([
@@ -269,14 +266,11 @@
   function tick(timestamp) {
     request = 0;
     if (document.hidden || paused) { lastTick = 0; return; }
-    if (!lastTick) lastTick = timestamp;
-    const delta = timestamp - lastTick;
-    if (delta >= 1000 / 70) {
-      elapsed += Math.min(delta, 100) / 1000;
-      lastTick = timestamp;
-      drawDragons(elapsed);
-      carvers.forEach(item => item.draw(elapsed));
-    }
+    // Every display frame advances by the real time elapsed, so the flight keeps the same pace at 60, 90 or 120 Hz.
+    if (lastTick) elapsed += Math.min(timestamp - lastTick, 100) / 1000;
+    lastTick = timestamp;
+    drawDragons(elapsed);
+    carvers.forEach(item => item.draw(elapsed));
     request = requestAnimationFrame(tick);
   }
 
@@ -295,7 +289,7 @@
   document.addEventListener('visibilitychange', updateMotion);
   let resizeTimer;
   addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(resize, 120); });
-  asset('dragon-flight.webp').then(image => { dragon = image; drawDragons(elapsed); }).catch(() => {});
+  asset('dragon-flight-smooth.webp').then(image => { dragon = image; drawDragons(elapsed); }).catch(() => {});
   document.fonts.ready.then(resize);
   updateMotion();
 })();
