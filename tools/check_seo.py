@@ -109,7 +109,9 @@ ON_GOOGLE_PLAY = {"royaumedesenigmes/", "caligulavsgladiators/", "sauvequifleche
                   "zeuslechat/", "chateauboum/", "billedevasion/", "sousmarincorail/", "dominoclubriviera/",
                   "jardinsdecristal/", "manoirdesobjetsperdus/",
                   # public on Google Play, checked 27/12/2026
-                  "ninoskate/", "effetdomino/", "ombredubutin/"}  # Google Play button instead of the badge (tools/google_play.py)
+                  "ninoskate/", "effetdomino/", "ombredubutin/",
+                  # public on Google Play, checked 30/12/2026
+                  "corsairesarchipel/", "horlogerdesetoiles/"}  # Google Play button instead of the badge (tools/google_play.py)
 # Price not yet confirmed by the studio owner: no free offer is claimed for it.
 PRICE_UNCONFIRMED = ()  # every studio app is free (confirmed by Anthony on 23/10)
 ERRORS = []

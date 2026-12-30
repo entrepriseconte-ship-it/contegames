@@ -81,6 +81,9 @@ GAMES = [
     ("cielsdacier/", None, "com.contegames.cielsdacier", "Ciels d’Acier", "Ciels d'Acier"),
     ("motscroisesgrandbleu/", None, "com.contegames.grandbleu", "Mots Croisés du Grand Bleu"),
     ("potionsetsortileges/", None, "com.contegames.potionsetsortileges", "Marina : Potions et Sortilèges"),
+    # public on Google Play, checked 30/12/2026
+    ("corsairesarchipel/", "id6846421206", "com.contegames.corsairesarchipel", "Les Corsaires de l'Archipel", "Les Corsaires de l’Archipel"),
+    ("horlogerdesetoiles/", "id6846708740", "com.contegames.horlogerdesetoiles", "L'Horloger des Étoiles", "L’Horloger des Étoiles"),
 ]
 # Texts of a game out on Google Play but not yet on the App Store (French and English pages;
 # other languages keep their "coming soon to iPhone and Android" wording).
