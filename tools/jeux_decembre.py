@@ -198,7 +198,7 @@ def main() -> None:
         if f + "/" not in langues.GROUPS:
             langues.GROUPS.append(f + "/")
     jn.FOLDERS[:] = FOLDERS
-    jn.LASTMOD = "2026-12-27"
+    jn.LASTMOD = "2026-12-30"
     jn.sitemap()
     add_llms()
     print(f"{done} languages, relinked {langues.link_all()} pages")

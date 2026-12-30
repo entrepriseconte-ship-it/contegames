@@ -62,7 +62,9 @@ GAMES = ["", "cocoboum/", "royaumedesmotscroises/", "mieuxchaquejour/", "tableau
          "anouchkapoulevolante/", "archeologuedesbrumes/", "marinaliseusecartes/", "solitaireroyal/",
          "ringlegends/", "strikeclub/", "tetesenfolie/",
          # added 27/12/2026
-         "cielsdacier/", "motscroisesgrandbleu/", "potionsetsortileges/", "ombredubutin/"]
+         "cielsdacier/", "motscroisesgrandbleu/", "potionsetsortileges/", "ombredubutin/",
+         # added 30/12/2026
+         "nousdefidathena/", "brigadedescastors/", "derbytitans/", "lignedemick/", "sceauxdejade/", "astresillage/", "asdubiplan/", "calaca/", "echodesombres/", "elandescimes/", "fiestadescouleurs/", "gardelune/", "pingchampion/", "zafirvoleursables/", "ithacabricks/"]
 # Not on the stores yet: their pages and home cards show "coming soon" (button-soon), never a store link.
 UPCOMING = ("tailleurdenuages/",  # added 13/11/2026
             # added 11/12/2026, on Google Play only
@@ -71,7 +73,9 @@ UPCOMING = ("tailleurdenuages/",  # added 13/11/2026
             "aeronebula/", "anouchkapoulevolante/", "archeologuedesbrumes/", "marinaliseusecartes/",
             "solitaireroyal/", "ringlegends/", "strikeclub/", "tetesenfolie/",
             # added 27/12/2026, on Google Play only
-            "cielsdacier/", "motscroisesgrandbleu/", "potionsetsortileges/")
+            "cielsdacier/", "motscroisesgrandbleu/", "potionsetsortileges/",
+            # added 30/12/2026, on Google Play only
+            "asdubiplan/", "calaca/", "echodesombres/", "elandescimes/", "fiestadescouleurs/", "gardelune/", "pingchampion/", "zafirvoleursables/", "ithacabricks/")
 # Out on the App Store (tools/sortie_appstore.py): page -> App Store id.
 # Those still coming to Android must keep the Android coming-soon badge.
 RELEASED = {"sauvequifleche/": "6823751966", "royaumedesenigmes/": "6825285817",
@@ -97,7 +101,9 @@ RELEASED = {"sauvequifleche/": "6823751966", "royaumedesenigmes/": "6825285817",
             "jardinsdecristal/": "6847042045",  # on the App Store 20/12/2026
             "manoirdesobjetsperdus/": "6846708684", "corsairesarchipel/": "6846421206",
             "horlogerdesetoiles/": "6846708740",  # added 26/12/2026
-            "ombredubutin/": "6846617188"}  # added 27/12/2026
+            "ombredubutin/": "6846617188",  # added 27/12/2026
+            "nousdefidathena/": "6846420343", "brigadedescastors/": "6846420806", "derbytitans/": "6846421418",
+            "lignedemick/": "6846616311", "sceauxdejade/": "6846616679", "astresillage/": "6847041763"}  # added 30/12/2026
 ON_GOOGLE_PLAY = {"royaumedesenigmes/", "caligulavsgladiators/", "sauvequifleche/", "gnomedescavernes/",
                   "royaumedesrunes/", "serpentdesrunes/", "chateaudeslumieres/", "petitdragon/", "bastionboule/",
                   "lejardindessaisons/", "acroball/", "legrandhotel/", "labyrinthedeminos/",
@@ -111,7 +117,8 @@ ON_GOOGLE_PLAY = {"royaumedesenigmes/", "caligulavsgladiators/", "sauvequifleche
                   # public on Google Play, checked 27/12/2026
                   "ninoskate/", "effetdomino/", "ombredubutin/",
                   # public on Google Play, checked 30/12/2026
-                  "corsairesarchipel/", "horlogerdesetoiles/"}  # Google Play button instead of the badge (tools/google_play.py)
+                  "corsairesarchipel/", "horlogerdesetoiles/",
+                  "brigadedescastors/", "derbytitans/", "astresillage/"}  # Google Play button instead of the badge (tools/google_play.py)
 # Price not yet confirmed by the studio owner: no free offer is claimed for it.
 PRICE_UNCONFIRMED = ()  # every studio app is free (confirmed by Anthony on 23/10)
 ERRORS = []
