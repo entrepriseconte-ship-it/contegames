@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Titles and descriptions written from the words people type in Google (29/12/2026).
 
-Pages: Le Tailleur de Nuages in 7 languages, COCOBOUM! in Korean.
+Pages: Le Tailleur de Nuages in 7 languages, COCOBOUM! in Korean (29/12), then 6 pages near
+the first page with no click (30/12).
 
 Search Console (01/12 -> 29/12/2026): the pages of Le Tailleur de Nuages are
 shown for "cloud game" in several languages (« bulud oyunu » 85 times,
@@ -51,6 +52,15 @@ PAGES = {
     ("ko", "cocoboum/"): (
         "무료 버블팡 게임 · 친구와 대결 | COCOBOUM!",
         "COCOBOUM!은 무료 버블팡 게임입니다. Android와 iPhone에서 버블을 터뜨리고 스테이지를 깨며 다른 플레이어와 대결하고 세계 순위에 도전하세요."),
+    # 30/12/2026: pages near the first page with no click (Search Console 02/12 -> 30/12).
+    # Same recipe as Mini Grand Prix in Japanese (22 clicks): the searched words first.
+    # None keeps the page's description.
+    ("ko", "minigrandprix/"): ("미니카 게임 · 무료 레이싱 | Mini Grand Prix", None),  # « 미니카 게임 »
+    ("ko", "royaumedesrunes/"): ("무료 블록 퍼즐 게임 · 떨어지는 룬 블록 | Royaume des Runes", None),  # 34 impressions, position 4.4
+    ("en", "petitdragon/"): ("Le Petit Dragon: free dragon platform game", None),  # « petit dragon », « le petit dragon »
+    ("de", "petitdragon/"): ("Le Petit Dragon: kostenloses Drachen-Jump-’n’-Run", None),
+    ("en", "studio/"): ("Conte Games Studio: independent French studio of free mobile games", None),  # 61 impressions, position 4.3
+    ("fr", "mangafoot/"): ("Manga Foot : jeu de foot manga gratuit sur Android et iPhone", None),  # « manga foot »
 }
 
 
@@ -62,13 +72,15 @@ def main() -> None:
     for (code, folder), (title, desc) in PAGES.items():
         path = page_path(code, folder)
         html = path.read_text(encoding="utf-8")
-        title, desc = esc(title), esc(desc)
+        title, desc = esc(title), desc and esc(desc)
         html, n = re.subn(r"<title>[^<]*</title>", lambda _m: f"<title>{title}</title>", html, count=1)
         if n != 1:
             sys.exit(f"{code}/{folder}: <title> not found")
         for key, value in (('name="description"', desc), ('property="og:title"', title),
                            ('property="og:description"', desc), ('name="twitter:title"', title),
                            ('name="twitter:description"', desc)):
+            if value is None:
+                continue
             html = re.sub(rf'(<meta {key} content=")[^"]*(")', lambda m: m.group(1) + value + m.group(2), html, count=1)
         path.write_text(html, encoding="utf-8")
     print(f"{len(PAGES)} pages updated")
