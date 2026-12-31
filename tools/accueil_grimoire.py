@@ -10,7 +10,7 @@ from pathlib import Path
 import re
 
 from genres import CARD_RE, GENRES, LANG_DIR, ROOT, UI, card_key
-from jouer_boutons import GAMES, LABELS
+from jouer_boutons import EXTERNAL, GAMES, JEUX_URL, LABELS
 
 ORDER = ("casse-tete", "action", "plateforme", "sport", "mots-memoire", "societe", "applis")
 TEXT = {}
@@ -108,6 +108,12 @@ def catalogue(lang, cards):
         tags[key].append("web")
         _, src, label = games[key]
         web.append(tile(f"/jouer/{key}/", src, label, 96))
+    for key in EXTERNAL:  # jeux hébergés dans le dépôt contegames-jeux
+        if key not in games:
+            continue
+        tags[key].append("web")
+        _, src, label = games[key]
+        web.append(tile(f"{JEUX_URL}{key}/", src, label, 96))
     banner = "Joue dans ton navigateur" if lang == "fr" else escape(LABELS[lang])
     sub = {"fr": "Sans rien installer, sur ordinateur et mobile.",
            "en": "On desktop or mobile, with no installation.",
