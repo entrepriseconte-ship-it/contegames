@@ -81,6 +81,21 @@ GAMES = [
     ("cielsdacier/", None, "com.contegames.cielsdacier", "Ciels d’Acier", "Ciels d'Acier"),
     ("motscroisesgrandbleu/", None, "com.contegames.grandbleu", "Mots Croisés du Grand Bleu"),
     ("potionsetsortileges/", None, "com.contegames.potionsetsortileges", "Marina : Potions et Sortilèges"),
+    # public on Google Play, checked 30/12/2026
+    ("corsairesarchipel/", "id6846421206", "com.contegames.corsairesarchipel", "Les Corsaires de l'Archipel", "Les Corsaires de l’Archipel"),
+    ("horlogerdesetoiles/", "id6846708740", "com.contegames.horlogerdesetoiles", "L'Horloger des Étoiles", "L’Horloger des Étoiles"),
+    ("brigadedescastors/", "id6846420806", "com.contegames.brigadedescastors", "La Brigade des Castors"),
+    ("derbytitans/", "id6846421418", "com.contegames.derbytitans", "Derby Titans"),
+    ("astresillage/", "id6847041763", "com.contegames.astresillage", "ASTRE-SILLAGE"),
+    ("asdubiplan/", None, "com.contegames.asdubiplan", "L'As du Biplan", "L’As du Biplan"),
+    ("calaca/", None, "com.contegames.calacaportesdusoleil", "Calaca : Portes du Soleil"),
+    ("echodesombres/", None, "com.contegames.echodesombres", "L'Écho des Ombres", "L’Écho des Ombres"),
+    ("elandescimes/", None, "com.contegames.elandescimes", "Élan des Cimes"),
+    ("fiestadescouleurs/", None, "com.contegames.fiestadescouleurs", "Fiesta des Couleurs"),
+    ("gardelune/", None, "com.contegames.gardelune", "Garde-Lune"),
+    ("pingchampion/", None, "com.contegames.pingchampion", "Ping! Champion"),
+    ("zafirvoleursables/", None, "com.contegames.zafirvoleursables", "Zafir : Voleur des Sables"),
+    ("ithacabricks/", None, "com.contegames.ithacabricks", "Les Briques d'Ithaque", "Les Briques d’Ithaque"),
 ]
 # Texts of a game out on Google Play but not yet on the App Store (French and English pages;
 # other languages keep their "coming soon to iPhone and Android" wording).

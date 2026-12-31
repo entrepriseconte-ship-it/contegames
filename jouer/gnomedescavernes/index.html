@@ -26,7 +26,7 @@ var c = document.getElementById('jeu');
 function taille() { var h = window.innerHeight, w = window.innerWidth, l = Math.min(w, h * 9 / 16); if (w / h < 9 / 16) { l = w; c.style.height = h + 'px'; } else { c.style.height = h + 'px'; } c.style.width = l + 'px'; }
 taille(); window.addEventListener('resize', taille);
 createUnityInstance(c, {
-  dataUrl: 'Build/Web.data.unityweb', frameworkUrl: 'Build/Web.framework.js.unityweb', codeUrl: 'Build/Web.wasm.unityweb',
+  dataUrl: 'https://entrepriseconte-ship-it.github.io/contegames-jeux/donnees/gnomedescavernes/Web.data.unityweb', frameworkUrl: 'Build/Web.framework.js.unityweb', codeUrl: 'Build/Web.wasm.unityweb',
   companyName: 'Conte Games', productName: 'Gnome des Cavernes Enchantées', productVersion: '1.0',
   devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2), autoSyncPersistentDataPath: true
 }, function (p) { document.getElementById('plein').style.width = Math.round(p * 100) + '%'; })

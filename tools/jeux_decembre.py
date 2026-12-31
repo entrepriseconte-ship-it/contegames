@@ -79,6 +79,23 @@ GAMES = [
     ("motscroisesgrandbleu", "motscroisesgrandbleu", "Mots Croisés du Grand Bleu", "Mots Croisés du Grand Bleu", "motscroisesgrandbleu-icone.jpg", "nature-panel", [], "Mots Croisés<br />du Grand Bleu"),
     ("potionsetsortileges", "potionsetsortileges", "Marina : Potions et Sortilèges", "Marina : Potions et Sortilèges", "potionsetsortileges-icone.jpg", "tableaux-panel", [], "Marina : Potions<br />et Sortilèges"),
     ("ombredubutin", "ombredubutin", "L’Ombre du Butin", "L'Ombre du Butin", "ombredubutin-icone.jpg", "lion-panel", [], "L’Ombre<br />du Butin"),
+    # added 30/12/2026 (store listings checked 30/12/2026): App Store (+ Google Play for Castors, Derby, Astre-Sillage)
+    ("nousdefidathena", "nousdefidathena", "NOÛS – Le défi d’Athéna", "NOÛS - Le défi d'Athéna", "nousdefidathena-icone.jpg", "lion-panel", [], "NOÛS<br />Le défi d’Athéna"),
+    ("brigadedescastors", "brigadedescastors", "La Brigade des Castors", "La Brigade des Castors", "brigadedescastors-icone.jpg", "nature-panel", [], "La Brigade<br />des Castors"),
+    ("derbytitans", "derbytitans", "Derby Titans", "Derby Titans", "derbytitans-icone.jpg", "dragon-panel", [], "Derby<br />Titans"),
+    ("lignedemick", "lignedemick", "La Ligne de Mick", "La Ligne de Mick", "lignedemick-icone.jpg", "tableaux-panel", [], "La Ligne<br />de Mick"),
+    ("sceauxdejade", "sceauxdejade", "Les Sceaux de Jade", "Les Sceaux de Jade", "sceauxdejade-icone.jpg", "nature-panel", [], "Les Sceaux<br />de Jade"),
+    ("astresillage", "astresillage", "ASTRE-SILLAGE", "ASTRE-SILLAGE", "astresillage-icone.jpg", "dragon-panel", [], "ASTRE-SILLAGE"),
+    # added 30/12/2026: Google Play only
+    ("asdubiplan", "asdubiplan", "L’As du Biplan", "L'As du Biplan", "asdubiplan-icone.jpg", "lion-panel", [], "L’As<br />du Biplan"),
+    ("calaca", "calaca", "Calaca : Portes du Soleil", "Calaca : Portes du Soleil", "calaca-icone.jpg", "tableaux-panel", [], "Calaca<br />Portes du Soleil"),
+    ("echodesombres", "echodesombres", "L’Écho des Ombres", "L'Écho des Ombres", "echodesombres-icone.jpg", "dragon-panel", [], "L’Écho<br />des Ombres"),
+    ("elandescimes", "elandescimes", "Élan des Cimes", "Élan des Cimes : Ski 3D", "elandescimes-icone.jpg", "nature-panel", [], "Élan<br />des Cimes"),
+    ("fiestadescouleurs", "fiestadescouleurs", "Fiesta des Couleurs", "Fiesta des Couleurs", "fiestadescouleurs-icone.jpg", "tableaux-panel", [], "Fiesta<br />des Couleurs"),
+    ("gardelune", "gardelune", "Garde-Lune", "Garde-Lune", "gardelune-icone.jpg", "lion-panel", [], "Garde-Lune"),
+    ("pingchampion", "pingchampion", "Ping! Champion", "Ping! Champion", "pingchampion-icone.jpg", "dragon-panel", [], "Ping!<br />Champion"),
+    ("zafirvoleursables", "zafirvoleursables", "Zafir : Voleur des Sables", "Zafir : Voleur des Sables", "zafirvoleursables-icone.jpg", "nature-panel", [], "Zafir<br />Voleur des Sables"),
+    ("ithacabricks", "ithacabricks", "Les Briques d’Ithaque", "Les Briques d'Ithaque", "ithacabricks-icone.jpg", "tableaux-panel", [], "Les Briques<br />d’Ithaque"),
 ]
 FOLDERS = [g[1] for g in GAMES]
 KEYS = [g[0] for g in GAMES]
@@ -106,29 +123,33 @@ def merge_texts() -> set:
 def add_cards(code: str) -> None:
     path = ROOT / ("index.html" if code == "fr" else f"{code}/index.html")
     html = path.read_text(encoding="utf-8")
+    if 'href="/grimoire.css"' in html and "<!--jeux-decembre-->" in html:
+        append_cards(code, GAMES)
+        return
     html = re.sub(r"<!--jeux-decembre-->.*?<!--/jeux-decembre-->", "", html, flags=re.S)
-    discover = re.search(r'<a class="discover" href="royaumedesmotscroises/">([^<]*)<', html).group(1)
+    from accueil_grimoire import discover_label, save_home
+    discover = discover_label(html)
     assets = re.search(r'<img src="([^"]*)royaume-icone\.jpg"', html).group(1)
     cards = "".join(jn.card_html(code, g, discover, assets) for g in GAMES)
     end = "<!--/jeux-novembre-->"
     if html.count(end) != 1:
         raise SystemExit(f"{path}: game cards marker not found")
-    path.write_text(html.replace(end, f"<!--jeux-decembre-->{cards}<!--/jeux-decembre-->" + end, 1), encoding="utf-8")
+    save_home(path, html.replace(end, f"<!--jeux-decembre-->{cards}<!--/jeux-decembre-->" + end, 1), code)
 
 
 def append_cards(code: str, games: list) -> None:
     """Insert the cards of `games` at the end of the December block, leaving the other cards alone."""
     path = ROOT / ("index.html" if code == "fr" else f"{code}/index.html")
     html = path.read_text(encoding="utf-8")
-    discover = re.search(r'<a class="discover" href="royaumedesmotscroises/">([^<]*)<', html).group(1)
+    from accueil_grimoire import discover_label, save_home
+    discover = discover_label(html)
     assets = re.search(r'<img src="([^"]*)royaume-icone\.jpg"', html).group(1)
     cards = "".join(jn.card_html(code, g, discover, assets) for g in games
                     if f'<a class="project-thumb" href="{g[1]}/">' not in html)
     end = "<!--/jeux-decembre-->"
     if html.count(end) != 1:
         raise SystemExit(f"{path}: December block not found")
-    if cards:
-        path.write_text(html.replace(end, cards + end, 1), encoding="utf-8")
+    save_home(path, html.replace(end, cards + end, 1), code)
 
 
 def add_llms() -> None:
@@ -181,7 +202,7 @@ def main() -> None:
         if f + "/" not in langues.GROUPS:
             langues.GROUPS.append(f + "/")
     jn.FOLDERS[:] = FOLDERS
-    jn.LASTMOD = "2026-12-27"
+    jn.LASTMOD = "2026-12-30"
     jn.sitemap()
     add_llms()
     print(f"{done} languages, relinked {langues.link_all()} pages")

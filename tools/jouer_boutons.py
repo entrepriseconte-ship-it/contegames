@@ -180,7 +180,8 @@ def hub_cards() -> int:
                 f'<p><a class="jouer" href="{JEUX_URL}{game}/">Jouer dans le navigateur · Play</a></p>\n'
                 f'<p class="stores">Retrouvez « {esc(name)} » en application : {" ".join(stores)}</p>\n'
                 f'<p><a href="../{game}/">Présentation du jeu</a></p>\n</div>\n</article>\n')
-        html = html.replace("</main>", card + "</main>", 1)
+        anchor = "</div><!--/grille-->" if "</div><!--/grille-->" in html else "</main>"
+        html = html.replace(anchor, card + anchor, 1)
         n += 1
     path.write_text(html, encoding="utf-8")
     return n

@@ -65,6 +65,14 @@ def hero(html: str) -> str:
     stores = [s.replace("ct=site-accueil&amp;", f"ct={CAMPAIGN}&amp;")
                .replace("utm_campaign%3Dsite-accueil", f"utm_campaign%3D{CAMPAIGN}") for s in stores]
     old = HERO_BLOCK.search(html)
+    if old and 'href="/grimoire.css"' in html:
+        # Les cartes compactes utilisent des boutons texte. Garder les pictogrammes de la vedette.
+        for button in STORE_LINK.findall(old[0]):
+            store_icon = re.search(r'<svg .*?</svg>', button, re.S)
+            if store_icon:
+                domain = "apps.apple.com" if "apps.apple.com" in button else "play.google.com"
+                stores = [s.replace('><span class="store-label">', '>' + store_icon[0] + '<span class="store-label">', 1)
+                          if domain in s and "<svg " not in s else s for s in stores]
     explore = (EXPLORE.search(old.group(0)) if old else HERO_BUTTON.search(html)).group(1)
     block = (
         '<div class="hero-featured">'
@@ -89,7 +97,8 @@ def main() -> None:
     for code, _, _ in LANGS:
         path = page_path(code, "")
         html = path.read_text(encoding="utf-8")
-        new = versions(hero(reorder(html)))
+        from accueil_grimoire import refresh
+        new = refresh(versions(hero(reorder(html))), code)
         if new != html:
             path.write_text(new, encoding="utf-8")
             changed += 1

@@ -11,7 +11,7 @@ ru, it, ja and ko bring most impressions. For each of them this script:
 2. inserts, between the game frames and the studio/contact panels, a parchment
    guide (same seo-game-guide style as the game pages): the games sorted by
    genre with links to their pages, then a few visible questions and answers;
-3. rebuilds the home FAQPage JSON-LD word for word from those visible questions.
+3. builds FAQPage JSON-LD from the original guide before adapting visible copy.
 
 Only true facts: every game and app of the studio is free; games are on the
 App Store, most are also on Google Play. No number that would go stale.
@@ -26,6 +26,7 @@ import re
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import enseigne  # noqa: E402
 from donnees_ia import add_faq  # noqa: E402
 from langues import page_path  # noqa: E402
 
@@ -356,6 +357,7 @@ def main() -> None:
             sys.exit(f"{code}: anchor {ANCHOR!r} not found")
         html = html.replace(ANCHOR, block(t) + ANCHOR, 1)
         html = add_faq(set_meta(html, t))
+        html = enseigne.transform(html, code)
         path.write_text(html, encoding="utf-8")
     print(f"home guide written on {len(T)} languages")
 
