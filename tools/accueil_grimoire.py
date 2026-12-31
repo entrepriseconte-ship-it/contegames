@@ -8,6 +8,7 @@ Les huit derniers jeux du catalogue, hors applis, composent les nouveautés.
 from html import escape, unescape
 from pathlib import Path
 import re
+import enseigne
 
 from genres import CARD_RE, GENRES, LANG_DIR, ROOT, UI, card_key
 from jouer_boutons import EXTERNAL, GAMES, JEUX_URL, LABELS
@@ -178,7 +179,19 @@ def transform(html, lang):
     if 'mentions-legales.html#confidentialite' not in html:
         end = html.index('</nav>', html.index('<nav class="footer-links"'))
         html = html[:end] + f'<a href="/mentions-legales.html#confidentialite" hreflang="fr">{privacy}</a>' + html[end:]
-    return re.sub(r'^[ \t]+$', '', html, flags=re.M)
+    # Pas de « Studio indépendant · Saint-Chamond » en haut de l'accueil (demande d'Anthony du 31/12)
+    html = re.sub(r'(<div class="royal-copy">\s*)<p class="eyebrow">[^<]*</p>\s*', r'\1', html, count=1)
+    # Grimoire de la librairie Conte Studio Édition, tout en haut à droite
+    html = re.sub(r'<!--librairie-->.*?<!--/librairie-->', '', html, flags=re.S)
+    end = html.index('</details></nav>') + len('</details></nav>')
+    html = html[:end] + LIBRAIRIE + html[end:]
+    html = re.sub(r'^[ \t]+$', '', html, flags=re.M)
+    return enseigne.transform(html, lang)
+
+
+LIBRAIRIE = ('<!--librairie--><a class="librairie" href="https://livres.contegames.com/" '
+             'title="Conte Studio Édition" aria-label="Conte Studio Édition">'
+             '<img src="/assets/librairie-grimoire.webp" alt="" width="48" height="48"></a><!--/librairie-->')
 
 
 def refresh(html, lang):

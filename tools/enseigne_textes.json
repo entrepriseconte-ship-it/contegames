@@ -1,0 +1,666 @@
+{
+  "fr": {
+    "Né à Saint-Chamond, Conte Games Studio imagine des jeux et des expériences numériques accessibles, généreux et faits pour être partagés.": "Conte Games Studio imagine des jeux et des expériences numériques accessibles, généreux et faits pour être partagés.",
+    "<span>Imaginé à Saint-Chamond</span>": "",
+    "Conte Games Studio est un studio de jeux indépendant installé à Saint-Chamond, en France. Il crée": "Conte Games Studio crée",
+    "Conte Games Studio, un studio indépendant fondé par Anthony à Saint-Chamond, dans la Loire": "Anthony a fondé Conte Games Studio"
+  },
+  "en": {
+    "Based in Saint-Chamond, France, Conte Games Studio creates original games and digital experiences for everyone.": "Conte Games Studio creates original games and digital experiences for everyone.",
+    "<span>Saint-Chamond, France</span>": "",
+    "Conte Games Studio is an independent game studio based in Saint-Chamond, France. It makes": "Conte Games Studio creates",
+    "Conte Games Studio, an independent studio founded by Anthony in Saint-Chamond, France": "Anthony founded Conte Games Studio"
+  },
+  "es": {
+    "Desde Saint-Chamond, Francia, Conte Games Studio crea juegos originales y experiencias digitales para todos.": "Conte Games Studio crea juegos originales y experiencias digitales para todos.",
+    "<span>Saint-Chamond, France</span>": "",
+    "Conte Games Studio es un estudio de videojuegos independiente de Saint-Chamond, Francia": "Conte Games Studio desarrolla y publica videojuegos para móviles",
+    "Conte Games Studio, un estudio independiente fundado por Anthony en Saint-Chamond, Francia": "Anthony fundó Conte Games Studio"
+  },
+  "de": {
+    "Conte Games Studio entwickelt in Saint-Chamond, Frankreich, originelle Spiele und digitale Erlebnisse.": "Conte Games Studio entwickelt originelle Spiele und digitale Erlebnisse.",
+    "<span>Saint-Chamond, France</span>": "",
+    "Conte Games Studio ist ein unabhängiges Spielestudio aus Saint-Chamond in Frankreich": "Conte Games Studio entwickelt und veröffentlicht Spiele für Mobilgeräte",
+    "Conte Games Studio, ein unabhängiges Studio, gegründet von Anthony in Saint-Chamond, Frankreich": "Anthony hat Conte Games Studio gegründet"
+  },
+  "it": {
+    "Da Saint-Chamond, in Francia, Conte Games Studio crea giochi originali ed esperienze digitali per tutti.": "Conte Games Studio crea giochi originali ed esperienze digitali per tutti.",
+    "<span>Saint-Chamond, France</span>": "",
+    "Conte Games Studio è uno studio di videogiochi indipendente di Saint-Chamond, in Francia": "Conte Games Studio sviluppa e pubblica videogiochi per dispositivi mobili",
+    "Conte Games Studio, uno studio indipendente fondato da Anthony a Saint-Chamond, in Francia": "Anthony ha fondato Conte Games Studio"
+  },
+  "pt": {
+    "Em Saint-Chamond, França, a Conte Games Studio cria jogos originais e experiências digitais para todos.": "A Conte Games Studio cria jogos originais e experiências digitais para todos.",
+    "<span>Saint-Chamond, France</span>": "",
+    "O Conte Games Studio é um estúdio de jogos independente em Saint-Chamond, França": "O Conte Games Studio desenvolve e publica jogos para dispositivos móveis",
+    "O Conte Games Studio, um estúdio independente fundado por Anthony em Saint-Chamond, França": "O Anthony fundou o Conte Games Studio"
+  },
+  "ja": {
+    "フランスの独立系ゲームスタジオ。楽しく遊べるモバイルゲームとデジタル体験を制作しています。": "Conte Games Studioは、楽しく遊べるモバイルゲームとデジタル体験を制作しています。",
+    "<span>Saint-Chamond, France</span>": "",
+    "Conte Games Studioは、フランスのサン＝シャモンにあるインディーゲームスタジオです": "Conte Games Studioはスマートフォン向けゲームを開発・配信しています",
+    "フランスのサン＝シャモンでアンソニーが立ち上げたインディースタジオ、Conte Games Studioです": "アンソニーが設立したConte Games Studioです"
+  },
+  "ko": {
+    "프랑스의 독립 게임 스튜디오로, 모두가 즐길 수 있는 모바일 게임을 만들고 있습니다.": "Conte Games Studio는 모두가 즐길 수 있는 모바일 게임을 만들고 있습니다.",
+    "<span>Saint-Chamond, France</span>": "",
+    "Conte Games Studio는 프랑스 생샤몽에 있는 인디 게임 스튜디오입니다": "Conte Games Studio는 모바일 게임을 개발하고 출시합니다",
+    "프랑스 생샤몽에서 앤서니가 세운 인디 스튜디오 Conte Games Studio입니다": "앤서니가 설립한 Conte Games Studio입니다"
+  },
+  "zh-cn": {
+    "我们是来自法国的独立游戏工作室，致力于创造有趣、易上手的手机游戏。": "Conte Games Studio致力于创造有趣、易上手的手机游戏。",
+    "<span>Saint-Chamond, France</span>": ""
+  },
+  "zh-tw": {
+    "我們是來自法國的獨立遊戲工作室，致力於打造好玩、易上手的手機遊戲。": "Conte Games Studio致力於打造好玩、易上手的手機遊戲。",
+    "<span>Saint-Chamond, France</span>": "",
+    "Conte Games Studio 是位於法國聖沙蒙的獨立遊戲工作室，": "Conte Games Studio",
+    "Conte Games Studio，由 Anthony 在法國聖沙蒙創立的獨立工作室": "Conte Games Studio 由 Anthony 創立"
+  },
+  "hi": {
+    "हम फ्रांस का स्वतंत्र गेम स्टूडियो हैं और मोबाइल पर मज़ेदार खेल व डिजिटल अनुभव बनाते हैं।": "हम मोबाइल पर मज़ेदार खेल व डिजिटल अनुभव बनाते हैं।",
+    "<span>Saint-Chamond, France</span>": "",
+    "Conte Games Studio फ्रांस के सेंट-शामों शहर का एक स्वतंत्र गेम स्टूडियो है": "Conte Games Studio एक गेम स्टूडियो है",
+    "Conte Games Studio, फ्रांस के सेंट-शामों में Anthony द्वारा शुरू किया गया एक स्वतंत्र स्टूडियो": "Anthony ने Conte Games Studio की स्थापना की"
+  },
+  "id": {
+    "Conte Games Studio adalah studio game independen dari Prancis yang membuat game mobile dan pengalaman digital menyenangkan.": "Conte Games Studio membuat game mobile dan pengalaman digital menyenangkan.",
+    "<span>Saint-Chamond, France</span>": "",
+    "Conte Games Studio adalah studio game independen di Saint-Chamond, Prancis": "Conte Games Studio mengembangkan dan menerbitkan game seluler",
+    "Conte Games Studio, studio independen yang didirikan Anthony di Saint-Chamond, Prancis": "Anthony mendirikan Conte Games Studio"
+  },
+  "pt-br": {
+    "A Conte Games Studio é um estúdio independente da França que cria jogos para celulares com histórias divertidas e desafios para todos.": "A Conte Games Studio cria jogos para celulares com histórias divertidas e desafios para todos.",
+    "<span>Saint-Chamond, France</span>": "",
+    "A Conte Games Studio é um estúdio de jogos independente de Saint-Chamond, na França": "A Conte Games Studio desenvolve e publica jogos para celular",
+    "A Conte Games Studio, um estúdio independente fundado por Anthony em Saint-Chamond, na França": "Anthony fundou a Conte Games Studio"
+  },
+  "es-mx": {
+    "Conte Games Studio es un estudio independiente de Francia dedicado a crear juegos para celular llenos de diversión y retos originales.": "Conte Games Studio crea juegos para celular llenos de diversión y retos originales.",
+    "<span>Saint-Chamond, France</span>": "",
+    "Conte Games Studio es un estudio de videojuegos independiente de Saint-Chamond, Francia": "Conte Games Studio desarrolla y publica videojuegos para celulares",
+    "Conte Games Studio, un estudio independiente fundado por Anthony en Saint-Chamond, Francia": "Anthony fundó Conte Games Studio"
+  },
+  "ar": {
+    "Conte Games Studio استوديو مستقل في فرنسا يصنع ألعاب هاتف ممتعة وتجارب رقمية تناسب مختلف اللاعبين.": "Conte Games Studio يصنع ألعاب هاتف ممتعة وتجارب رقمية تناسب مختلف اللاعبين.",
+    "<span>Saint-Chamond, France</span>": "",
+    "<bdi>Conte Games Studio</bdi> استوديو ألعاب مستقل في مدينة سان شامون بفرنسا": "<bdi>Conte Games Studio</bdi> استوديو لتطوير الألعاب ونشرها",
+    "<bdi>Conte Games Studio</bdi>، استوديو مستقل أسسه أنتوني في سان شامون بفرنسا": "أسس أنتوني استوديو <bdi>Conte Games Studio</bdi>"
+  },
+  "tr": {
+    "Conte Games Studio, Fransa'da eğlenceli mobil oyunlar ve herkesin keyif alabileceği dijital deneyimler geliştiren bağımsız bir stüdyodur.": "Conte Games Studio, eğlenceli mobil oyunlar ve herkesin keyif alabileceği dijital deneyimler geliştirir.",
+    "<span>Saint-Chamond, France</span>": "",
+    "Conte Games Studio, Fransa'nın Saint-Chamond şehrinde bulunan bağımsız bir oyun stüdyosudur": "Conte Games Studio mobil oyunlar geliştirip yayımlar",
+    "Anthony'nin Fransa'nın Saint-Chamond şehrinde kurduğu bağımsız stüdyo Conte Games Studio": "Conte Games Studio, Anthony tarafından kuruldu"
+  },
+  "ru": {
+    "Conte Games Studio — независимая французская студия, создающая увлекательные мобильные игры для разных игроков.": "Conte Games Studio создаёт увлекательные мобильные игры для разных игроков.",
+    "<span>Saint-Chamond, France</span>": "",
+    "Conte Games Studio — независимая игровая студия из города Сен-Шамон во Франции": "Conte Games Studio разрабатывает и издаёт мобильные игры",
+    "Conte Games Studio — независимая студия, которую основал Энтони в Сен-Шамоне, Франция": "Студию Conte Games Studio основал Энтони"
+  },
+  "nl": {
+    "Conte Games Studio is een onafhankelijke Franse ontwikkelaar van originele mobiele spellen en leuke digitale ervaringen.": "Conte Games Studio ontwikkelt originele mobiele spellen en leuke digitale ervaringen.",
+    "<span>Saint-Chamond, France</span>": "",
+    "Conte Games Studio is een onafhankelijke gamestudio in Saint-Chamond, Frankrijk": "Conte Games Studio ontwikkelt mobiele games en geeft ze uit",
+    "Conte Games Studio, een onafhankelijke studio die Anthony oprichtte in Saint-Chamond, Frankrijk": "Anthony heeft Conte Games Studio opgericht"
+  },
+  "pl": {
+    "Conte Games Studio to niezależne francuskie studio tworzące ciekawe gry mobilne i cyfrowe światy.": "Conte Games Studio tworzy ciekawe gry mobilne i cyfrowe światy.",
+    "<span>Saint-Chamond, France</span>": "",
+    "Conte Games Studio to niezależne studio gier z Saint-Chamond we Francji": "Conte Games Studio tworzy i wydaje gry mobilne",
+    "Conte Games Studio, niezależne studio założone przez Anthony'ego w Saint-Chamond we Francji": "Studio Conte Games Studio założył Anthony"
+  },
+  "th": {
+    "Conte Games Studio เป็นสตูดิโอเกมอิสระในฝรั่งเศสที่สร้างเกมมือถือสนุก ๆ และประสบการณ์ดิจิทัลสำหรับทุกคน": "Conte Games Studio สร้างเกมมือถือสนุก ๆ และประสบการณ์ดิจิทัลสำหรับทุกคน",
+    "<span>Saint-Chamond, France</span>": "",
+    "Conte Games Studio เป็นสตูดิโอเกมอิสระในเมืองแซ็ง-ชามง ประเทศฝรั่งเศส": "Conte Games Studio",
+    "Conte Games Studio สตูดิโออิสระที่ Anthony ก่อตั้งในเมืองแซ็ง-ชามง ประเทศฝรั่งเศส": "Conte Games Studio ก่อตั้งโดย Anthony"
+  },
+  "vi": {
+    "Conte Games Studio là studio độc lập tại Pháp chuyên tạo ra trò chơi di động vui nhộn và trải nghiệm số độc đáo.": "Conte Games Studio tạo ra trò chơi di động vui nhộn và trải nghiệm số độc đáo.",
+    "<span>Saint-Chamond, France</span>": "",
+    "Conte Games Studio là một studio game độc lập ở Saint-Chamond, Pháp": "Conte Games Studio phát triển và phát hành trò chơi di động",
+    "Conte Games Studio, một studio độc lập do Anthony thành lập ở Saint-Chamond, Pháp": "Anthony thành lập Conte Games Studio"
+  },
+  "uk": {
+    "Conte Games Studio — незалежна французька студія, що створює захопливі мобільні ігри та цифрові пригоди.": "Conte Games Studio створює захопливі мобільні ігри та цифрові пригоди.",
+    "<span>Saint-Chamond, France</span>": "",
+    "Conte Games Studio — незалежна ігрова студія із Сен-Шамона у Франції": "Conte Games Studio розробляє та видає мобільні ігри",
+    "Conte Games Studio — незалежна студія, яку заснував Anthony у Сен-Шамоні у Франції": "Студію Conte Games Studio заснував Anthony"
+  },
+  "sv": {
+    "Conte Games Studio är en oberoende fransk spelstudio som skapar originella mobilspel och digitala upplevelser.": "Conte Games Studio skapar originella mobilspel och digitala upplevelser.",
+    "<span>Saint-Chamond, France</span>": "",
+    "Conte Games Studio är en oberoende spelstudio i Saint-Chamond i Frankrike": "Conte Games Studio utvecklar och ger ut mobilspel",
+    "Conte Games Studio, en oberoende studio som Anthony grundade i Saint-Chamond i Frankrike": "Anthony grundade Conte Games Studio"
+  },
+  "ms": {
+    "Conte Games Studio ialah studio bebas dari Perancis yang menghasilkan permainan mudah alih dan pengalaman digital yang menyeronokkan.": "Conte Games Studio menghasilkan permainan mudah alih dan pengalaman digital yang menyeronokkan.",
+    "<span>Saint-Chamond, France</span>": ""
+  },
+  "ro": {
+    "Conte Games Studio este un studio independent din Franța care creează jocuri mobile originale și experiențe digitale distractive.": "Conte Games Studio creează jocuri mobile originale și experiențe digitale distractive.",
+    "<span>Saint-Chamond, France</span>": "",
+    "Conte Games Studio este un studio independent de jocuri din Saint-Chamond, Franța": "Conte Games Studio dezvoltă și publică jocuri pentru mobil",
+    "Conte Games Studio, un studio independent fondat de Anthony în Saint-Chamond, Franța": "Anthony a fondat Conte Games Studio"
+  },
+  "el": {
+    "Το Conte Games Studio είναι ένα ανεξάρτητο γαλλικό στούντιο που δημιουργεί πρωτότυπα παιχνίδια για κινητά.": "Το Conte Games Studio δημιουργεί πρωτότυπα παιχνίδια για κινητά.",
+    "<span>Saint-Chamond, France</span>": "",
+    "Το Conte Games Studio είναι ένα ανεξάρτητο στούντιο παιχνιδιών με έδρα το Saint-Chamond της Γαλλίας": "Το Conte Games Studio αναπτύσσει και εκδίδει παιχνίδια για κινητά",
+    "Το Conte Games Studio, ένα ανεξάρτητο στούντιο που ίδρυσε ο Anthony στο Saint-Chamond της Γαλλίας": "Ο Anthony ίδρυσε το Conte Games Studio"
+  },
+  "cs": {
+    "Conte Games Studio je nezávislé francouzské studio, které vytváří zábavné mobilní hry a digitální dobrodružství.": "Conte Games Studio vytváří zábavné mobilní hry a digitální dobrodružství.",
+    "<span>Saint-Chamond, France</span>": ""
+  },
+  "hu": {
+    "A Conte Games Studio független francia játékstúdió, amely eredeti mobiljátékokat és digitális élményeket készít.": "A Conte Games Studio eredeti mobiljátékokat és digitális élményeket készít.",
+    "<span>Saint-Chamond, France</span>": "",
+    "A Conte Games Studio független játékstúdió a franciaországi Saint-Chamond-ban": "A Conte Games Studio mobiljátékokat fejleszt és ad ki",
+    "A Conte Games Studio, egy független stúdió, amelyet Anthony alapított a franciaországi Saint-Chamond-ban": "A Conte Games Studio stúdiót Anthony alapította"
+  },
+  "fi": {
+    "Conte Games Studio on itsenäinen ranskalainen pelistudio, joka luo hauskoja mobiilipelejä ja digitaalisia kokemuksia.": "Conte Games Studio luo hauskoja mobiilipelejä ja digitaalisia kokemuksia.",
+    "<span>Saint-Chamond, France</span>": ""
+  },
+  "he": {
+    "Conte Games Studio הוא סטודיו עצמאי מצרפת המפתח משחקי מובייל מהנים וחוויות דיגיטליות מקוריות.": "Conte Games Studio מפתח משחקי מובייל מהנים וחוויות דיגיטליות מקוריות.",
+    "<span>Saint-Chamond, France</span>": "",
+    "<bdi>Conte Games Studio</bdi> הוא סטודיו עצמאי למשחקים בעיר סן-שאמון שבצרפת": "<bdi>Conte Games Studio</bdi> הוא סטודיו לפיתוח משחקים",
+    "<bdi>Conte Games Studio</bdi>, סטודיו עצמאי שהקים <bdi>Anthony</bdi> בסן-שאמון שבצרפת": "<bdi>Anthony</bdi> הקים את <bdi>Conte Games Studio</bdi>"
+  },
+  "da": {
+    "Conte Games Studio holder til i Saint-Chamond i Frankrig og skaber originale spil og digitale oplevelser for alle.": "Conte Games Studio skaber originale spil og digitale oplevelser for alle.",
+    "<span>Saint-Chamond, Frankrig</span>": "",
+    "Conte Games Studio er et uafhængigt spilstudie i Saint-Chamond i Frankrig": "Conte Games Studio udvikler og udgiver mobilspil",
+    "Conte Games Studio, et uafhængigt studie, som Anthony har grundlagt i Saint-Chamond i Frankrig": "Anthony grundlagde Conte Games Studio"
+  },
+  "nb": {
+    "Conte Games Studio holder til i Saint-Chamond i Frankrike og lager originale spill og digitale opplevelser for alle.": "Conte Games Studio lager originale spill og digitale opplevelser for alle.",
+    "<span>Saint-Chamond, Frankrike</span>": ""
+  },
+  "sk": {
+    "Conte Games Studio sídli v Saint-Chamond vo Francúzsku a vytvára originálne hry a digitálne zážitky pre každého.": "Conte Games Studio vytvára originálne hry a digitálne zážitky pre každého.",
+    "<span>Saint-Chamond, Francúzsko</span>": ""
+  },
+  "bg": {
+    "Със седалище в Saint-Chamond, Франция, Conte Games Studio създава оригинални игри и дигитални преживявания за всички.": "Conte Games Studio създава оригинални игри и дигитални преживявания за всички.",
+    "<span>Saint-Chamond, Франция</span>": "",
+    "Conte Games Studio е независимо студио за игри в Сен Шамон, Франция": "Conte Games Studio разработва и издава мобилни игри",
+    "Conte Games Studio — независимо студио, основано от Anthony в Сен Шамон, Франция": "Anthony основава Conte Games Studio"
+  },
+  "hr": {
+    "Sa sjedištem u gradu Saint-Chamond u Francuskoj, Conte Games Studio stvara originalne igre i digitalna iskustva za sve.": "Conte Games Studio stvara originalne igre i digitalna iskustva za sve.",
+    "<span>Saint-Chamond, Francuska</span>": ""
+  },
+  "sl": {
+    "Conte Games Studio iz kraja Saint-Chamond v Franciji ustvarja izvirne igre in digitalne izkušnje za vse.": "Conte Games Studio ustvarja izvirne igre in digitalne izkušnje za vse.",
+    "<span>Saint-Chamond, Francija</span>": ""
+  },
+  "lt": {
+    "Conte Games Studio, įsikūrusi Saint-Chamond mieste Prancūzijoje, kuria originalius žaidimus ir skaitmenines patirtis visiems.": "Conte Games Studio kuria originalius žaidimus ir skaitmenines patirtis visiems.",
+    "<span>Saint-Chamond, Prancūzija</span>": ""
+  },
+  "lv": {
+    "Conte Games Studio atrodas Saint-Chamond pilsētā Francijā un rada oriģinālas spēles un digitālas pieredzes ikvienam.": "Conte Games Studio rada oriģinālas spēles un digitālas pieredzes ikvienam.",
+    "<span>Saint-Chamond, Francija</span>": "",
+    "Conte Games Studio ir neatkarīga spēļu studija Sentšamonā (Saint-Chamond), Francijā": "Conte Games Studio izstrādā un izdod mobilās spēles",
+    "Conte Games Studio — neatkarīga studija, ko Sentšamonā, Francijā, dibināja Anthony": "Studiju Conte Games Studio dibināja Anthony"
+  },
+  "et": {
+    "Prantsusmaal Saint-Chamond'is asuv Conte Games Studio loob originaalseid mänge ja digitaalseid elamusi kõigile.": "Conte Games Studio loob originaalseid mänge ja digitaalseid elamusi kõigile.",
+    "<span>Saint-Chamond, Prantsusmaa</span>": ""
+  },
+  "ca": {
+    "Amb seu a Saint-Chamond, França, Conte Games Studio crea jocs originals i experiències digitals per a tothom.": "Conte Games Studio crea jocs originals i experiències digitals per a tothom.",
+    "<span>Saint-Chamond, França</span>": ""
+  },
+  "is": {
+    "Conte Games Studio er staðsett í Saint-Chamond í Frakklandi og skapar frumlega leiki og stafræna upplifun fyrir alla.": "Conte Games Studio skapar frumlega leiki og stafræna upplifun fyrir alla.",
+    "<span>Saint-Chamond, Frakkland</span>": ""
+  },
+  "sr": {
+    "Conte Games Studio, са седиштем у граду Saint-Chamond у Француској, ствара оригиналне игре и дигитална искуства за све.": "Conte Games Studio ствара оригиналне игре и дигитална искуства за све.",
+    "<span>Saint-Chamond, Француска</span>": ""
+  },
+  "fil": {
+    "Nakabase sa Saint-Chamond, France, lumilikha ang Conte Games Studio ng mga orihinal na laro at digital na karanasan para sa lahat.": "Lumilikha ang Conte Games Studio ng mga orihinal na laro at digital na karanasan para sa lahat.",
+    "<span>Saint-Chamond, France</span>": ""
+  },
+  "af": {
+    "Conte Games Studio, gevestig in Saint-Chamond, Frankryk, skep oorspronklike speletjies en digitale ervarings vir almal.": "Conte Games Studio skep oorspronklike speletjies en digitale ervarings vir almal.",
+    "<span>Saint-Chamond, Frankryk</span>": ""
+  },
+  "sw": {
+    "Conte Games Studio, iliyoko Saint-Chamond, Ufaransa, inaunda michezo asili na uzoefu wa kidijitali kwa kila mtu.": "Conte Games Studio inaunda michezo asili na uzoefu wa kidijitali kwa kila mtu.",
+    "<span>Saint-Chamond, Ufaransa</span>": ""
+  },
+  "bn": {
+    "ফ্রান্সের Saint-Chamond-এ অবস্থিত Conte Games Studio সবার জন্য মৌলিক গেম ও ডিজিটাল অভিজ্ঞতা তৈরি করে।": "Conte Games Studio সবার জন্য মৌলিক গেম ও ডিজিটাল অভিজ্ঞতা তৈরি করে।",
+    "<span>Saint-Chamond, ফ্রান্স</span>": ""
+  },
+  "ta": {
+    "பிரான்ஸின் Saint-Chamond-ஐத் தளமாகக் கொண்ட Conte Games Studio, அனைவருக்குமான அசல் கேம்களையும் டிஜிட்டல் அனுபவங்களையும் உருவாக்குகிறது.": "Conte Games Studio, அனைவருக்குமான அசல் கேம்களையும் டிஜிட்டல் அனுபவங்களையும் உருவாக்குகிறது.",
+    "<span>Saint-Chamond, பிரான்ஸ்</span>": "",
+    "Conte Games Studio என்பது பிரான்சின் செயின்ட்-ஷாமோன் நகரில் உள்ள ஒரு சுயாதீன கேம் ஸ்டுடியோ": "Conte Games Studio ஒரு கேம் ஸ்டுடியோ",
+    "Conte Games Studio, பிரான்சின் செயின்ட்-ஷாமோனில் Anthony தொடங்கிய ஒரு சுயாதீன ஸ்டுடியோ": "Conte Games Studio நிறுவனத்தை Anthony தொடங்கினார்"
+  },
+  "kk": {
+    "Франциядағы Saint-Chamond қаласында орналасқан Conte Games Studio барлығына арналған төл ойындар мен цифрлық тәжірибелер жасайды.": "Conte Games Studio барлығына арналған төл ойындар мен цифрлық тәжірибелер жасайды.",
+    "<span>Saint-Chamond, Франция</span>": "",
+    "Conte Games Studio — Франциядағы Сен-Шамон қаласында орналасқан тәуелсіз ойын студиясы": "Conte Games Studio — ойын студиясы",
+    "Conte Games Studio — Францияның Сен-Шамон қаласында Anthony негізін қалаған тәуелсіз студия": "Conte Games Studio студиясының негізін Anthony қалаған"
+  },
+  "ka": {
+    "Conte Games Studio, რომელიც საფრანგეთში, Saint-Chamond-შია, ქმნის ორიგინალურ თამაშებსა და ციფრულ გამოცდილებას ყველასთვის.": "Conte Games Studio ქმნის ორიგინალურ თამაშებსა და ციფრულ გამოცდილებას ყველასთვის.",
+    "<span>Saint-Chamond, საფრანგეთი</span>": "",
+    "Conte Games Studio არის დამოუკიდებელი სათამაშო სტუდია საფრანგეთის ქალაქ სენ-შამონში": "Conte Games Studio თამაშების სტუდიაა",
+    "Conte Games Studio, დამოუკიდებელი სტუდია, რომელიც Anthony-მ დააარსა საფრანგეთში, სენ-შამონში": "Conte Games Studio დააარსა Anthony-მ"
+  },
+  "az": {
+    "Fransanın Saint-Chamond şəhərində yerləşən Conte Games Studio hər kəs üçün orijinal oyunlar və rəqəmsal təcrübələr yaradır.": "Conte Games Studio hər kəs üçün orijinal oyunlar və rəqəmsal təcrübələr yaradır.",
+    "<span>Saint-Chamond, Fransa</span>": "",
+    "Conte Games Studio Fransanın Sen-Şamon şəhərində yerləşən müstəqil oyun studiyasıdır": "Conte Games Studio oyun studiyasıdır",
+    "Conte Games Studio — Anthony tərəfindən Fransanın Sen-Şamon şəhərində qurulmuş müstəqil studiya": "Conte Games Studio studiyasını Anthony yaradıb"
+  },
+  "sq": {
+    "Me seli në Saint-Chamond, Francë, Conte Games Studio krijon lojëra origjinale dhe përvoja dixhitale për të gjithë.": "Conte Games Studio krijon lojëra origjinale dhe përvoja dixhitale për të gjithë.",
+    "<span>Saint-Chamond, Francë</span>": "",
+    "Conte Games Studio është një studio e pavarur lojërash në Saint-Chamond, Francë": "Conte Games Studio është një studio lojërash",
+    "Conte Games Studio, një studio e pavarur e themeluar nga Anthony në Saint-Chamond, Francë": "Anthony themeloi Conte Games Studio"
+  },
+  "mk": {
+    "Со седиште во Saint-Chamond, Франција, Conte Games Studio создава оригинални игри и дигитални доживувања за сите.": "Conte Games Studio создава оригинални игри и дигитални доживувања за сите.",
+    "<span>Saint-Chamond, Франција</span>": ""
+  },
+  "hy": {
+    "Ֆրանսիայի Saint-Chamond քաղաքում գտնվող Conte Games Studio-ն ստեղծում է օրիգինալ խաղեր և թվային փորձառություններ բոլորի համար։": "Conte Games Studio-ն ստեղծում է օրիգինալ խաղեր և թվային փորձառություններ բոլորի համար։",
+    "<span>Saint-Chamond, Ֆրանսիա</span>": ""
+  },
+  "uz": {
+    "Fransiyaning Saint-Chamond shahrida joylashgan Conte Games Studio hamma uchun original oʻyinlar va raqamli tajribalar yaratadi.": "Conte Games Studio hamma uchun original oʻyinlar va raqamli tajribalar yaratadi.",
+    "<span>Saint-Chamond, Fransiya</span>": "",
+    "Conte Games Studio — Fransiyaning Sen-Shamon shahridagi mustaqil oʻyin studiyasi": "Conte Games Studio — oʻyin studiyasi",
+    "Conte Games Studio — Fransiyaning Sen-Shamon shahrida Anthony tomonidan asos solingan mustaqil studiya": "Conte Games Studio studiyasiga Anthony asos solgan"
+  },
+  "gl": {
+    "Con sede en Saint-Chamond, Francia, Conte Games Studio crea xogos orixinais e experiencias dixitais para todo o mundo.": "Conte Games Studio crea xogos orixinais e experiencias dixitais para todo o mundo.",
+    "<span>Saint-Chamond, Francia</span>": ""
+  },
+  "eu": {
+    "Saint-Chamonden (Frantzia) kokatuta, Conte Games Studio-k joko originalak eta esperientzia digitalak sortzen ditu guztiontzat.": "Conte Games Studio-k joko originalak eta esperientzia digitalak sortzen ditu guztiontzat.",
+    "<span>Saint-Chamond, Frantzia</span>": ""
+  },
+  "mr": {
+    "Saint-Chamond, फ्रान्स येथे असलेला Conte Games Studio सर्वांसाठी मूळ गेम्स आणि डिजिटल अनुभव तयार करतो.": "Conte Games Studio सर्वांसाठी मूळ गेम्स आणि डिजिटल अनुभव तयार करतो.",
+    "<span>Saint-Chamond, फ्रान्स</span>": "",
+    "Conte Games Studio हा फ्रान्समधील सेंट-शामॉन येथील एक स्वतंत्र गेम स्टुडिओ आहे": "Conte Games Studio हा गेम स्टुडिओ आहे",
+    "Conte Games Studio, फ्रान्समधील सेंट-शामॉन येथे Anthony यांनी सुरू केलेला एक स्वतंत्र स्टुडिओ": "Anthony यांनी Conte Games Studio ची स्थापना केली"
+  },
+  "te": {
+    "ఫ్రాన్స్‌లోని Saint-Chamondలో ఉన్న Conte Games Studio అందరి కోసం ఒరిజినల్ గేమ్‌లు మరియు డిజిటల్ అనుభవాలను సృష్టిస్తుంది.": "Conte Games Studio అందరి కోసం ఒరిజినల్ గేమ్‌లు మరియు డిజిటల్ అనుభవాలను సృష్టిస్తుంది.",
+    "<span>Saint-Chamond, ఫ్రాన్స్</span>": ""
+  },
+  "ne": {
+    "फ्रान्सको Saint-Chamond मा रहेको Conte Games Studio ले सबैका लागि मौलिक गेमहरू र डिजिटल अनुभवहरू सिर्जना गर्छ।": "Conte Games Studio ले सबैका लागि मौलिक गेमहरू र डिजिटल अनुभवहरू सिर्जना गर्छ।",
+    "<span>Saint-Chamond, फ्रान्स</span>": ""
+  },
+  "si": {
+    "ප්‍රංශයේ Saint-Chamond හි පිහිටි Conte Games Studio සැම දෙනාටම මුල් ක්‍රීඩා සහ ඩිජිටල් අත්දැකීම් නිර්මාණය කරයි.": "Conte Games Studio සැම දෙනාටම මුල් ක්‍රීඩා සහ ඩිජිටල් අත්දැකීම් නිර්මාණය කරයි.",
+    "<span>Saint-Chamond, ප්‍රංශය</span>": ""
+  },
+  "pa": {
+    "ਫ਼ਰਾਂਸ ਦੇ Saint-Chamond ਵਿੱਚ ਸਥਿਤ Conte Games Studio ਹਰ ਕਿਸੇ ਲਈ ਮੌਲਿਕ ਗੇਮਾਂ ਅਤੇ ਡਿਜੀਟਲ ਅਨੁਭਵ ਬਣਾਉਂਦਾ ਹੈ।": "Conte Games Studio ਹਰ ਕਿਸੇ ਲਈ ਮੌਲਿਕ ਗੇਮਾਂ ਅਤੇ ਡਿਜੀਟਲ ਅਨੁਭਵ ਬਣਾਉਂਦਾ ਹੈ।",
+    "<span>Saint-Chamond, ਫ਼ਰਾਂਸ</span>": ""
+  },
+  "gu": {
+    "ફ્રાન્સના Saint-Chamondમાં આવેલો Conte Games Studio સૌના માટે મૌલિક ગેમ્સ અને ડિજિટલ અનુભવો બનાવે છે.": "Conte Games Studio સૌના માટે મૌલિક ગેમ્સ અને ડિજિટલ અનુભવો બનાવે છે.",
+    "<span>Saint-Chamond, ફ્રાન્સ</span>": ""
+  },
+  "kn": {
+    "ಫ್ರಾನ್ಸ್‌ನ Saint-Chamond ನಲ್ಲಿರುವ Conte Games Studio ಎಲ್ಲರಿಗಾಗಿ ಮೂಲ ಆಟಗಳು ಮತ್ತು ಡಿಜಿಟಲ್ ಅನುಭವಗಳನ್ನು ರಚಿಸುತ್ತದೆ.": "Conte Games Studio ಎಲ್ಲರಿಗಾಗಿ ಮೂಲ ಆಟಗಳು ಮತ್ತು ಡಿಜಿಟಲ್ ಅನುಭವಗಳನ್ನು ರಚಿಸುತ್ತದೆ.",
+    "<span>Saint-Chamond, ಫ್ರಾನ್ಸ್</span>": ""
+  },
+  "ml": {
+    "ഫ്രാൻസിലെ Saint-Chamond ആസ്ഥാനമായ Conte Games Studio എല്ലാവർക്കുമായി മൗലികമായ ഗെയിമുകളും ഡിജിറ്റൽ അനുഭവങ്ങളും സൃഷ്ടിക്കുന്നു.": "Conte Games Studio എല്ലാവർക്കുമായി മൗലികമായ ഗെയിമുകളും ഡിജിറ്റൽ അനുഭവങ്ങളും സൃഷ്ടിക്കുന്നു.",
+    "<span>Saint-Chamond, ഫ്രാൻസ്</span>": ""
+  },
+  "km": {
+    "មានមូលដ្ឋាននៅ Saint-Chamond ប្រទេសបារាំង Conte Games Studio បង្កើតហ្គេម និងបទពិសោធន៍ឌីជីថលដើមសម្រាប់មនុស្សគ្រប់គ្នា។": "Conte Games Studio បង្កើតហ្គេម និងបទពិសោធន៍ឌីជីថលដើមសម្រាប់មនុស្សគ្រប់គ្នា។",
+    "<span>Saint-Chamond ប្រទេសបារាំង</span>": "",
+    "Conte Games Studio គឺជាស្ទូឌីយោហ្គេមឯករាជ្យនៅទីក្រុង Saint-Chamond ប្រទេសបារាំង": "Conte Games Studio គឺជាស្ទូឌីយោហ្គេម",
+    "Conte Games Studio ស្ទូឌីយោឯករាជ្យដែលបង្កើតឡើងដោយ Anthony នៅ Saint-Chamond ប្រទេសបារាំង": "Anthony បានបង្កើត Conte Games Studio"
+  },
+  "lo": {
+    "ຕັ້ງຢູ່ທີ່ Saint-Chamond ປະເທດຝຣັ່ງ, Conte Games Studio ສ້າງເກມ ແລະ ປະສົບການດິຈິຕອນທີ່ເປັນຕົ້ນສະບັບສຳລັບທຸກຄົນ.": "Conte Games Studio ສ້າງເກມ ແລະ ປະສົບການດິຈິຕອນທີ່ເປັນຕົ້ນສະບັບສຳລັບທຸກຄົນ.",
+    "<span>Saint-Chamond, ຝຣັ່ງ</span>": "",
+    "Conte Games Studio ແມ່ນສະຕູດິໂອເກມອິດສະຫຼະຢູ່ເມືອງ Saint-Chamond ປະເທດຝຣັ່ງ": "Conte Games Studio ແມ່ນສະຕູດິໂອເກມ",
+    "Conte Games Studio, ສະຕູດິໂອອິດສະຫຼະທີ່ກໍ່ຕັ້ງໂດຍ Anthony ທີ່ເມືອງ Saint-Chamond ປະເທດຝຣັ່ງ": "Anthony ເປັນຜູ້ກໍ່ຕັ້ງ Conte Games Studio"
+  },
+  "my": {
+    "ပြင်သစ်နိုင်ငံ Saint-Chamond တွင် အခြေစိုက်သော Conte Games Studio သည် လူတိုင်းအတွက် မူရင်းဂိမ်းများနှင့် ဒစ်ဂျစ်တယ် အတွေ့အကြုံများကို ဖန်တီးပါသည်။": "Conte Games Studio သည် လူတိုင်းအတွက် မူရင်းဂိမ်းများနှင့် ဒစ်ဂျစ်တယ် အတွေ့အကြုံများကို ဖန်တီးပါသည်။",
+    "<span>Saint-Chamond၊ ပြင်သစ်</span>": "",
+    "Conte Games Studio သည် ပြင်သစ်နိုင်ငံ Saint-Chamond မြို့ရှိ လွတ်လပ်သော ဂိမ်းစတူဒီယို ဖြစ်သည်": "Conte Games Studio သည် ဂိမ်းစတူဒီယို ဖြစ်သည်",
+    "ပြင်သစ်နိုင်ငံ Saint-Chamond တွင် Anthony တည်ထောင်ခဲ့သော လွတ်လပ်သော စတူဒီယို Conte Games Studio ဖြစ်သည်": "Conte Games Studio ကို Anthony က တည်ထောင်ခဲ့သည်"
+  },
+  "mn": {
+    "Францын Saint-Chamond хотод төвтэй Conte Games Studio нь хүн бүрт зориулсан өвөрмөц тоглоом, дижитал туршлага бүтээдэг.": "Conte Games Studio нь хүн бүрт зориулсан өвөрмөц тоглоом, дижитал туршлага бүтээдэг.",
+    "<span>Saint-Chamond, Франц</span>": "",
+    "Conte Games Studio бол Францын Сен-Шамон хотод байдаг бие даасан тоглоомын студи юм": "Conte Games Studio бол тоглоомын студи юм",
+    "Францын Сен-Шамон хотод Anthony-ийн үүсгэн байгуулсан бие даасан студи Conte Games Studio": "Conte Games Studio студийг Anthony үүсгэн байгуулсан"
+  },
+  "am": {
+    "በፈረንሳይ Saint-Chamond የሚገኘው Conte Games Studio ለሁሉም ሰው ኦሪጅናል ጨዋታዎችን እና ዲጂታል ተሞክሮዎችን ይፈጥራል።": "Conte Games Studio ለሁሉም ሰው ኦሪጅናል ጨዋታዎችን እና ዲጂታል ተሞክሮዎችን ይፈጥራል።",
+    "<span>Saint-Chamond፣ ፈረንሳይ</span>": ""
+  },
+  "cy": {
+    "Wedi’i lleoli yn Saint-Chamond, Ffrainc, mae Conte Games Studio yn creu gemau gwreiddiol a phrofiadau digidol i bawb.": "Mae Conte Games Studio yn creu gemau gwreiddiol a phrofiadau digidol i bawb.",
+    "<span>Saint-Chamond, Ffrainc</span>": ""
+  },
+  "fa": {
+    "استودیوی Conte Games Studio که در Saint-Chamond فرانسه قرار دارد، بازی‌ها و تجربه‌های دیجیتال اورژینال برای همه می‌سازد.": "استودیوی Conte Games Studio بازی‌ها و تجربه‌های دیجیتال اورژینال برای همه می‌سازد.",
+    "<span>Saint-Chamond، فرانسه</span>": "",
+    "<bdi>Conte Games Studio</bdi> یک استودیوی مستقل بازی‌سازی در شهر سن‌شامون فرانسه است": "<bdi>Conte Games Studio</bdi> یک استودیوی بازی‌سازی است",
+    "<bdi>Conte Games Studio</bdi>، استودیویی مستقل که <bdi>Anthony</bdi> در سن‌شامون فرانسه راه‌اندازی کرده است": "<bdi>Anthony</bdi> استودیوی <bdi>Conte Games Studio</bdi> را تأسیس کرده است"
+  },
+  "ur": {
+    "فرانس کے شہر Saint-Chamond میں قائم Conte Games Studio سب کے لیے اصلی گیمز اور ڈیجیٹل تجربات تخلیق کرتا ہے۔": "Conte Games Studio سب کے لیے اصلی گیمز اور ڈیجیٹل تجربات تخلیق کرتا ہے۔",
+    "<span>Saint-Chamond، فرانس</span>": ""
+  },
+  "ga": {
+    "Cruthaíonn Conte Games Studio, atá lonnaithe i Saint-Chamond na Fraince, cluichí bunaidh agus eispéiris dhigiteacha do chách.": "Cruthaíonn Conte Games Studio cluichí bunaidh agus eispéiris dhigiteacha do chách.",
+    "<span>Saint-Chamond, An Fhrainc</span>": ""
+  },
+  "mt": {
+    "Conte Games Studio, ibbażat f'Saint-Chamond, Franza, joħloq logħob oriġinali u esperjenzi diġitali għal kulħadd.": "Conte Games Studio joħloq logħob oriġinali u esperjenzi diġitali għal kulħadd.",
+    "<span>Saint-Chamond, Franza</span>": ""
+  },
+  "lb": {
+    "Conte Games Studio ass zu Saint-Chamond a Frankräich doheem a mécht originell Spiller an digital Erfahrungen fir jiddereen.": "Conte Games Studio mécht originell Spiller an digital Erfahrungen fir jiddereen.",
+    "<span>Saint-Chamond, Frankräich</span>": ""
+  },
+  "be": {
+    "Conte Games Studio са Saint-Chamond (Францыя) стварае арыгінальныя гульні і лічбавыя праекты для ўсіх.": "Conte Games Studio стварае арыгінальныя гульні і лічбавыя праекты для ўсіх.",
+    "<span>Saint-Chamond, Францыя</span>": ""
+  },
+  "jv": {
+    "Adhedhasar ing Saint-Chamond, Prancis, Conte Games Studio nggawe game lan pengalaman digital orisinal kanggo kabeh wong.": "Conte Games Studio nggawe game lan pengalaman digital orisinal kanggo kabeh wong.",
+    "<span>Saint-Chamond, Prancis</span>": ""
+  },
+  "zu": {
+    "Esebenza eSaint-Chamond, eFrance, i-Conte Games Studio idala imidlalo yantlandolo nezipho zedijithali kuwo wonke umuntu.": "I-Conte Games Studio idala imidlalo yantlandolo nezipho zedijithali kuwo wonke umuntu.",
+    "<span>Saint-Chamond, eFrance</span>": ""
+  },
+  "ha": {
+    "A Saint-Chamond, Faransa, Conte Games Studio yana ƙirƙirar wasanni na asali da abubuwan dijital ga kowa da kowa.": "Conte Games Studio yana ƙirƙirar wasanni na asali da abubuwan dijital ga kowa da kowa.",
+    "<span>Saint-Chamond, Faransa</span>": ""
+  },
+  "so": {
+    "Conte Games Studio, oo fadhigeedu yahay Saint-Chamond, Faransa, waxay abuurtaa ciyaaro asal ah iyo waayo-aragnimo dhijitaal ah qof walba.": "Conte Games Studio waxay abuurtaa ciyaaro asal ah iyo waayo-aragnimo dhijitaal ah qof walba.",
+    "<span>Saint-Chamond, Faransa</span>": ""
+  },
+  "tg": {
+    "Conte Games Studio дар Saint-Chamond, Фаронса ҷойгир аст ва бозиҳои аслӣ ва таҷрибаҳои рақамиро барои ҳама эҷод мекунад.": "Conte Games Studio бозиҳои аслӣ ва таҷрибаҳои рақамиро барои ҳама эҷод мекунад.",
+    "<span>Saint-Chamond, Фаронса</span>": "",
+    "Conte Games Studio як студияи мустақили бозисозӣ дар шаҳри Сен-Шамони Фаронса аст": "Conte Games Studio студияи бозисозӣ аст",
+    "Conte Games Studio, студияи мустақиле, ки Anthony дар Сен-Шамони Фаронса таъсис додааст": "Студияи Conte Games Studio-ро Anthony таъсис додааст"
+  },
+  "ky": {
+    "Франциянын Saint-Chamond шаарында жайгашкан Conte Games Studio бардыгы үчүн оригиналдуу оюндарды жана санариптик тажрыйбаларды жаратат.": "Conte Games Studio бардыгы үчүн оригиналдуу оюндарды жана санариптик тажрыйбаларды жаратат.",
+    "<span>Saint-Chamond, Франция</span>": "",
+    "Conte Games Studio — Франциянын Сен-Шамон шаарындагы көз карандысыз оюн студиясы": "Conte Games Studio — оюн студиясы",
+    "Conte Games Studio — Anthony Франциянын Сен-Шамон шаарында негиздеген көз карандысыз студия": "Conte Games Studio студиясын Anthony негиздеген"
+  },
+  "tk": {
+    "Fransiýanyň Saint-Chamond şäherinde ýerleşýän Conte Games Studio hemmeler üçin özboluşly oýunlary we sanly tejribeleri döredýär.": "Conte Games Studio hemmeler üçin özboluşly oýunlary we sanly tejribeleri döredýär.",
+    "<span>Saint-Chamond, Fransiýa</span>": "",
+    "Conte Games Studio Fransiýanyň Sen-Şamon şäherindäki garaşsyz oýun studiýasydyr": "Conte Games Studio oýun studiýasydyr",
+    "Conte Games Studio, Anthony tarapyndan Fransiýanyň Sen-Şamon şäherinde esaslandyrylan garaşsyz studiýa": "Conte Games Studio studiýasyny Anthony esaslandyrdy"
+  },
+  "ku": {
+    "Conte Games Studio ku li Saint-Chamond a Fransayê ye, ji bo her kesî lîstik û ezmûnên dîjîtal ên taybet çêdike.": "Conte Games Studio ji bo her kesî lîstik û ezmûnên dîjîtal ên taybet çêdike.",
+    "<span>Saint-Chamond, Fransa</span>": ""
+  },
+  "yo": {
+    "Láti Saint-Chamond ní Faransé, Conte Games Studio ń ṣẹ̀dá àwọn eré àti ìrírí orí ẹ̀rọ ayárabíàṣá àkọ́kọ́ fún gbogbo ènìyàn.": "Conte Games Studio ń ṣẹ̀dá àwọn eré àti ìrírí orí ẹ̀rọ ayárabíàṣá àkọ́kọ́ fún gbogbo ènìyàn.",
+    "<span>Saint-Chamond, Faransé</span>": ""
+  },
+  "ig": {
+    "Site na Saint-Chamond, France, Conte Games Studio na-emepụta egwuregwu mbụ na ahụmịhe dijitalụ maka mmadụ niile.": "Conte Games Studio na-emepụta egwuregwu mbụ na ahụmịhe dijitalụ maka mmadụ niile.",
+    "<span>Saint-Chamond, France</span>": ""
+  },
+  "mg": {
+    "Any Saint-Chamond, Frantsa, ny Conte Games Studio dia mamorona lalao tany am-boalohany sy traikefa nomerika ho an'ny rehetra.": "Ny Conte Games Studio dia mamorona lalao tany am-boalohany sy traikefa nomerika ho an'ny rehetra.",
+    "<span>Saint-Chamond, Frantsa</span>": "",
+    "Conte Games Studio dia studio lalao tsy miankina any Saint-Chamond, any Frantsa": "Conte Games Studio dia studio lalao",
+    "Conte Games Studio, studio tsy miankina naorin'i Anthony tao Saint-Chamond, any Frantsa": "I Anthony no nanorina ny Conte Games Studio"
+  },
+  "sn": {
+    "Iri paSaint-Chamond, France, Conte Games Studio inogadzira mitambo yepakutanga neruzivo rwedhijitari rwevose.": "Conte Games Studio inogadzira mitambo yepakutanga neruzivo rwedhijitari rwevose.",
+    "<span>Saint-Chamond, France</span>": "",
+    "Conte Games Studio istudio yemitambo yakazvimiririra iri muSaint-Chamond, kuFrance": "Conte Games Studio istudio yemitambo",
+    "Conte Games Studio, studio yakazvimiririra yakavambwa naAnthony muSaint-Chamond, kuFrance": "Anthony ndiye akavamba Conte Games Studio"
+  },
+  "xh": {
+    "Ukususela eSaint-Chamond, eFransi, i-Conte Games Studio idala imidlalo yantlandlolo namava edijithali kumntu wonke.": "I-Conte Games Studio idala imidlalo yantlandlolo namava edijithali kumntu wonke.",
+    "<span>Saint-Chamond, eFransi</span>": ""
+  },
+  "ny": {
+    "Wochokera ku Saint-Chamond, France, Conte Games Studio imapanga masewera atsopano ndi zinthu za digito za aliyense.": "Conte Games Studio imapanga masewera atsopano ndi zinthu za digito za aliyense.",
+    "<span>Saint-Chamond, France</span>": ""
+  },
+  "ceb": {
+    "Nahimutang sa Saint-Chamond, Pransya, ang Conte Games Studio naghimo og orihinal nga mga dula ug digital nga kasinatian alang sa tanan.": "Ang Conte Games Studio naghimo og orihinal nga mga dula ug digital nga kasinatian alang sa tanan.",
+    "<span>Saint-Chamond, Pransya</span>": ""
+  },
+  "ht": {
+    "Baze Saint-Chamond, nan Frans, Conte Games Studio kreye jwèt orijinal ak eksperyans dijital pou tout moun.": "Conte Games Studio kreye jwèt orijinal ak eksperyans dijital pou tout moun.",
+    "<span>Saint-Chamond, Frans</span>": "",
+    "Conte Games Studio se yon estidyo jwèt endepandan ki baze nan Saint-Chamond, an Frans": "Conte Games Studio se yon estidyo jwèt",
+    "Conte Games Studio, yon estidyo endepandan Anthony fonde nan Saint-Chamond, an Frans": "Se Anthony ki fonde Conte Games Studio"
+  },
+  "mi": {
+    "Kei Saint-Chamond, Wīwī te tūnga o Conte Games Studio, e waihanga ana i ngā kēmu taketake me ngā wheako matihiko mō te katoa.": "Ka waihanga a Conte Games Studio i ngā kēmu taketake me ngā wheako matihiko mō te katoa.",
+    "<span>Saint-Chamond, Wīwī</span>": ""
+  },
+  "sm": {
+    "E nofo i Saint-Chamond, Farani, ma e fatuina e Conte Games Studio ni ta'aloga mua ma ni ofoofogia fa'akomepiuta mo tagata uma.": "E fatuina e Conte Games Studio ni ta'aloga mua ma ni ofoofogia fa'akomepiuta mo tagata uma.",
+    "<span>Saint-Chamond, Farani</span>": ""
+  },
+  "st": {
+    "Conte Games Studio e Saint-Chamond, Fora, e etsa lipapali tsa mantlha le boiphihlelo ba dijithale bakeng sa bohle.": "Conte Games Studio e etsa lipapali tsa mantlha le boiphihlelo ba dijithale bakeng sa bohle.",
+    "<span>Saint-Chamond, Fora</span>": ""
+  },
+  "rw": {
+    "Conte Games Studio, ifite icyicaro i Saint-Chamond mu Bufaransa, ikora imikino y'umwimerere n'ibikorwa bya digitale kuri buri wese.": "Conte Games Studio ikora imikino y'umwimerere n'ibikorwa bya digitale kuri buri wese.",
+    "<span>Saint-Chamond, Ubufaransa</span>": "",
+    "Conte Games Studio ni studio y'imikino yigenga iri i Saint-Chamond, mu Bufaransa": "Conte Games Studio ni studio y'imikino",
+    "Conte Games Studio, studio yigenga yashinzwe na Anthony i Saint-Chamond, mu Bufaransa": "Conte Games Studio yashinzwe na Anthony"
+  },
+  "om": {
+    "Conte Games Studio, Saint-Chamond, Faransaay keessatti argamu, taphoota ka'umsaa fi muuxannoo dijitaalaa nama hundaaf ta'u hojjeta.": "Conte Games Studio taphoota ka'umsaa fi muuxannoo dijitaalaa nama hundaaf ta'u hojjeta.",
+    "<span>Saint-Chamond, Faransaay</span>": "",
+    "Conte Games Studio istuudiyoo taphaa walabaa magaalaa Saint-Chamond, Faransaay keessatti argamuudha": "Conte Games Studio istuudiyoo taphaati",
+    "Conte Games Studio, istuudiyoo walabaa Anthony Saint-Chamond, Faransaay keessatti hundeesse": "Conte Games Studio kan hundeesse Anthony dha"
+  },
+  "ti": {
+    "ኣብ Saint-Chamond ፈረንሳ ዝቕመጥ Conte Games Studio፣ ንኹሉ ሰብ ዝኸውን ጥንቲ ጸወታታትን ዲጂታላዊ ተሞክሮታትን የፍጥር።": "Conte Games Studio፣ ንኹሉ ሰብ ዝኸውን ጥንቲ ጸወታታትን ዲጂታላዊ ተሞክሮታትን የፍጥር።",
+    "<span>Saint-Chamond፣ ፈረንሳ</span>": ""
+  },
+  "eo": {
+    "Sidante en Saint-Chamond, Francio, Conte Games Studio kreas originalajn ludojn kaj ciferecajn travivaĵojn por ĉiuj.": "Conte Games Studio kreas originalajn ludojn kaj ciferecajn travivaĵojn por ĉiuj.",
+    "<span>Saint-Chamond, Francio</span>": ""
+  },
+  "co": {
+    "Stabilita in Saint-Chamond, in Francia, Conte Games Studio crea ghjochi uriginali è sperienze digitale per tutti.": "Conte Games Studio crea ghjochi uriginali è sperienze digitale per tutti.",
+    "<span>Saint-Chamond, Francia</span>": ""
+  },
+  "as": {
+    "ফ্ৰান্সৰ Saint-Chamond ত থকা Conte Games Studio এ সকলোৰে বাবে মৌলিক গেম আৰু ডিজিটেল অভিজ্ঞতা সৃষ্টি কৰে।": "Conte Games Studio এ সকলোৰে বাবে মৌলিক গেম আৰু ডিজিটেল অভিজ্ঞতা সৃষ্টি কৰে।",
+    "<span>Saint-Chamond, ফ্ৰান্স</span>": ""
+  },
+  "or": {
+    "ଫ୍ରାନ୍ସର Saint-Chamond ରେ ଅବସ୍ଥିତ Conte Games Studio ସମସ୍ତଙ୍କ ପାଇଁ ମୌଳିକ ଗେମ୍ ଏବଂ ଡିଜିଟାଲ୍ ଅନୁଭୂତି ସୃଷ୍ଟି କରେ।": "Conte Games Studio ସମସ୍ତଙ୍କ ପାଇଁ ମୌଳିକ ଗେମ୍ ଏବଂ ଡିଜିଟାଲ୍ ଅନୁଭୂତି ସୃଷ୍ଟି କରେ।",
+    "<span>Saint-Chamond, ଫ୍ରାନ୍ସ</span>": ""
+  },
+  "ps": {
+    "په Saint-Chamond، فرانسه کې میشته، Conte Games Studio د هرچا لپاره اصلي لوبې او ډیجیټل تجربې جوړوي.": "Conte Games Studio د هرچا لپاره اصلي لوبې او ډیجیټل تجربې جوړوي.",
+    "<span>Saint-Chamond، فرانسه</span>": ""
+  },
+  "sd": {
+    "فرانس جي Saint-Chamond ۾ قائم، Conte Games Studio هر ڪنهن لاءِ اصل گيمز ۽ ڊجيٽل تجربا ٺاهي ٿي.": "Conte Games Studio هر ڪنهن لاءِ اصل گيمز ۽ ڊجيٽل تجربا ٺاهي ٿي.",
+    "<span>Saint-Chamond، فرانس</span>": ""
+  },
+  "fy": {
+    "Conte Games Studio sit yn Saint-Chamond, Frankryk, en makket orizjinele spultsjes en digitale belibbenissen foar elkenien.": "Conte Games Studio makket orizjinele spultsjes en digitale belibbenissen foar elkenien.",
+    "<span>Saint-Chamond, Frankryk</span>": ""
+  },
+  "gd": {
+    "Stèidhichte ann an Saint-Chamond, san Fhraing, bidh Conte Games Studio a’ cruthachadh gheamannan tùsail agus eòlasan didseatach dhan h-uile duine.": "Bidh Conte Games Studio a’ cruthachadh gheamannan tùsail agus eòlasan didseatach dhan h-uile duine.",
+    "<span>Saint-Chamond, An Fhraing</span>": ""
+  },
+  "tt": {
+    "Франциянең Saint-Chamond шәһәрендә урнашкан Conte Games Studio һәркем өчен оригиналь уеннар һәм санлы тәҗрибәләр ясый.": "Conte Games Studio һәркем өчен оригиналь уеннар һәм санлы тәҗрибәләр ясый.",
+    "<span>Saint-Chamond, Франция</span>": ""
+  },
+  "ln": {
+    "Na Saint-Chamond, na Falansɛ, Conte Games Studio esalaka masano ya sika mpe makambo ya numerique mpo na bato nyonso.": "Conte Games Studio esalaka masano ya sika mpe makambo ya numerique mpo na bato nyonso.",
+    "<span>Saint-Chamond, Falansɛ</span>": ""
+  },
+  "wo": {
+    "Ci Saint-Chamond, Fraas, Conte Games Studio dafay defar game yu bees ak jaar-jaar yu numerik ngir ñépp.": "Conte Games Studio dafay defar game yu bees ak jaar-jaar yu numerik ngir ñépp.",
+    "<span>Saint-Chamond, Fraas</span>": ""
+  },
+  "ak": {
+    "Conte Games Studio a ɛwɔ Saint-Chamond, Frɛnkyeman, yɛ agorɔ foforo ne dijital nsɛm ma obiara.": "Conte Games Studio yɛ agorɔ foforo ne dijital nsɛm ma obiara.",
+    "<span>Saint-Chamond, Frɛnkyeman</span>": "",
+    "Conte Games Studio yɛ agorɔ studio a ɛyɛ ne ho nkutoo wɔ Saint-Chamond, Frɛnkyeman": "Conte Games Studio yɛ agorɔ studio",
+    "Conte Games Studio, studio a ɛyɛ ne ho nkutoo a Anthony na ɔhyɛɛ ase wɔ Saint-Chamond, Frɛnkyeman": "Anthony na ɔhyɛɛ Conte Games Studio ase"
+  },
+  "bho": {
+    "फ्रांस के Saint-Chamond में बसल Conte Games Studio सबके खातिर मौलिक गेम आ डिजिटल अनुभव बनावेला।": "Conte Games Studio सबके खातिर मौलिक गेम आ डिजिटल अनुभव बनावेला।",
+    "<span>Saint-Chamond, फ्रांस</span>": ""
+  },
+  "mai": {
+    "फ्रांसक Saint-Chamond मे बसल Conte Games Studio सभक लेल मौलिक गेम आ डिजिटल अनुभव बनबैत अछि।": "Conte Games Studio सभक लेल मौलिक गेम आ डिजिटल अनुभव बनबैत अछि।",
+    "<span>Saint-Chamond, फ्रांस</span>": ""
+  },
+  "ug": {
+    "فرانسىيەنىڭ Saint-Chamond شەھىرىدە ئورۇنلاشقان Conte Games Studio ھەممەيلەن ئۈچۈن ئەسلى ئويۇنلار ۋە رەقەملىك تەجرىبىلەرنى ياسايدۇ.": "Conte Games Studio ھەممەيلەن ئۈچۈن ئەسلى ئويۇنلار ۋە رەقەملىك تەجرىبىلەرنى ياسايدۇ.",
+    "<span>Saint-Chamond، فرانسىيە</span>": ""
+  },
+  "yi": {
+    "באַזירט אין Saint-Chamond, פֿראַנקרײַך, שאַפֿט Conte Games Studio אָריגינעלע שפּילן און דיגיטאַלע איבערלעבונגען פֿאַר אַלעמען.": "Conte Games Studio שאַפֿט אָריגינעלע שפּילן און דיגיטאַלע איבערלעבונגען פֿאַר אַלעמען.",
+    "<span>Saint-Chamond, פֿראַנקרײַך</span>": ""
+  },
+  "qu": {
+    "Fransyapi Saint-Chamond llaqtapi kaq Conte Games Studio llapa runapaq ñawpaq pukllaykunata, digital rikuykunatapas ruwan.": "Conte Games Studio llapa runapaq ñawpaq pukllaykunata, digital rikuykunatapas ruwan.",
+    "<span>Saint-Chamond, Fransya</span>": ""
+  },
+  "gn": {
+    "Francia Saint-Chamond-pe Conte Games Studio ojapo mba’epu ha digital tembiapo opavavépe g̃uarã.": "Conte Games Studio ojapo mba’epu ha digital tembiapo opavavépe g̃uarã.",
+    "<span>Saint-Chamond, Francia</span>": ""
+  },
+  "tn": {
+    "Conte Games Studio e e leng kwa Saint-Chamond, Fora, e dira dipapadi tsa ntlhantlha le maitemogelo a dijithale a batho botlhe.": "Conte Games Studio e dira dipapadi tsa ntlhantlha le maitemogelo a dijithale a batho botlhe.",
+    "<span>Saint-Chamond, Fora</span>": ""
+  },
+  "lg": {
+    "Conte Games Studio, eri e Saint-Chamond mu Bufalansa, ekola emizannyo emipya n’obumanyirivu bwa digito eri buli omu.": "Conte Games Studio ekola emizannyo emipya n’obumanyirivu bwa digito eri buli omu.",
+    "<span>Saint-Chamond, Bufalansa</span>": ""
+  },
+  "bm": {
+    "Conte Games Studio be Saint-Chamond, Faransi, a be tabali kura ni nɛgɛ sɛbɛnw dilan mɔgɔ bɛɛ ye.": "Conte Games Studio bɛ tabali kura ni nɛgɛ sɛbɛnw dilan mɔgɔ bɛɛ ye.",
+    "<span>Saint-Chamond, Faransi</span>": "",
+    "Conte Games Studio ye tabali studio yɛrɛmahɔrɔnnen ye Saint-Chamond, Faransi jamana kɔnɔ": "Conte Games Studio ye tabali studio ye",
+    "Conte Games Studio, studio yɛrɛmahɔrɔnnen min sigira sen kan Anthony fɛ Saint-Chamond, Faransi jamana kɔnɔ": "Anthony ye Conte Games Studio sigi sen kan"
+  },
+  "ba": {
+    "Франциялағы Сен-Шамон ҡалаһында урынлашҡан Conte Games Studio бөтәһе өсөн дә оригиналь уйындар һәм цифрлы тәжрибә яһай.": "Conte Games Studio бөтәһе өсөн дә оригиналь уйындар һәм цифрлы тәжрибә яһай.",
+    "<span>Saint-Chamond, Франция</span>": ""
+  },
+  "ckb": {
+    "Conte Games Studio، کە لە Saint-Chamond لە فەڕەنسا ڕاگیراوە، یاریی ڕەسەن و ئەزموونی دیجیتاڵی بۆ هەمووان دروست دەکات.": "Conte Games Studio یاریی ڕەسەن و ئەزموونی دیجیتاڵی بۆ هەمووان دروست دەکات.",
+    "<span>Saint-Chamond، فەڕەنسا</span>": ""
+  },
+  "dv": {
+    "ފްރާންސްގެ Saint-Chamond ގައި ބިނާވެފައިވާ Conte Games Studio އިން ކޮންމެ އަކަށްވެސް ޖެހޭ އަސްލު ކުޅިވަރުތަކާއި ޑިޖިޓަލް ތަޖްރިބާތައް ހަދައެވެ.": "Conte Games Studio އިން ކޮންމެ އަކަށްވެސް ޖެހޭ އަސްލު ކުޅިވަރުތަކާއި ޑިޖިޓަލް ތަޖްރިބާތައް ހަދައެވެ.",
+    "<span>Saint-Chamond، ފްރާންސް</span>": ""
+  },
+  "bo": {
+    "ཧྥ་རན་སིའི་ Saint-Chamond ལ་གཞི་བཅས་པའི་ Conte Games Studio ཡིས་མི་ཚང་མར་རྒྱུ་ཡོད་པའི་ཐོག་མའི་རྩེད་མོ་དང་ཨང་ཀིའི་ཉམས་མྱོང་བཟོ་གི་ཡོད།": "Conte Games Studio ཡིས་མི་ཚང་མར་རྒྱུ་ཡོད་པའི་ཐོག་མའི་རྩེད་མོ་དང་ཨང་ཀིའི་ཉམས་མྱོང་བཟོ་གི་ཡོད།",
+    "<span>Saint-Chamond, ཧྥ་རན་སི།</span>": ""
+  },
+  "sa": {
+    "फ्रान्स्देशे Saint-Chamond इत्यत्र स्थितं Conte Games Studio सर्वेभ्यः मौलिकाः क्रीडाः अङ्कीयानुभवांश्च रचयति।": "Conte Games Studio सर्वेभ्यः मौलिकाः क्रीडाः अङ्कीयानुभवांश्च रचयति।",
+    "<span>Saint-Chamond, फ्रान्स्देशः</span>": ""
+  },
+  "fo": {
+    "Conte Games Studio, sum hevur heimstað í Saint-Chamond í Fraklandi, ger upprunalig spøl og talgild upplivingar til øll.": "Conte Games Studio ger upprunalig spøl og talgild upplivingar til øll.",
+    "<span>Saint-Chamond, Frakland</span>": ""
+  },
+  "ay": {
+    "Francia markan Saint-Chamond ukan uñstat Conte Games Studio ukax taqinitakiw machaq anatawinaka ukat digital sarnaqäwinaka luri.": "Conte Games Studio ukax taqinitakiw machaq anatawinaka ukat digital sarnaqäwinaka luri.",
+    "<span>Saint-Chamond, Francia</span>": ""
+  },
+  "kok": {
+    "फ्रान्समेरेन Saint-Chamond हांगा आधारीत, Conte Games Studio सगळ्यांखातीर मूळ गेम्स आनी डिजिटल अनुभव तयार करता.": "Conte Games Studio सगळ्यांखातीर मूळ गेम्स आनी डिजिटल अनुभव तयार करता.",
+    "<span>Saint-Chamond, फ्रान्स</span>": ""
+  },
+  "haw": {
+    "Ma Saint-Chamond, Palani, hana ʻo Conte Games Studio i nā pāʻani mua a me nā ʻike kikohoʻe no kēlā me kēia kanaka.": "Hana ʻo Conte Games Studio i nā pāʻani mua a me nā ʻike kikohoʻe no kēlā me kēia kanaka.",
+    "<span>Saint-Chamond, Palani</span>": "",
+    "He hale hana pāʻani kūʻokoʻa ʻo Conte Games Studio ma Saint-Chamond, ma Palani": "He hale hana pāʻani ʻo Conte Games Studio",
+    "Na Conte Games Studio, he hale hana kūʻokoʻa i hoʻokumu ʻia e Anthony ma Saint-Chamond, ma Palani": "Na Anthony i hoʻokumu iā Conte Games Studio"
+  },
+  "ts": {
+    "Conte Games Studio, leri nga eSaint-Chamond, Furwa, ri endla mintlangu ya ntolovelo ni swiendlo swa dijitali eka un’wana ni un’wana.": "Conte Games Studio ri endla mintlangu ya ntolovelo ni swiendlo swa dijitali eka un’wana ni un’wana.",
+    "<span>Saint-Chamond, Furwa</span>": ""
+  },
+  "ee": {
+    "Conte Games Studio, si le Saint-Chamond, Franseme, wɔa fefe gbãtɔwo kple dijitalɔ ƒe nuwɔwɔwo na amesiame.": "Conte Games Studio wɔa fefe gbãtɔwo kple dijitalɔ ƒe nuwɔwɔwo na amesiame.",
+    "<span>Saint-Chamond, Franseme</span>": ""
+  },
+  "nn": {
+    "Conte Games Studio held til i Saint-Chamond i Frankrike og lagar originale spel og digitale opplevingar for alle.": "Conte Games Studio lagar originale spel og digitale opplevingar for alle.",
+    "<span>Saint-Chamond, Frankrike</span>": ""
+  },
+  "br": {
+    "Staliet e Saint-Chamond, e Frañs, e krou Conte Games Studio c’hoarioù orin hag arnodennoù niverel evit an holl.": "Krouiñ a ra Conte Games Studio c’hoarioù orin hag arnodennoù niverel evit an holl.",
+    "<span>Saint-Chamond, Frañs</span>": ""
+  },
+  "oc": {
+    "Basat a Sant-Chamond, en França, Conte Games Studio crèa de jòcs originals e d’experiéncias numericas per tot lo monde.": "Conte Games Studio crèa de jòcs originals e d’experiéncias numericas per tot lo monde.",
+    "<span>Sant-Chamond, França</span>": ""
+  },
+  "sc": {
+    "Cun sede in Saint-Chamond, in Frantza, Conte Games Studio creat giogos originales e esperièntzias digitales pro totus.": "Conte Games Studio creat giogos originales e esperièntzias digitales pro totus.",
+    "<span>Saint-Chamond, Frantza</span>": ""
+  },
+  "rn": {
+    "Conte Games Studio, ikorera i Saint-Chamond mu Bufaransa, irema imikino y’umwimerere n’ibikorwa vya digitale vya bose.": "Conte Games Studio irema imikino y’umwimerere n’ibikorwa vya digitale vya bose.",
+    "<span>Saint-Chamond, Ubufaransa</span>": ""
+  },
+  "kg": {
+    "Conte Games Studio, ya kele na Saint-Chamond na Fwalansa, kesala bisalu ya mvimba ti bisalu ya digitale ya bantu yonso.": "Conte Games Studio kesala bisalu ya mvimba ti bisalu ya digitale ya bantu yonso.",
+    "<span>Saint-Chamond, Fwalansa</span>": ""
+  },
+  "cv": {
+    "Франци Сен-Шамон хулинче вырнаҫнӑ Conte Games Studio пурте валли оригинал вӑйӑсемпе цифра опычӗсем тӑвать.": "Conte Games Studio пурте валли оригинал вӑйӑсемпе цифра опычӗсем тӑвать.",
+    "<span>Сен-Шамон, Франци</span>": ""
+  },
+  "os": {
+    "Франци Сен-Шамоны ис Conte Games Studio, ӕмӕ алкӕмӕн аразы оригинал хъазӕнтӕ ӕмӕ цифрон ӕрмӕгтӕ.": "Conte Games Studio алкӕмӕн аразы оригинал хъазӕнтӕ ӕмӕ цифрон ӕрмӕгтӕ.",
+    "<span>Сен-Шамон, Франци</span>": ""
+  },
+  "ce": {
+    "Франци, Сен-Шамон-чохь болу Conte Games Studio-н массеран иштта ловзарш а, цифрин хӏуманаш а кхуллу.": "Conte Games Studio-н массеран иштта ловзарш а, цифрин хӏуманаш а кхуллу.",
+    "<span>Сен-Шамон, Франци</span>": ""
+  },
+  "ve": {
+    "I re Saint-Chamond, Furansi, Conte Games Studio i ita mitambo ya u thoma na zwiitwa zwa dijithali zwa vhoṱhe.": "Conte Games Studio i ita mitambo ya u thoma na zwiitwa zwa dijithali zwa vhoṱhe.",
+    "<span>Saint-Chamond, Furansi</span>": ""
+  }
+}

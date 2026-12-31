@@ -97,6 +97,26 @@ summary::after { content: "▾" }
 h1 { margin-block: 18px; font-size: clamp(3.6rem, 5.65vw, 5.15rem); line-height: 1; direction: ltr; text-align: left }
 [dir=rtl] h1 { text-align: right }
 h1 span { display: block }
+/* Titre posé sur un parchemin déroulé, bords dorés et rouleaux de bois */
+h1#studio-title {
+  position: relative; display: inline-block; padding: .32em .62em .38em; margin-inline: 22px;
+  color: #3a2010; text-shadow: 0 1px 0 rgba(255,248,230,.8);
+  background: radial-gradient(ellipse at 50% 45%, rgba(255,246,222,.55), rgba(214,178,118,.35) 78%, rgba(160,112,52,.45)),
+    url(assets/parchment-texture.webp) center / 420px auto, #ecd9b0;
+  border-block: 3px double #9a6a1c;
+  box-shadow: 0 10px 22px -8px rgba(58,32,16,.55), inset 0 0 26px rgba(120,76,28,.35);
+}
+h1#studio-title::before, h1#studio-title::after {
+  content: ""; position: absolute; top: -10px; bottom: -10px; width: 22px; border-radius: 11px;
+  background: linear-gradient(90deg, #5a3414, #b07a3a 35%, #e9c98a 50%, #9a6a1c 70%, #4a2a10);
+  box-shadow: 0 4px 8px rgba(58,32,16,.45), inset 0 0 0 1px rgba(255,230,170,.35);
+}
+.librairie { flex: none; display: inline-flex; margin-inline-start: 10px; border-radius: 10px; line-height: 0;
+  box-shadow: 0 0 0 1px #c79a45, 0 4px 10px rgba(58,32,16,.35); transition: transform .2s }
+.librairie:hover, .librairie:focus-visible { transform: translateY(-2px) rotate(-3deg) }
+.librairie img { width: 48px; height: 48px; border-radius: 10px }
+h1#studio-title::before { left: -20px }
+h1#studio-title::after { right: -20px }
 .hero-tagline { font-size: 1.22rem; color: #5a3a1e }
 .actions { margin-block: 26px }
 .actions a, .filters button, input {
@@ -301,4 +321,10 @@ output { font-size: .9rem; color: #694421; font-variant-numeric: tabular-nums }
   .catalog-head label, input { width: 100%; gap: 5px }
   .filters button { padding: 9px 10px; font-size: .86rem }
   .home-guide, .story-grid { margin-block: 30px }
+  .librairie { position: absolute; top: 9px; inset-inline-end: 10px; margin: 0 }
+  .librairie img { width: 38px; height: 38px }
+  .language-nav { margin-inline-end: 40px }
+  .site-header { padding-inline: 10px }
+  .brand { font-size: 1rem }
+  h1#studio-title { font-size: clamp(2rem, 9vw, 3rem); padding-inline: .5em }
 }
