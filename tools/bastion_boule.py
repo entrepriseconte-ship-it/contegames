@@ -42,14 +42,18 @@ def merge_texts() -> None:
 def add_card(code: str) -> None:
     path = ROOT / ("index.html" if code == "fr" else f"{code}/index.html")
     html = path.read_text(encoding="utf-8")
+    from accueil_grimoire import discover_label, save_home
+    if 'href="/grimoire.css"' in html and "<!--bastionboule-->" in html:
+        save_home(path, html, code)
+        return
     html = re.sub(r"<!--bastionboule-->.*?<!--/bastionboule-->", "", html, flags=re.S)
-    discover = re.search(r'<a class="discover" href="royaumedesmotscroises/">([^<]*)<', html).group(1)
+    discover = discover_label(html)
     assets = re.search(r'<img src="([^"]*)royaume-icone\.jpg"', html).group(1)
     card = f"<!--bastionboule-->{jn.card_html(code, GAME, discover, assets)}<!--/bastionboule-->"
     end = "<!--/jeux-novembre-->"
     if html.count(end) != 1:
         raise SystemExit(f"{path}: game cards marker not found")
-    path.write_text(html.replace(end, card + end, 1), encoding="utf-8")
+    save_home(path, html.replace(end, card + end, 1), code)
 
 
 def main() -> None:

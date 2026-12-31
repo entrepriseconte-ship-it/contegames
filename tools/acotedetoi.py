@@ -45,7 +45,8 @@ def home(code: str) -> None:
     if html.count(end) != 1:
         raise SystemExit(f"{path}: no Factoreo frame")
     html = html.replace(end, end + card, 1)
-    path.write_text(html, encoding="utf-8")
+    from accueil_grimoire import save_home
+    save_home(path, html, code)
 
 
 if __name__ == "__main__":

@@ -154,9 +154,9 @@ def build_home(code: str) -> None:
     path = ROOT / ("index.html" if code == "fr" else f"{code}/index.html")
     html = path.read_text(encoding="utf-8")
     L = T[code]
-    tpl = re.search(r'<article class="project-card dragon-panel.*?</article>', html, re.S).group(0)
-    discover = re.search(r'class="discover"[^>]*>([^<]*)<', tpl).group(1)
-    assets = re.search(r'<img src="([^"]*)royaume-icone\.jpg"', tpl).group(1)
+    from accueil_grimoire import discover_label
+    discover = discover_label(html)
+    assets = re.search(r'<img src="([^"]*)royaume-icone\.jpg"', html).group(1)
     cards = []
     for key, folder, name, _official, icon, panel, fr_links, fr_h1 in GAMES:
         G = L[key]
@@ -175,6 +175,10 @@ def build_home(code: str) -> None:
             f'<span class="button button-soon">{esc(L["soon_store"])}</span><span class="badge-soon">{esc(L["android"])}</span>{small}</div></div></article>')
     sep = "\n          " if code == "fr" else ""
     block = f'<div class="projects projects-more">{sep}' + sep.join(cards) + ("\n        " if code == "fr" else "") + "</div>"
+    if 'href="/grimoire.css"' in html:
+        from accueil_grimoire import add_missing
+        add_missing(path, code, html, cards, "<!--jeux-novembre-->")
+        return
     if "projects-more" in html:
         html = sub1(r'<div class="projects projects-more">.*?</article>\s*</div>', block, html, str(path))
     else:

@@ -103,7 +103,8 @@ RELEASED = {"sauvequifleche/": "6823751966", "royaumedesenigmes/": "6825285817",
             "horlogerdesetoiles/": "6846708740",  # added 26/12/2026
             "ombredubutin/": "6846617188",  # added 27/12/2026
             "nousdefidathena/": "6846420343", "brigadedescastors/": "6846420806", "derbytitans/": "6846421418",
-            "lignedemick/": "6846616311", "sceauxdejade/": "6846616679", "astresillage/": "6847041763"}  # added 30/12/2026
+            "lignedemick/": "6846616311", "sceauxdejade/": "6846616679", "astresillage/": "6847041763",  # added 30/12/2026
+            "strikeclub/": "6846616282"}  # on the App Store, checked 31/12/2026
 ON_GOOGLE_PLAY = {"royaumedesenigmes/", "caligulavsgladiators/", "sauvequifleche/", "gnomedescavernes/",
                   "royaumedesrunes/", "serpentdesrunes/", "chateaudeslumieres/", "petitdragon/", "bastionboule/",
                   "lejardindessaisons/", "acroball/", "legrandhotel/", "labyrinthedeminos/",
@@ -118,7 +119,7 @@ ON_GOOGLE_PLAY = {"royaumedesenigmes/", "caligulavsgladiators/", "sauvequifleche
                   "ninoskate/", "effetdomino/", "ombredubutin/",
                   # public on Google Play, checked 30/12/2026
                   "corsairesarchipel/", "horlogerdesetoiles/",
-                  "brigadedescastors/", "derbytitans/", "astresillage/"}  # Google Play button instead of the badge (tools/google_play.py)
+                  "brigadedescastors/", "derbytitans/", "astresillage/", "strikeclub/"}  # Google Play button instead of the badge (tools/google_play.py)
 # Price not yet confirmed by the studio owner: no free offer is claimed for it.
 PRICE_UNCONFIRMED = ()  # every studio app is free (confirmed by Anthony on 23/10)
 ERRORS = []

@@ -123,29 +123,33 @@ def merge_texts() -> set:
 def add_cards(code: str) -> None:
     path = ROOT / ("index.html" if code == "fr" else f"{code}/index.html")
     html = path.read_text(encoding="utf-8")
+    if 'href="/grimoire.css"' in html and "<!--jeux-decembre-->" in html:
+        append_cards(code, GAMES)
+        return
     html = re.sub(r"<!--jeux-decembre-->.*?<!--/jeux-decembre-->", "", html, flags=re.S)
-    discover = re.search(r'<a class="discover" href="royaumedesmotscroises/">([^<]*)<', html).group(1)
+    from accueil_grimoire import discover_label, save_home
+    discover = discover_label(html)
     assets = re.search(r'<img src="([^"]*)royaume-icone\.jpg"', html).group(1)
     cards = "".join(jn.card_html(code, g, discover, assets) for g in GAMES)
     end = "<!--/jeux-novembre-->"
     if html.count(end) != 1:
         raise SystemExit(f"{path}: game cards marker not found")
-    path.write_text(html.replace(end, f"<!--jeux-decembre-->{cards}<!--/jeux-decembre-->" + end, 1), encoding="utf-8")
+    save_home(path, html.replace(end, f"<!--jeux-decembre-->{cards}<!--/jeux-decembre-->" + end, 1), code)
 
 
 def append_cards(code: str, games: list) -> None:
     """Insert the cards of `games` at the end of the December block, leaving the other cards alone."""
     path = ROOT / ("index.html" if code == "fr" else f"{code}/index.html")
     html = path.read_text(encoding="utf-8")
-    discover = re.search(r'<a class="discover" href="royaumedesmotscroises/">([^<]*)<', html).group(1)
+    from accueil_grimoire import discover_label, save_home
+    discover = discover_label(html)
     assets = re.search(r'<img src="([^"]*)royaume-icone\.jpg"', html).group(1)
     cards = "".join(jn.card_html(code, g, discover, assets) for g in games
                     if f'<a class="project-thumb" href="{g[1]}/">' not in html)
     end = "<!--/jeux-decembre-->"
     if html.count(end) != 1:
         raise SystemExit(f"{path}: December block not found")
-    if cards:
-        path.write_text(html.replace(end, cards + end, 1), encoding="utf-8")
+    save_home(path, html.replace(end, cards + end, 1), code)
 
 
 def add_llms() -> None:

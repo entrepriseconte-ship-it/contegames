@@ -96,9 +96,14 @@ def insert_cards(html: str, cards: str, where: str) -> str:
 def home(code: str) -> None:
     path = ROOT / ("index.html" if code == "fr" else f"{code}/index.html")
     html = path.read_text(encoding="utf-8")
-    tpl = re.search(r'<article class="project-card dragon-panel.*?</article>', html, re.S).group(0)
-    discover = re.search(r'class="discover"[^>]*>([^<]*)<', tpl).group(1)
-    assets = re.search(r'<img src="([^"]*)royaume-icone\.jpg"', tpl).group(1)
+    from accueil_grimoire import discover_label
+    discover = discover_label(html)
+    assets = re.search(r'<img src="([^"]*)royaume-icone\.jpg"', html).group(1)
+    if 'href="/grimoire.css"' in html:
+        from accueil_grimoire import add_missing
+        cards = [card_html(code, g, discover, assets) for g in GAMES]
+        add_missing(path, code, html, cards, "<!--bastionboule-->")
+        return
     cards = "".join(card_html(code, g, discover, assets) for g in GAMES)
     path.write_text(insert_cards(html, cards, str(path)), encoding="utf-8")
 

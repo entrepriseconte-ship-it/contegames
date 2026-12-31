@@ -1,0 +1,140 @@
+fr|Le catalogue complet|Chercher|Nouveautés|Tous|Parcourir les jeux|Jouer en ligne|Confidentialité
+en|The full catalogue|Search|New releases|All|Browse games|Play online|Privacy
+es|Catálogo completo|Buscar|Novedades|Todos|Explorar juegos|Jugar en línea|Privacidad
+de|Gesamter Katalog|Suchen|Neuheiten|Alle|Spiele entdecken|Online spielen|Datenschutz
+it|Catalogo completo|Cerca|Novità|Tutti|Esplora i giochi|Gioca online|Privacy
+pt|Catálogo completo|Pesquisar|Novidades|Todos|Explorar jogos|Jogar online|Privacidade
+ja|全作品カタログ|検索|新着|すべて|ゲームを探す|オンラインで遊ぶ|プライバシー
+ko|전체 카탈로그|검색|신작|전체|게임 둘러보기|온라인 플레이|개인정보 보호
+zh-cn|完整目录|搜索|新品|全部|浏览游戏|在线玩|隐私
+zh-tw|完整目錄|搜尋|新作|全部|瀏覽遊戲|線上玩|隱私權
+hi|पूरी सूची|खोजें|नए गेम|सभी|गेम देखें|ऑनलाइन खेलें|गोपनीयता
+id|Katalog lengkap|Cari|Terbaru|Semua|Jelajahi game|Main online|Privasi
+pt-br|Catálogo completo|Buscar|Novidades|Todos|Explorar jogos|Jogar online|Privacidade
+es-mx|Catálogo completo|Buscar|Novedades|Todos|Explorar juegos|Jugar en línea|Privacidad
+ar|الدليل الكامل|بحث|ألعاب جديدة|الكل|تصفّح الألعاب|العب عبر الإنترنت|الخصوصية
+tr|Tüm katalog|Ara|Yeniler|Tümü|Oyunlara göz at|Çevrimiçi oyna|Gizlilik
+ru|Полный каталог|Поиск|Новинки|Все|Смотреть игры|Играть онлайн|Конфиденциальность
+nl|Volledige catalogus|Zoeken|Nieuw|Alle|Spellen bekijken|Online spelen|Privacy
+pl|Pełny katalog|Szukaj|Nowości|Wszystkie|Przeglądaj gry|Graj online|Prywatność
+th|แค็ตตาล็อกทั้งหมด|ค้นหา|เกมใหม่|ทั้งหมด|เลือกดูเกม|เล่นออนไลน์|ความเป็นส่วนตัว
+vi|Danh mục đầy đủ|Tìm kiếm|Mới nhất|Tất cả|Xem trò chơi|Chơi trực tuyến|Quyền riêng tư
+uk|Повний каталог|Пошук|Новинки|Усі|Переглянути ігри|Грати онлайн|Конфіденційність
+sv|Hela katalogen|Sök|Nyheter|Alla|Bläddra bland spelen|Spela online|Integritet
+ms|Katalog lengkap|Cari|Terbaharu|Semua|Terokai permainan|Main dalam talian|Privasi
+ro|Catalogul complet|Caută|Noutăți|Toate|Explorează jocurile|Joacă online|Confidențialitate
+el|Πλήρης κατάλογος|Αναζήτηση|Νέα παιχνίδια|Όλα|Περιήγηση στα παιχνίδια|Παίξε online|Απόρρητο
+cs|Úplný katalog|Hledat|Novinky|Vše|Procházet hry|Hrát online|Soukromí
+hu|Teljes katalógus|Keresés|Újdonságok|Összes|Játékok böngészése|Játék online|Adatvédelem
+fi|Koko valikoima|Hae|Uutuudet|Kaikki|Selaa pelejä|Pelaa verkossa|Tietosuoja
+he|הקטלוג המלא|חיפוש|משחקים חדשים|הכול|עיון במשחקים|שחקו ברשת|פרטיות
+da|Hele kataloget|Søg|Nyheder|Alle|Udforsk spil|Spil online|Privatliv
+nb|Hele katalogen|Søk|Nyheter|Alle|Utforsk spill|Spill på nett|Personvern
+sk|Úplný katalóg|Hľadať|Novinky|Všetky|Prehliadať hry|Hrať online|Súkromie
+bg|Пълен каталог|Търсене|Нови игри|Всички|Разгледай игрите|Играй онлайн|Поверителност
+hr|Cijeli katalog|Pretraži|Novosti|Sve|Pregledaj igre|Igraj na mreži|Privatnost
+sl|Celoten katalog|Išči|Novosti|Vse|Prebrskaj igre|Igraj na spletu|Zasebnost
+lt|Visas katalogas|Ieškoti|Naujienos|Visi|Naršyti žaidimus|Žaisti internetu|Privatumas
+lv|Pilns katalogs|Meklēt|Jaunumi|Visi|Pārlūkot spēles|Spēlēt tiešsaistē|Privātums
+et|Kogu kataloog|Otsi|Uued mängud|Kõik|Sirvi mänge|Mängi veebis|Privaatsus
+ca|Catàleg complet|Cerca|Novetats|Tots|Explora els jocs|Juga en línia|Privadesa
+is|Allur listinn|Leita|Nýir leikir|Allt|Skoða leiki|Spila á netinu|Persónuvernd
+sr|Цео каталог|Претражи|Нове игре|Све|Прегледај игре|Играј онлајн|Приватност
+fil|Buong katalogo|Maghanap|Mga bago|Lahat|Tingnan ang mga laro|Maglaro online|Pagkapribado
+af|Volledige katalogus|Soek|Nuut|Alles|Blaai deur speletjies|Speel aanlyn|Privaatheid
+sw|Orodha kamili|Tafuta|Michezo mipya|Zote|Vinjari michezo|Cheza mtandaoni|Faragha
+bn|সম্পূর্ণ তালিকা|খুঁজুন|নতুন গেম|সব|গেম দেখুন|অনলাইনে খেলুন|গোপনীয়তা
+ta|முழுப் பட்டியல்|தேடுக|புதியவை|அனைத்தும்|விளையாட்டுகளைப் பாருங்கள்|இணையத்தில் விளையாடுங்கள்|தனியுரிமை
+kk|Толық каталог|Іздеу|Жаңа ойындар|Барлығы|Ойындарды шолу|Онлайн ойнау|Құпиялық
+ka|სრული კატალოგი|ძიება|ახალი თამაშები|ყველა|თამაშების ნახვა|ითამაშე ონლაინ|კონფიდენციალურობა
+az|Tam kataloq|Axtar|Yeniliklər|Hamısı|Oyunlara bax|Onlayn oyna|Məxfilik
+sq|Katalogu i plotë|Kërko|Të rejat|Të gjitha|Shfleto lojërat|Luaj në internet|Privatësia
+mk|Целосен каталог|Пребарај|Нови игри|Сите|Разгледај игри|Играј онлајн|Приватност
+hy|Ամբողջական ցանկ|Որոնել|Նոր խաղեր|Բոլորը|Դիտել խաղերը|Խաղալ առցանց|Գաղտնիություն
+uz|Toʻliq katalog|Qidirish|Yangiliklar|Barchasi|Oʻyinlarni koʻrish|Onlayn oʻynash|Maxfiylik
+gl|Catálogo completo|Buscar|Novidades|Todos|Explorar xogos|Xogar en liña|Privacidade
+eu|Katalogo osoa|Bilatu|Berritasunak|Guztiak|Arakatu jokoak|Jokatu sarean|Pribatutasuna
+mr|संपूर्ण सूची|शोधा|नवीन खेळ|सर्व|खेळ पहा|ऑनलाइन खेळा|गोपनीयता
+te|పూర్తి జాబితా|వెతకండి|కొత్త ఆటలు|అన్నీ|ఆటలను చూడండి|ఆన్‌లైన్‌లో ఆడండి|గోప్యత
+ne|पूरा सूची|खोज्नुहोस्|नयाँ खेलहरू|सबै|खेलहरू हेर्नुहोस्|अनलाइन खेल्नुहोस्|गोपनीयता
+si|සම්පූර්ණ ලැයිස්තුව|සොයන්න|නව ක්‍රීඩා|සියල්ල|ක්‍රීඩා බලන්න|මාර්ගගතව ක්‍රීඩා කරන්න|පෞද්ගලිකත්වය
+pa|ਪੂਰੀ ਸੂਚੀ|ਖੋਜੋ|ਨਵੀਆਂ ਖੇਡਾਂ|ਸਭ|ਖੇਡਾਂ ਵੇਖੋ|ਆਨਲਾਈਨ ਖੇਡੋ|ਪਰਦੇਦਾਰੀ
+gu|સંપૂર્ણ સૂચિ|શોધો|નવી રમતો|બધી|રમતો જુઓ|ઑનલાઇન રમો|ગોપનીયતા
+kn|ಸಂಪೂರ್ಣ ಪಟ್ಟಿ|ಹುಡುಕಿ|ಹೊಸ ಆಟಗಳು|ಎಲ್ಲವೂ|ಆಟಗಳನ್ನು ನೋಡಿ|ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಆಡಿ|ಗೌಪ್ಯತೆ
+ml|പൂർണ്ണ പട്ടിക|തിരയുക|പുതിയ ഗെയിമുകൾ|എല്ലാം|ഗെയിമുകൾ കാണുക|ഓൺലൈനിൽ കളിക്കുക|സ്വകാര്യത
+km|បញ្ជីពេញលេញ|ស្វែងរក|ហ្គេមថ្មី|ទាំងអស់|មើលហ្គេម|លេងតាមអ៊ីនធឺណិត|ឯកជនភាព
+lo|ລາຍການທັງໝົດ|ຄົ້ນຫາ|ເກມໃໝ່|ທັງໝົດ|ເບິ່ງເກມ|ຫຼິ້ນອອນລາຍ|ຄວາມເປັນສ່ວນຕົວ
+my|စာရင်းအပြည့်အစုံ|ရှာရန်|ဂိမ်းအသစ်များ|အားလုံး|ဂိမ်းများကြည့်ရန်|အွန်လိုင်းကစားရန်|ကိုယ်ရေးအချက်အလက် လုံခြုံမှု
+mn|Бүрэн жагсаалт|Хайх|Шинэ тоглоом|Бүгд|Тоглоом үзэх|Онлайнаар тоглох|Нууцлал
+am|ሙሉ ዝርዝር|ፈልግ|አዲስ ጨዋታዎች|ሁሉም|ጨዋታዎችን ይመልከቱ|በመስመር ላይ ይጫወቱ|ግላዊነት
+cy|Y catalog llawn|Chwilio|Gemau newydd|Pob un|Pori gemau|Chwarae ar-lein|Preifatrwydd
+fa|فهرست کامل|جستجو|بازی‌های جدید|همه|مرور بازی‌ها|آنلاین بازی کنید|حریم خصوصی
+ur|مکمل فہرست|تلاش کریں|نئے کھیل|سبھی|کھیل دیکھیں|آن لائن کھیلیں|رازداری
+ga|An chatalóg iomlán|Cuardaigh|Cluichí nua|Uile|Brabhsáil cluichí|Imir ar líne|Príobháideachas
+mt|Il-katalgu sħiħ|Fittex|Logħob ġdid|Kollox|Ara l-logħob|Ilgħab online|Privatezza
+lb|De ganze Katalog|Sichen|Nei Spiller|All|Spiller entdecken|Online spillen|Dateschutz
+be|Поўны каталог|Пошук|Навінкі|Усе|Праглядзець гульні|Гуляць анлайн|Прыватнасць
+jv|Katalog lengkap|Goleki|Dolanan anyar|Kabèh|Deleng dolanan|Dolanan online|Privasi
+zu|Ikhathalogi ephelele|Sesha|Imidlalo emisha|Konke|Hlola imidlalo|Dlala ku-inthanethi|Ubumfihlo
+ha|Cikakken jerin|Bincika|Sabbin wasanni|Duka|Duba wasanni|Yi wasa a intanet|Sirri
+so|Liiska oo dhan|Raadi|Ciyaaro cusub|Dhammaan|Eeg ciyaaraha|Ku ciyaar internetka|Asturnaanta
+tg|Феҳристи пурра|Ҷустуҷӯ|Бозиҳои нав|Ҳама|Дидани бозиҳо|Онлайн бозӣ кунед|Махфият
+ky|Толук тизме|Издөө|Жаңы оюндар|Баары|Оюндарды көрүү|Онлайн ойноо|Купуялык
+tk|Doly sanaw|Gözle|Täze oýunlar|Ählisi|Oýunlara seret|Onlaýn oýna|Gizlinlik
+ku|Lîsteya tevahî|Bigere|Lîstikên nû|Hemû|Li lîstikan binêre|Serhêl bilîze|Nepenî
+yo|Àtòjọ kíkún|Wá|Àwọn eré tuntun|Gbogbo|Wo àwọn eré|Ṣeré lórí ayélujára|Àṣírí
+ig|Ndepụta zuru ezu|Chọọ|Egwuregwu ọhụrụ|Niile|Lee egwuregwu|Gwuo n’ịntanetị|Nzuzo
+mg|Lisitra feno|Karohy|Lalao vaovao|Rehetra|Jereo ny lalao|Milalaova an-tserasera|Tsiambaratelo
+sn|Rondedzero yakazara|Tsvaga|Mitambo mitsva|Zvose|Ona mitambo|Tamba paindaneti|Zvakavanzika
+xh|Ikhathalogu epheleleyo|Khangela|Imidlalo emitsha|Zonke|Jonga imidlalo|Dlala kwi-intanethi|Ubumfihlo
+ny|Mndandanda wonse|Sakani|Masewera atsopano|Zonse|Onani masewera|Sewerani pa intaneti|Zinsinsi
+ceb|Tibuok katalogo|Pangitaa|Bag-ong mga dula|Tanan|Tan-awa ang mga dula|Pagdula online|Pribasiya
+ht|Katalòg konplè|Chèche|Nouvo jwèt|Tout|Gade jwèt yo|Jwe sou entènèt|Konfidansyalite
+mi|Te rārangi katoa|Rapua|Ngā kēmu hou|Katoa|Tirohia ngā kēmu|Tākaro ā-ipurangi|Tūmataitinga
+sm|Lisi atoa|Suʻe|Taʻaloga fou|Uma|Vaʻai i taʻaloga|Taʻalo i luga o le initaneti|Tulaga faalilolilo
+st|Lenane lohle|Batla|Lipapali tse ncha|Tsohle|Sheba lipapali|Bapala inthaneteng|Lekunutu
+rw|Urutonde rwuzuye|Shakisha|Imikino mishya|Byose|Reba imikino|Kina kuri interineti|Ubuzima bwite
+om|Tarree guutuu|Barbaadi|Taphoota haaraa|Hunda|Taphoota ilaali|Toora interneetii irratti taphadhu|Iccitii
+ti|ምሉእ ዝርዝር|ድለ|ሓደስቲ ጸወታታት|ኩሎም|ጸወታታት ርአ|ብኢንተርነት ተጻወት|ብሕታውነት
+eo|Plena katalogo|Serĉi|Novaĵoj|Ĉiuj|Foliumi ludojn|Ludi rete|Privateco
+co|Catalogu cumpletu|Circà|Ghjochi novi|Tutti|Scorre i ghjochi|Ghjucà in linea|Riservatezza
+as|সম্পূৰ্ণ তালিকা|বিচাৰক|নতুন খেল|সকলো|খেল চাওক|অনলাইন খেলক|গোপনীয়তা
+or|ସମ୍ପୂର୍ଣ୍ଣ ତାଲିକା|ଖୋଜନ୍ତୁ|ନୂଆ ଖେଳ|ସବୁ|ଖେଳ ଦେଖନ୍ତୁ|ଅନଲାଇନରେ ଖେଳନ୍ତୁ|ଗୋପନୀୟତା
+ps|بشپړ لړلیک|ولټوئ|نوې لوبې|ټول|لوبې وګورئ|آنلاین لوبه وکړئ|محرمیت
+sd|مڪمل فهرست|ڳوليو|نيون رانديون|سڀ|رانديون ڏسو|آن لائن کيڏو|رازداري
+fy|Folsleine katalogus|Sykje|Nij|Alle|Blêdzje troch spultsjes|Online spylje|Privacy
+gd|An catalog slàn|Lorg|Geamannan ùra|Uile|Rùraich geamannan|Cluich air-loidhne|Prìobhaideachd
+tt|Тулы исемлек|Эзләү|Яңа уеннар|Барысы|Уеннарны карау|Онлайн уйнау|Хосусыйлык
+ln|Liste mobimba|Luka|Masano ya sika|Nyonso|Talá masano|Sakaná na internet|Bomoi ya moto ye moko
+wo|Limu lépp|Seet|Po yu bees|Yépp|Xool po yi|Fo ci internet|Sutura
+ak|Din amanneɛ nyinaa|Hwehwɛ|Agodie foforo|Nyinaa|Hwɛ agodie no|Di agoru wɔ intanɛt so|Kokoam nsɛm
+bho|पूरा सूची|खोजीं|नया खेल|सभे|खेल देखीं|ऑनलाइन खेलीं|गोपनीयता
+mai|सम्पूर्ण सूची|खोजू|नव खेल|सभ|खेल देखू|ऑनलाइन खेलू|गोपनीयता
+ug|تولۇق تىزىملىك|ئىزدەش|يېڭى ئويۇنلار|ھەممىسى|ئويۇنلارنى كۆرۈش|توردا ئويناش|مەخپىيەتلىك
+yi|די גאַנצע רשימה|זוכן|נײַע שפּילן|אַלע|בלעטערט דורך שפּילן|שפּילט אָנלײַן|פּריוואַטקייט
+qu|Llapan sutisimi|Maskay|Musuq pukllaykuna|Llapan|Pukllaykunata qhaway|Internetpi pukllay|Sapanchasqa willay
+gn|Tysýi tuichakue|Eheka|Ñembosarái pyahu|Opavave|Ehecha ñembosarái|Eñembosarái ñandutípe|Ñemigua
+tn|Lenaane lotlhe|Batla|Metshameko e mesha|Tsotlhe|Bona metshameko|Tshameka mo inthaneteng|Sephiri
+lg|Olukalala lwonna|Noonya|Emizannyo emipya|Gyonna|Laba emizannyo|Zannya ku mutimbagano|Eby’ekyama
+bm|Sɛbɛnni dafalen|Ɲini|Tulon kuraw|Bɛɛ|Tulonw lajɛ|Tulon kɛ ɛntɛrinɛti kan|Gundo
+ba|Тулы исемлек|Эҙләү|Яңы уйындар|Бөтәһе|Уйындарҙы ҡарау|Онлайн уйнау|Хосусилыҡ
+ckb|لیستی تەواو|گەڕان|یارییە نوێکان|هەموو|یارییەکان ببینە|ئۆنلاین یاری بکە|تایبەتمەندی
+dv|ފުރިހަމަ ލިސްޓު|ހޯދާ|އާ ކުޅިވަރުތައް|ހުރިހާ|ކުޅިވަރުތައް ބަލާ|އޮންލައިން ކުޅޭ|ސިއްރުކަން
+bo|དཀར་ཆག་ཆ་ཚང་།|འཚོལ།|རྩེད་མོ་གསར་པ།|ཚང་མ།|ཚང་མའི་རིགས།|དྲ་ཐོག་ཏུ་རྩེད།|གསང་བ།
+sa|सम्पूर्णसूची|अन्वेषयतु|नूतनाः क्रीडाः|सर्वाः|क्रीडाः पश्यतु|अन्तर्जाले क्रीडतु|गोपनीयता
+fo|Allur listin|Leita|Nýggj spøl|Øll|Sí spølini|Spæl á netinum|Privatlív
+ay|Taqi lista|Thaqhaña|Machaq anatañanaka|Taqpacha|Anatañanaka uñjaña|Internet tuqin anataña|Jark’aqawi
+kok|पुराय वळेरी|सोदात|नवे खेळ|सगळे|खेळ पळयात|ऑनलायन खेळात|गुप्तताय
+haw|Ka papa inoa piha|Huli|Nā pāʻani hou|Pau|Nānā i nā pāʻani|Pāʻani ma ka pūnaewele|Kulekele pilikino
+ts|Nxaxamelo lowu heleleke|Lava|Mintlangu leyintshwa|Hinkwayo|Vona mintlangu|Tlanga eka inthanete|Vuhlayiseki bya munhu
+ee|Ŋkɔwo ƒe xexlẽme blibo|Di|Fefe yeyewo|Katã|Kpɔ fefewo|Fe le internet dzi|Ɣaɣla
+nn|Heile katalogen|Søk|Nye spel|Alle|Sjå gjennom spela|Spel på nett|Personvern
+br|Ar c'hatalog klok|Klask|C'hoarioù nevez|An holl|Furchal er c'hoarioù|C'hoari enlinenn|Buhez prevez
+oc|Catalòg complet|Cercar|Jòcs novèls|Totes|Veire los jòcs|Jogar en linha|Confidencialitat
+sc|Catàlogu cumpletu|Chirca|Giogos noos|Totus|Càstia sos giogos|Gioga in lìnia|Riservadesa
+rn|Urutonde rwose|Rondera|Inkino nshasha|Zose|Raba inkino|Kina kuri interineti|Ubuzima bwite
+kg|Ndandanda ya mvimba|Sosa|Minsaka ya mpa|Yonso|Tala minsaka|Sakana na internet|Kinsweki
+cv|Тулли список|Шырас|Ҫӗнӗ вӑйӑсем|Пурте|Вӑйӑсене пӑхас|Онлайн выляс|Вӑрттӑнлӑх
+os|Æппæт номхыгъд|Агурын|Ног хъазтытæ|Æппæт|Хъазтытæм кæсын|Онлайн хъазын|Сусӕгдзинад
+ce|Дуьззина список|Лаха|Керла ловзарш|Массо|Ловзарш хьажа|Онлайн ловза|Къайленаш
+ve|Mutevhe wo fhelelaho|Ṱoḓani|Mitambo miswa|Yoṱhe|Lavhelesani mitambo|Tambani kha inthanethe|Tshiphiri
