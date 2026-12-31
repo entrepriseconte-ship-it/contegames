@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Tri des jeux par genre (demande d'Anthony, 26/12/2026).
 
-- Ajoute une rangée de boutons « genre » en haut de l'accueil (les 140 langues ;
-  textes des autres langues que FR/EN dans tools/genres_textes.txt),
-  juste sous le jeu vedette, entre <!--genres--> et <!--/genres-->.
+- Actualise les vitrines et les filtres de l'accueil en 140 langues.
+  Conserve la navigation historique pour les anciens modèles de pages.
 - Crée une page par genre (/genres/<cle>/, /en/genres/<cle>/, /de/genres/<cle>/…) qui reprend
   les cadres dorés de l'accueil, seulement pour les jeux du genre.
   Un jeu peut être dans plusieurs genres ; tous les jeux restent sur l'accueil.
@@ -134,6 +133,12 @@ def genre_nav(lang, prefix, current=None):
 def add_to_home(lang):
     path = ROOT / LANG_DIR[lang] / "index.html"
     html = path.read_text(encoding="utf-8")
+    if 'href="/grimoire.css"' in html:
+        from accueil_grimoire import transform
+        updated = transform(html, lang)
+        if updated != html:
+            path.write_text(updated, encoding="utf-8")
+        return updated
     html = re.sub(r"<!--genres-->.*?<!--/genres-->", "", html, flags=re.S)
     block = "<!--genres-->" + genre_nav(lang, "") + "<!--/genres-->"
     anchor = "<!--/hero-featured-->"
@@ -143,6 +148,26 @@ def add_to_home(lang):
     html = html.replace("styles.css?v=16", "styles.css?v=17")
     path.write_text(html, encoding="utf-8")
     return html
+
+
+def framed_card(card, original, home):
+    """Restituer le décor des genres, sans exporter les filtres de l'accueil."""
+    from accueil_grimoire import CONTENT, ICON, compact, restore_link
+    from factoreo import FRAME
+    from google_play import PLAY_ICON
+
+    attrs = re.search(r'data-tags="([^"]*)"', card)
+    if not attrs:
+        return card
+    if original and compact(original, attrs[1].split(), '<span class="discover">' in card) == card:
+        return original
+    card = CONTENT.sub(FRAME + '<div class="project-content">', restore_link(card))
+    apple = ICON.search(home)
+    if apple:
+        card = re.sub(r'(<a class="button button-store button-appstore" [^>]+>)',
+                      lambda m: m[1] + apple[0], card)
+    return re.sub(r'(<a class="button button-appstore button-play" [^>]+>)',
+                  lambda m: m[1] + PLAY_ICON, card)
 
 
 def build_page(lang, home, key, emoji, texts, games):
@@ -160,7 +185,26 @@ def build_page(lang, home, key, emoji, texts, games):
     if missing:
         sys.exit(f"{lang}/{key}: cadres introuvables sur l'accueil : {missing}")
     order = [k for k in cards if k in games]
-    body_cards = "\n".join(cards[k] for k in order)
+    out = ROOT / d / "genres" / key / "index.html"
+    if 'href="/grimoire.css"' in home:
+        # Ces pages gardent leur en-tête, leur pied et leur feuille de style historiques.
+        # Réutiliser le genre voisin comme modèle lors de la création d'un nouveau genre.
+        template = out if out.exists() else out.parents[1] / "casse-tete/index.html"
+        previous = template.read_text(encoding="utf-8")
+        old = {card_key(c): c for c in CARD_RE.findall(previous)}
+        body_cards = "\n".join(framed_card(cards[k], old.get(k), home) for k in order)
+        if out.exists() and list(old) == order:
+            new = re.sub(r'(<div class="projects projects-genre">).*?(</article>)\s*</div>',
+                         lambda m: m[1] + "\n" + body_cards + "\n        </div>", previous, count=1, flags=re.S)
+            new = re.sub(r'(<p class="eyebrow">).*?(</p>)',
+                         lambda m: m[1] + (ui["count1"] if len(order) == 1 else ui["count"].format(n=len(order))) + m[2],
+                         new, count=1)
+            if new != previous:
+                out.write_text(new, encoding="utf-8")
+            return url
+        home = re.sub(r'\s*<base [^>]*>', '', previous)
+    else:
+        body_cards = "\n".join(cards[k] for k in order)
 
     head_end = home.index("<main>")
     head = home[:head_end]
@@ -212,7 +256,6 @@ def build_page(lang, home, key, emoji, texts, games):
 '''
     foot = home[home.index("<footer"):]
     foot = "    " + foot
-    out = ROOT / d / "genres" / key / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(head + main + foot, encoding="utf-8")
     return url
