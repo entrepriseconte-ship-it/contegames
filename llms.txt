@@ -13,11 +13,11 @@ Contact: contegamesstudio@gmail.com
 - [Caligula vs Gladiators](https://contegames.com/en/caligulavsgladiators/): Caligula vs Gladiators: face gladiators and wild beasts in the arena, earn stars and coins, and get a thumbs-up from Caligula. Free Android / iPhone game.
 - [Sauve qui Flèche ! Casse-tête](https://contegames.com/en/sauvequifleche/): Sauve qui Flèche! (Arrow Escape): get every arrow off the board in the right order through medieval levels full of keys, doors and teleporters. Free Android / iPhone game.
 - [Royaume des Énigmes](https://contegames.com/en/royaumedesenigmes/): Royaume des Énigmes (The Kingdom of Riddles): match symbols, solve riddles and defeat 3 bosses across 30 levels, with 6 bonus games and 50 relics to collect. Free Android / iPhone game.
-- [Gnome des Cavernes Enchantées](https://contegames.com/en/gnomedescavernes/): Gnome des Cavernes Enchantées: 90 rail puzzles in 6 crystal caverns. Set the switches and guide every cart to the exit of its colour. Free Android / iPhone game.
+- [Gnome des Cavernes Enchantées](https://contegames.com/en/gnomedescavernes/): Set the switches and guide every mine cart to the exit of its colour. 90 levels, free in your browser. Free Android / iPhone game.
 - [Le Château des Lumières](https://contegames.com/en/chateaudeslumieres/): Le Château des Lumières: turn the mirrors and guide the light to the crystals across 150 levels and 6 painted worlds. Free Android / iPhone game.
 - [Le Petit Dragon](https://contegames.com/en/petitdragon/): Le Petit Dragon: a hand-painted 2D platform game. Cross 7 kingdoms, 63 levels and 7 bosses to drive out the King of Shadows. Free Android / iPhone game.
 - [Le Tailleur de Nuages](https://contegames.com/en/tailleurdenuages/): Le Tailleur de Nuages: 240 puzzles in 12 sky regions. Cut, rotate and place clouds to open a path. Available on Android, coming soon to iPhone.
-- [Les Rouages Enchantés](https://contegames.com/en/rouagesenchantes/): Les Rouages Enchantés: 150 mechanical puzzles in 6 fairy-tale worlds. Place the gears and carry the energy to restart the machines. Free Android / iPhone game
+- [Les Rouages Enchantés](https://contegames.com/en/rouagesenchantes/): Place the gears and carry the energy to restart a medieval kingdom’s machines. Free in your browser, nothing to install. Free Android / iPhone game.
 - [Royaume des Runes](https://contegames.com/en/royaumedesrunes/): Royaume des Runes: place the falling rune blocks, group the colours and chain combos across 180 levels and 6 regions. Free Android / iPhone game.
 - [Serpent des Runes](https://contegames.com/en/serpentdesrunes/): Serpent des Runes: a snake game with a dragon. Eat the runes, avoid the obstacles and beat 6 guardians across 120 levels. Free Android / iPhone game.
 - [Bastion Boule](https://contegames.com/en/bastionboule/): Bastion Boule: aim the cannon and topple 75 mechanical forts in 3 worlds, with real physics and chain reactions. Free Android / iPhone game.
@@ -62,6 +62,21 @@ Contact: contegamesstudio@gmail.com
 - [Mots Croisés du Grand Bleu](https://contegames.com/en/motscroisesgrandbleu/): Mots Croisés du Grand Bleu: a relaxing, hand-painted crossword game, with 600 levels across 6 seaside destinations, playable in 31 languages. Coming soon to iPhone and Android.
 - [Marina : Potions et Sortilèges](https://contegames.com/en/potionsetsortileges/): Marina : Potions et Sortilèges: a gentle, elegant match-3 game, with 300 levels through the parlours, greenhouses and libraries of an enchanted manor. Coming soon to iPhone and Android.
 - [L'Ombre du Butin](https://contegames.com/en/ombredubutin/): L’Ombre du Butin: a tactical stealth and strategy game set in Belle Époque Paris, with 100 missions in manors, museums and opera houses. Free Android / iPhone game.
+- [NOÛS - Le défi d'Athéna](https://contegames.com/en/nousdefidathena/): NOÛS – Le défi d’Athéna: a pure logic and deduction game in ancient Greece, with 100 true-or-false inscription puzzles in 5 sacred places. Free Android / iPhone game.
+- [La Brigade des Castors](https://contegames.com/en/brigadedescastors/): La Brigade des Castors: a cosy building game with real water physics, across 100 building sites in 10 valleys. Free Android / iPhone game.
+- [Derby Titans](https://contegames.com/en/derbytitans/): Derby Titans: an explosive 3D demolition derby game with real localised damage, turbo, ramps and a giant boss. Free Android / iPhone game.
+- [La Ligne de Mick](https://contegames.com/en/lignedemick/): La Ligne de Mick: a tactical observation and precision game with 100 spy missions in 42 painted locations. Free Android / iPhone game.
+- [Les Sceaux de Jade](https://contegames.com/en/sceauxdejade/): Les Sceaux de Jade: a puzzle and adventure game where you guide two explorers at once through 100 Mayan temples. Free Android / iPhone game.
+- [ASTRE-SILLAGE](https://contegames.com/en/astresillage/): ASTRE-SILLAGE: a bright space shoot ’em up with 100 levels in 10 galactic worlds, 10 giant bosses and 5 ships. Free Android / iPhone game.
+- [L'As du Biplan](https://contegames.com/en/asdubiplan/): L’As du Biplan: a one-touch arcade flying game with 600 levels in 12 painted worlds and 6 planes. Coming soon to iPhone and Android.
+- [Calaca : Portes du Soleil](https://contegames.com/en/calaca/): Calaca: Portes du Soleil: a big hand-drawn platform game with 300 levels in 10 Mexican worlds and 24 bosses. Coming soon to iPhone and Android.
+- [L'Écho des Ombres](https://contegames.com/en/echodesombres/): L’Écho des Ombres: a calm 3D puzzle game in moonlit temples, with 100 rooms in 5 chapters. Coming soon to iPhone and Android.
+- [Élan des Cimes : Ski 3D](https://contegames.com/en/elandescimes/): Élan des Cimes: a 3D skiing game with 300 runs in 10 mountain settings, jumps and tricks. Coming soon to iPhone and Android.
+- [Fiesta des Couleurs](https://contegames.com/en/fiestadescouleurs/): Fiesta des Couleurs: a festive hand-drawn match-3 game with 300 levels in 10 Mexican worlds. Coming soon to iPhone and Android.
+- [Garde-Lune](https://contegames.com/en/gardelune/): Garde-Lune: an action game where you rescue villagers trapped by night monsters, with 600 levels and bosses. Coming soon to iPhone and Android.
+- [Ping! Champion](https://contegames.com/en/pingchampion/): Ping! Champion: a table tennis game with a 300-stage career, tournaments and a daily challenge. Coming soon to iPhone and Android.
+- [Zafir : Voleur des Sables](https://contegames.com/en/zafirvoleursables/): Zafir : Voleur des Sables: a platform game with 300 levels in 10 painted worlds, 24 bosses and flying carpet levels. Coming soon to iPhone and Android.
+- [Les Briques d'Ithaque](https://contegames.com/en/ithacabricks/): Les Briques d’Ithaque: a brick breaker inspired by the Odyssey, with 600 levels in 20 worlds and 20 giant guardians. Coming soon to iPhone and Android.
 
 ## Studio
 

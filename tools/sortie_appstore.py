@@ -79,7 +79,14 @@ RELEASED = [("sauvequifleche", "Sauve qui Flèche !", "6823751966"),
             ("corsairesarchipel", "Les Corsaires de l’Archipel", "6846421206"),
             ("horlogerdesetoiles", "L’Horloger des Étoiles", "6846708740"),
             # 27/12/2026
-            ("ombredubutin", "L’Ombre du Butin", "6846617188")]
+            ("ombredubutin", "L’Ombre du Butin", "6846617188"),
+            # 30/12/2026
+            ("nousdefidathena", "NOÛS – Le défi d’Athéna", "6846420343"),
+            ("brigadedescastors", "La Brigade des Castors", "6846420806"),
+            ("derbytitans", "Derby Titans", "6846421418"),
+            ("lignedemick", "La Ligne de Mick", "6846616311"),
+            ("sceauxdejade", "Les Sceaux de Jade", "6846616679"),
+            ("astresillage", "ASTRE-SILLAGE", "6847041763")]
 
 # Languages whose description does not end with the page eyebrow:
 # (old last sentence, new last sentence). "{ey}" is the new eyebrow.
