@@ -102,7 +102,7 @@ DESC_END = {
 DESC_END_GAME = {
     ("fr", "caligulavsgladiators"): ("Disponible sur Android, bientôt sur iPhone.", "Disponible sur iPhone et Android."),
     **{("fr", f): ("Disponible sur Android, bientôt sur iPhone.", "Disponible sur iPhone et Android.")
-       for f in ("rouagesenchantes", "mangafoot", "rouelibrebmx", "tonycontrelesgraffeurs", "atelieralchimiste", "manoirdesombres", "minigrandprix", "braceletdejade", "rivermere")},
+       for f in ("rouagesenchantes", "mangafoot", "rouelibrebmx", "tonycontrelesgraffeurs", "atelieralchimiste", "manoirdesombres", "minigrandprix", "braceletdejade", "rivermere", "strikeclub")},
 }
 
 

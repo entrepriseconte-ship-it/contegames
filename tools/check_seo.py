@@ -71,7 +71,7 @@ UPCOMING = ("tailleurdenuages/",  # added 13/11/2026
             "courrierdescourants/", "origamidesmondes/",
             # added 26/12/2026, on Google Play only
             "aeronebula/", "anouchkapoulevolante/", "archeologuedesbrumes/", "marinaliseusecartes/",
-            "solitaireroyal/", "ringlegends/", "strikeclub/", "tetesenfolie/",
+            "solitaireroyal/", "ringlegends/", "tetesenfolie/",
             # added 27/12/2026, on Google Play only
             "cielsdacier/", "motscroisesgrandbleu/", "potionsetsortileges/",
             # added 30/12/2026, on Google Play only
