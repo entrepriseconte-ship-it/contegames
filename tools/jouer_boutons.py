@@ -31,6 +31,23 @@ GAMES = {
     "rouagesenchantes": ("Les Rouages Enchantés", "casse-tête d'engrenages dans un royaume médiéval : posez chaque rouage sur le bon axe pour relier le moteur à la porte."),
 }
 
+# Games whose browser build lives in the separate repository
+# entrepriseconte-ship-it/contegames-jeux (the site itself is at the 1 GB
+# GitHub Pages limit). game folder -> (name, FR text, EN text, App Store id or "", Google Play package or "")
+JEUX_URL = "https://entrepriseconte-ship-it.github.io/contegames-jeux/"
+EXTERNAL = {
+    "aeropistils": ("AéroPistils", "Un shoot’em up aérien féerique : 100 niveaux dans 10 mondes célestes, 10 boss et 5 avions à débloquer.",
+                    "A fairy-tale aerial shoot’em up: 100 levels in 10 sky worlds, 10 bosses and 5 planes to unlock.", "id6846421193", "com.contegames.aeropistils"),
+    "archeologuedesbrumes": ("L’Archéologue des Brumes", "Aventure, mémoire et déduction : 100 sites de fouilles dans les ruines de 10 civilisations antiques.",
+                             "Adventure, memory and deduction: 100 dig sites in the ruins of 10 ancient civilisations.", "", "com.contegames.archeologuedesbrumes"),
+    "billedevasion": ("Bille d’Évasion", "Le labyrinthe à bille en bois revisité : 100 plateaux, des ponts basculants et des murs électriques.",
+                      "The wooden ball maze reinvented: 100 boards, tilting bridges and electric walls.", "id6846616484", "com.contegames.billedevasion"),
+    "braceletdejade": ("Le Bracelet de Jade", "Jeu d’adresse dans la jungle maya : fais glisser le bracelet le long du serpent sans le toucher, 100 niveaux.",
+                       "A skill game in the Mayan jungle: slide the bracelet along the snake without touching it, 100 levels.", "id6846709478", "com.contegames.braceletdejade"),
+    "cirquedudernierfil": ("Le Cirque du Dernier Fil", "Trapèze volant à la Belle Époque : 100 numéros, des saltos et des cerceaux de feu.",
+                           "Belle Époque flying trapeze: 100 acts, somersaults and rings of fire.", "id6846617461", "com.contegames.cirquedudernierfil"),
+}
+
 LABELS = {
     "fr": "Jouer dans le navigateur", "en": "Play in your browser", "es": "Jugar en el navegador",
     "es-mx": "Jugar en el navegador", "de": "Im Browser spielen", "it": "Gioca nel browser",
@@ -78,7 +95,7 @@ def esc(s: str) -> str:
 
 
 def languages() -> list[str]:
-    return sorted(p.parent.parent.name for p in ROOT.glob("*/serpentdesrunes/index.html") if p.parent.parent.name != "jouer") + ["fr"]
+    return sorted(p.parent.parent.name for p in ROOT.glob("*/serpentdesrunes/index.html") if p.parent.parent.name not in ("jouer", "go")) + ["fr"]
 
 
 def add_buttons() -> int:
@@ -86,7 +103,7 @@ def add_buttons() -> int:
     for code in languages():
         if code not in LABELS:
             sys.exit(f"{code}: no label")
-        for game in GAMES:
+        for game in list(GAMES) + list(EXTERNAL):
             path = ROOT / ("" if code == "fr" else code) / game / "index.html"
             if not path.exists():
                 continue
@@ -96,8 +113,9 @@ def add_buttons() -> int:
             m = COPY.search(html)
             if not m or "<div" in m.group(1):
                 sys.exit(f"{path}: royal-copy not found")
-            name = GAMES[game][0]
-            button = (f'<a class="button hero-play button-browser" href="/jouer/{game}/" '
+            name = (GAMES.get(game) or EXTERNAL[game])[0]
+            href = f"/jouer/{game}/" if game in GAMES else f"{JEUX_URL}{game}/"
+            button = (f'<a class="button hero-play button-browser" href="{href}" '
                       f'aria-label="{esc(name)} - {esc(LABELS[code])}">🎮 {esc(LABELS[code])}</a>')
             html = html[:m.end(1)] + button + html[m.end(1):]
             path.write_text(html, encoding="utf-8")
@@ -124,6 +142,30 @@ def game_screens() -> int:
     return n
 
 
+def hub_cards() -> int:
+    """Cards on /jouer/ for the games hosted in contegames-jeux."""
+    path = ROOT / "jouer" / "index.html"
+    html = path.read_text(encoding="utf-8")
+    n = 0
+    for game, (name, fr, en, ios, play) in EXTERNAL.items():
+        if f'<article id="{game}">' in html:
+            continue
+        stores = []
+        if ios:
+            stores.append(f'<a class="store" href="https://apps.apple.com/app/{ios}?pt=129524141&amp;ct=site-jouer&amp;mt=8" aria-label="{esc(name)} - App Store">App Store (iPhone, iPad)</a>')
+        if play:
+            stores.append(f'<a class="store" href="https://play.google.com/store/apps/details?id={play}&amp;referrer=utm_source%3Dcontegames.com%26utm_medium%3Dsite%26utm_campaign%3Dsite-jouer" aria-label="{esc(name)} - Google Play">Google Play (Android)</a>')
+        card = (f'<article id="{game}">\n<img src="/assets/{game}-icone.jpg" alt="{esc(name)}" width="220" height="220" loading="lazy">\n<div>\n'
+                f'<h2>{esc(name)}</h2>\n<p>{esc(fr)}</p>\n<p lang="en"><strong>In English:</strong> {esc(en)}</p>\n'
+                f'<p><a class="jouer" href="{JEUX_URL}{game}/">Jouer dans le navigateur · Play</a></p>\n'
+                f'<p class="stores">Retrouvez « {esc(name)} » en application : {" ".join(stores)}</p>\n'
+                f'<p><a href="../{game}/">Présentation du jeu</a></p>\n</div>\n</article>\n')
+        html = html.replace("</main>", card + "</main>", 1)
+        n += 1
+    path.write_text(html, encoding="utf-8")
+    return n
+
+
 def sitemap() -> int:
     path = ROOT / "sitemap.xml"
     sm = path.read_text(encoding="utf-8")
@@ -139,4 +181,4 @@ def sitemap() -> int:
 
 
 if __name__ == "__main__":
-    print("buttons:", add_buttons(), "| game screens:", game_screens(), "| sitemap urls:", sitemap())
+    print("buttons:", add_buttons(), "| game screens:", game_screens(), "| sitemap urls:", sitemap(), "| hub cards:", hub_cards())
